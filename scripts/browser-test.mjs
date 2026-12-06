@@ -51,6 +51,13 @@ async function run(browserType, context, width, height, useCheck) {
     });
 
     const button = (name) => page.getByRole('button', { name, exact: typeof name === 'string' });
+    const menu = page.locator('#scene-menu');
+    const menuTrigger = button('Menu');
+    async function sceneAction(name) {
+      await menuTrigger.click();
+      await menu.getByRole('button', { name, exact: true }).click();
+      await menu.waitFor({ state: 'hidden' });
+    }
     const line = page.locator('#dialogue-text');
     const next = () => button('Advance dialogue').click();
     const choice = (name) => page.locator('#choices').getByRole('button', { name });
@@ -84,6 +91,37 @@ async function run(browserType, context, width, height, useCheck) {
     assert.equal(await page.locator('#cast .left img.shown').evaluate((img) => getComputedStyle(img).transitionDuration), '0s');
     await checkText(line, mobile);
     await checkWidth();
+    const bounds = async (selector) => {
+      const box = await page.locator(selector).boundingBox();
+      assert(box && box.width > 0 && box.height > 0, selector + ' must be visible');
+      return box;
+    };
+    const hud = await bounds('.hud');
+    const burger = await bounds('#menu-trigger');
+    const role = await bounds('.career');
+    const meters = await bounds('.wellbeing');
+    assert.equal(burger.width, 44);
+    assert.equal(burger.height, 44);
+    if (mobile) assert(hud.height <= 48, 'HUD height: ' + hud.height);
+    assert(role.x + role.width <= meters.x && meters.x + meters.width <= burger.x, 'HUD controls must share a row');
+    for (const control of [burger, role, meters]) {
+      assert(control.y >= hud.y && control.y + control.height <= hud.y + hud.height);
+    }
+    assert.match(await page.locator('#chapter').textContent(), /^Ch \d+ · \d+\.\d+$/);
+    assert.equal(await page.locator('#wellbeing').textContent(), 'ϟ▲✦');
+    for (const [id, label] of [['energy', 'Energy'], ['burnout', 'Burnout'], ['motivation', 'Motivation']]) {
+      assert.match(await page.locator('#wellbeing .' + id).getAttribute('title'), new RegExp('^' + label + ' [0-9]+ / 100'));
+    }
+
+    await menuTrigger.click();
+    await menu.waitFor();
+    assert.equal(await menuTrigger.getAttribute('aria-expanded'), 'true');
+    await page.keyboard.press('Escape');
+    await menu.waitFor({ state: 'hidden' });
+    await page.waitForFunction(() => document.querySelector('#menu-trigger').getAttribute('aria-expanded') === 'false');
+    await sceneAction('Status');
+    await page.locator('#status-sheet').getByRole('button', { name: 'Close' }).click();
+
     await button('Open status sheet').click();
     const status = page.locator('#status-sheet');
     await status.getByRole('heading', { name: 'Status sheet' }).waitFor();
@@ -95,6 +133,28 @@ async function run(browserType, context, width, height, useCheck) {
     assert.equal(await status.locator('.romance-stage').count(), 0);
     await checkText(status.locator('dt').filter({ hasText: 'Analytics' }), mobile);
     await status.getByRole('button', { name: 'Close' }).click();
+
+    const sceneryBox = await bounds('#scenery');
+    const dialogueBox = await bounds('#dialogue');
+    const lineLengths = new Set();
+    for (let step = 0; step < 6; step++) {
+      if (step > 0) await next();
+      lineLengths.add((await line.textContent()).length);
+      assert.deepEqual(await bounds('#scenery'), sceneryBox, 'Scenery moved or resized on line ' + (step + 1));
+      assert.deepEqual(await bounds('#background img.shown'), sceneryBox, 'Background moved or resized on line ' + (step + 1));
+      assert.deepEqual(await bounds('#dialogue'), dialogueBox, 'Dialogue moved or resized on line ' + (step + 1));
+      if (step === 1 && mobile) {
+        const scrollTop = await line.evaluate((text) => {
+          text.textContent = text.textContent.repeat(12);
+          const scroll = document.getElementById('dialogue-scroll');
+          scroll.scrollTop = scroll.scrollHeight;
+          return scroll.scrollTop;
+        });
+        assert(scrollTop > 0, 'Long dialogue must scroll inside its panel');
+        assert.deepEqual(await bounds('#dialogue'), dialogueBox);
+      }
+    }
+    assert(lineLengths.size >= 5, 'Expected at least five distinct dialogue lengths');
     await advanceUntil(choice(/Rebuild the cohort/));
 
     assert.equal(await choice(/Rebuild the cohort/).isDisabled(), true);
@@ -104,7 +164,7 @@ async function run(browserType, context, width, height, useCheck) {
     assert.match(await choice(/Check the raw event/).innerText(), /Energy −10/);
     const reportLine = await line.textContent();
 
-    await button('Saves').click();
+    await sceneAction('Saves');
     await button('Save to slot 1').click();
     await button('Close').click();
     await page.reload();
@@ -133,7 +193,7 @@ async function run(browserType, context, width, height, useCheck) {
     await checkText(choice(/Join Ollie for karaoke/), mobile);
     await choice(/Join Ollie for karaoke/).click();
     await advanceUntil(choice(/Ask Ollie out/));
-    await button('Settings').click();
+    await sceneAction('Settings');
     const settings = page.locator('#settings');
     await checkText(settings.getByText('Enable optional romance'), mobile);
     await page.getByLabel('Text speed').selectOption('instant');
@@ -144,7 +204,7 @@ async function run(browserType, context, width, height, useCheck) {
     assert.equal(await choice(/Ask Ollie out/).count(), 0);
     assert.equal(await page.locator('html').evaluate((html) => html.dataset.fontSize), 'large');
     if (useCheck) {
-      await button('Settings').click();
+      await sceneAction('Settings');
       await romance.check();
       const auto = page.getByRole('checkbox', { name: 'Auto-advance dialogue' });
       await auto.check();
@@ -153,14 +213,14 @@ async function run(browserType, context, width, height, useCheck) {
       await choice(/Ask Ollie out/).click();
       assert.match(await line.textContent(), /At the door/);
       await line.filter({ hasText: /How about Saturday/ }).waitFor({ timeout: 12000 });
-      await button('Settings').click();
+      await sceneAction('Settings');
       await auto.uncheck();
       await button('Close').click();
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await button('Open status sheet').click();
       assert.equal(await status.locator('.romance-stage').textContent(), 'Spark');
       await status.getByRole('button', { name: 'Close' }).click();
-      await button('Settings').click();
+      await sceneAction('Settings');
       await romance.uncheck();
       await button('Close').click();
       await button('Open status sheet').click();
@@ -200,6 +260,8 @@ async function run(browserType, context, width, height, useCheck) {
     assert(lines.some((text) => text.includes('say it plainly')));
     assert.equal(await line.textContent(), 'The first shift is in the books.');
     await finish.click();
+    await button('Continue').click();
+    await sceneAction('Back to title');
     await button('Saves').click();
     await button('Load slot 1').click();
     assert.equal(await line.textContent(), reportLine);
@@ -211,7 +273,7 @@ async function run(browserType, context, width, height, useCheck) {
       }
       delete document.hidden;
     });
-    await button('Settings').click();
+    await sceneAction('Settings');
     assert.equal(await page.getByLabel('Font size').inputValue(), 'large');
     assert.equal(await page.getByLabel('Text speed').inputValue(), 'instant');
     const [download] = await Promise.all([page.waitForEvent('download'), button('Export play log').click()]);
@@ -293,6 +355,18 @@ async function testTelegram() {
       await page.evaluate(() => window.testTelegram.back());
       await page.locator('#title').waitFor();
       await page.waitForFunction(() => !window.testTelegram.backVisible);
+
+      await page.getByRole('button', { name: 'New game' }).click();
+      await page.getByRole('textbox', { name: 'What should the team call you?' }).fill('Alex');
+      await page.getByRole('button', { name: 'Begin' }).click();
+      await page.locator('#card-advance').click();
+      await page.getByRole('button', { name: 'Menu', exact: true }).click();
+      await page.locator('#scene-menu').waitFor();
+      await page.waitForFunction(() => window.testTelegram.backVisible);
+      await page.evaluate(() => window.testTelegram.back());
+      await page.locator('#scene-menu').waitFor({ state: 'hidden' });
+      await page.waitForFunction(() => !window.testTelegram.backVisible);
+      assert.equal(await page.locator('#scene').isVisible(), true);
       await page.close();
     }
   } finally {
