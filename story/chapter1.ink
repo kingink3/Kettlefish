@@ -425,7 +425,7 @@ Saturday. Your phone buzzes twice.
 * [Do nothing at all. Sleep, walk, cook, no laptop. #icon: rest]
     ~ rest(25)
     ~ recover(8)
-    # bg: home_blackout
+    # bg: riverside_evening
     You walk along the river, buy too many tomatoes at the market and cook something with all of them. The laptop stays closed.
 -
 # hide: all

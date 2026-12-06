@@ -242,9 +242,9 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
 * {romance_enabled && rom_dana == 1} [Walk along the river with Dana. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
     ~ motivate(10)
-    # bg: cafe_lev
+    # bg: riverside_evening
     # show: dana pleased center
-    You walk until your feet hurt and end up at Lev's café after closing. Lev pretends not to see you and leaves the light on.
+    You walk along the embankment until your feet hurt, then end up at Lev's café after closing. Lev pretends not to see you and leaves the light on.
     Whatever happens tomorrow - I don't want this to be weird. # speaker: Dana
     Then let's not make it weird. # speaker: You
     She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas from a man who has already gone home.
@@ -253,9 +253,9 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
 * {romance_enabled && rom_ollie >= 1} [Dinner with Ollie. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
     ~ motivate(10)
-    # bg: cafe_lev_night
+    # bg: bistro_evening
     # show: ollie pleased center
-    Ollie chose Lev's café anyway. He talks less than usual and listens more, and keeps forgetting to eat.
+    Ollie found a tiny bistro two streets from the studio, with candles and rain on the window. He talks less than usual and listens more, and keeps forgetting to eat.
     Late, at your door, neither of you says goodnight.
     Come in for a drink? # speaker: You
     You open the wine you were saving for a special occasion. Apparently this is one. Two glasses, the playlist he pretends not to like, his hand finding yours on the sofa.
@@ -267,9 +267,9 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
 * {romance_enabled && rom_teo >= 1} [Terrible wine on Teo's rooftop. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
     ~ motivate(10)
-    # bg: home_blackout
+    # bg: rooftop_night
     # show: teo pleased center
-    The scheduled outage hits his district at nine. The whole city goes dark below you, and the stars come out like someone switched them on.
+    At nine the scheduled outage reaches the next district. Its windows go dark one block at a time, and above it the stars come out like someone switched them on.
     Teo stops talking for once. Then he kisses you, and it's the least performed thing he has ever done.
     ~ rom_teo = 2
     ~ rel("teo", 1)
@@ -388,6 +388,7 @@ The same week, two offers.
     Dana leads Live Events. I want you as her deputy - and in a year, your own team. You're better with people than you think. # speaker: Marta
 }
 # hide: marta
+# bg: studio_kitchen
 # show: ollie neutral center
 Then Ollie, at the coffee machine, like it's an afterthought and very obviously isn't.
 Come to the platform team. We need someone who understands data AND the engine. Fewer meetings, harder problems, better coffee. # speaker: Ollie

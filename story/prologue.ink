@@ -28,6 +28,7 @@ She is already walking away, phone to her ear, saying "no, the other region" to 
 -> standup
 
 = standup
+# bg: meeting_room
 # show: dana neutral left
 # show: ollie neutral right
 At eleven the live ops team gathers around a screen full of graphs. Nobody sits.
@@ -46,6 +47,7 @@ I heard that. # speaker: Dana
 -> teo_request
 
 = teo_request
+# bg: openspace_day
 # show: teo pleased right
 After the stand-up a man in a bright jacket slides into the chair next to yours.
 Hey, new analyst! Teo Marin, marketing and community. Welcome aboard. # speaker: Teo
