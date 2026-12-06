@@ -75,7 +75,7 @@ export function updateScene(scene: Scene, tags: LineTag[]): Scene {
     if (tag.kind === 'bg') next.background = tag.value;
     if (tag.kind === 'hide' && tag.value === 'all') next.portraits = {};
     if (tag.kind === 'hide' || tag.kind === 'show') {
-      const character = tag.kind === 'hide' ? tag.value : tag.character;
+      const character = tag.kind === 'show' ? tag.character : tag.value;
       for (const position of positions) {
         if (next.portraits[position]?.character === character) delete next.portraits[position];
       }

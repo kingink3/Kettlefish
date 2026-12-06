@@ -77,9 +77,11 @@ async function run(browserType, context, width, height, useCheck) {
     }
     const afterChoice = await line.textContent();
     await next();
+    const nextLine = await line.textContent();
+    assert.notEqual(nextLine, afterChoice);
     await page.reload();
     await button('Continue').click();
-    assert.notEqual(await line.textContent(), afterChoice);
+    assert.equal(await line.textContent(), nextLine);
 
     await advanceUntil(choice(/Join Ollie for karaoke/));
     await choice(/Join Ollie for karaoke/).click();
