@@ -1,4 +1,4 @@
-import compiledStory from '../public/story.json?raw';
+import compiledStory from '../public/story.en.json?raw';
 import { downloadPlayLog, PlayLog } from './engine/play-log.ts';
 import { Game, type Save } from './engine/game.ts';
 import { clearSaves, fingerprint, manualSlots, readSave, writeSave, type Slot } from './engine/saves.ts';

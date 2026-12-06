@@ -8,6 +8,7 @@
   },
   "scripts": {
     "story": "node scripts/compile-story.mjs",
+    "story:parity": "node scripts/check-story-parity.mjs",
     "dev": "npm run story && vite",
     "build": "npm run story && tsc --noEmit && vite build",
     "preview": "vite preview",
