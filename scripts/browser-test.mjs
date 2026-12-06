@@ -457,8 +457,8 @@ async function testLocalisation() {
     await ukrainian.goto(url);
     assert.equal(await ukrainian.locator('html').getAttribute('lang'), 'uk');
     await ukrainian.locator('#new-game').click();
-    assert.equal(await ukrainian.getByLabel('Звертатися до мене:').isVisible(), true);
-    await ukrainian.getByLabel('Звертатися до мене:').selectOption('feminine');
+    assert.equal(await ukrainian.locator('#name-form').getByLabel('Звертатися до мене:').isVisible(), true);
+    await ukrainian.locator('#name-form').getByLabel('Звертатися до мене:').selectOption('feminine');
     await ukrainian.locator('#player-name').fill('Леся');
     await ukrainian.locator('#name-form [type="submit"]').click();
     assert.match(await ukrainian.locator('#card-heading').textContent(), /^Пролог/);
