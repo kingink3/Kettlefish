@@ -20,6 +20,19 @@ jobs:
       - run: npm run story
       - run: npm test
       - run: npm run playtest:bots
+      - name: Reject broken story fixtures
+        run: |
+          check_fixture() {
+            local output
+            if output=$(npm run playtest:bots -- "$1" 2>&1); then
+              printf '%s\n' "$output"
+              return 1
+            fi
+            printf '%s\n' "$output"
+            grep -Fq "$2" <<< "$output"
+          }
+          check_fixture tests/fixtures/dead-end.ink 'Dead end'
+          check_fixture tests/fixtures/missing-asset.ink 'Missing asset'
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:browser
