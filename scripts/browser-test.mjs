@@ -417,7 +417,7 @@ async function testLocalisation() {
     assert.equal(await page.locator('#role').textContent(), 'Молодший аналітик даних');
     await page.locator('#status-trigger').click();
     assert.equal(await page.locator('#status-title').textContent(), 'Профіль персонажа');
-    assert.equal(await page.locator('#status-groups').getByText('Енергія', { exact: true }).count(), 1);
+    assert.equal(await page.locator('#status-groups dt').filter({ hasText: 'Енергія' }).count(), 1);
     await page.locator('#status-sheet form button').click();
 
     for (let step = 0; step < 20 && !(await line.textContent()).includes('Правило перше'); step++) await next();
