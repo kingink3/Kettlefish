@@ -1,0 +1,49 @@
+[
+  {
+    "file": "teo_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a man in his late 30s, Latin American features, styled dark hair with a fade, short well-groomed beard, bright easy grin, light-blue linen shirt with sleeves rolled, a slim microphone clip on his collar, phone with a ring light clip; accent colour sky blue; charming, energetic, promises the community things before asking the team. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe attached Marta portrait is a style reference only. Create Teo as described, with his own face, hair, clothes, accessories and sky-blue accent. Use a calm, listening, neutral baseline expression with just a hint of his usual warmth. Single person. Waist-up portrait, 1024×1536 pixels, soft daylight and warm-grey background. No readable text, logos or watermarks anywhere.\n\nEdit the attached neutral portrait of Teo Marin. Make one localized change only: remove the round selfie ring light and its entire black clamp and bracket from the top of the phone. Continue the existing natural blue linen shirt texture behind where the accessory was. Teo holds only the same unbranded black smartphone in the same hand, in the same position; the phone's top edge is fully unobstructed. Preserve the original face, expression, dark fade, beard, skin tone, pose, fingers, sleeves, shirt, collar microphone, watch, blue bracelet, lighting, framing and plain warm-grey background. Match the rendering, palette and brush texture of the attached style reference. Keep one person, no readable text, no logos, no watermark. Keep the full image at 1024×1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "https://github.com/kingink3/Lab/blob/843476904b56affef6250365db46aaf7830d00cf/assets/judgement-novel/characters/teo_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "teo_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit only the expression of the attached portrait of Teo, the dark-haired man in the sky-blue linen shirt holding a plain smartphone. The woman and the office are style anchors for palette, light and brush texture only; neither appears in the result. Keep the character's face shape and skin tone, dark fade, beard, clothes and rolled cuffs, microphone, plain phone, crossed arms, watch, bracelet, painterly rendering, lighting and the plain warm-grey background aligned with the Teo reference. His hand holds only the same plain phone; leave the phone's top edge unobstructed and add no attachments, clips, or lights to it. Portrait 1024 x 1536, one person, no readable text, logos or watermarks. Make the smile visibly warmer than neutral: lift the mouth corners and lightly crease the eyes. Keep the expression relaxed and believable.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/teo_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "teo_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit only the expression of the attached portrait of Teo, the dark-haired man in the sky-blue linen shirt holding a plain smartphone. The woman and the office are style anchors for palette, light and brush texture only; neither appears in the result. Keep the character's face shape and skin tone, dark fade, beard, clothes and rolled cuffs, microphone, plain phone, crossed arms, watch, bracelet, painterly rendering, lighting and the plain warm-grey background aligned with the Teo reference. His hand holds only the same plain phone; leave the phone's top edge unobstructed and add no attachments, clips, or lights to it. Portrait 1024 x 1536, one person, no readable text, logos or watermarks. Gather the brows with slightly raised inner ends, press the lips together, and glance to one side. Keep the head in the same place.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/teo_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "teo_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit only the expression of the attached portrait of Teo, the dark-haired man in the sky-blue linen shirt holding a plain smartphone. The woman and the office are style anchors for palette, light and brush texture only; neither appears in the result. Keep the character's face shape and skin tone, dark fade, beard, clothes and rolled cuffs, microphone, plain phone, crossed arms, watch, bracelet, painterly rendering, lighting and the plain warm-grey background aligned with the Teo reference. His hand holds only the same plain phone; leave the phone's top edge unobstructed and add no attachments, clips, or lights to it. Portrait 1024 x 1536, one person, no readable text, logos or watermarks. Lower and draw in the brows, set the jaw and give him a firm, angry stare. Suggest a very slight forward lean while preserving the crop and alignment.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/teo_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

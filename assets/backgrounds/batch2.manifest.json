@@ -1,0 +1,68 @@
+[
+  {
+    "file": "assets/judgement-novel/backgrounds/bg_home_blackout.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a home desk during a power outage at night: laptop on a power bank, a battery lamp, a phone showing a dim screen, dark apartment windows outside. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:32:39.475Z"
+  },
+  {
+    "file": "assets/judgement-novel/backgrounds/bg_publisher_office.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: the publisher's meeting room: sleek, corporate, glass and concrete, a long table, a big empty screen, a city skyline. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:33:24.430Z"
+  },
+  {
+    "file": "assets/judgement-novel/backgrounds/bg_expo_booth.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a gaming expo booth before doors open: demo stations, banners with abstract sea art (no text), cables taped to the floor. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:34:35.050Z"
+  },
+  {
+    "file": "assets/judgement-novel/backgrounds/bg_indie_loft.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small indie studio in a converted loft: mismatched desks, a couch, a 3D printer, sketches on the walls, morning light. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks.\nGive this tiny converted loft distinctly different architecture and furniture: an exposed red-brick end wall beneath a sloping timber ceiling with a skylight, asymmetrical second-hand desks along the side walls, and a worn muted green couch. Center an active-looking 3D printer on a communal workbench. Compose across the room at a slight angle with no wall of panoramic windows, matching only the painterly treatment of the references.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:36:43.119Z"
+  },
+  {
+    "file": "assets/judgement-novel/backgrounds/bg_merch_warehouse.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small warehouse: shelves of boxed collector's editions, an open box with a resin statue of a sailor holding a sword, a QC table with a lamp. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks.\nMake the setting a small utilitarian stockroom, with tall steel racks, concrete floor, plain undecorated cartons and a centered QC workbench. The sword-holding sailor is strictly a miniature moulded resin collectible in packing foam inside the open box; the warehouse is unoccupied. Keep every surface free of writing, including shipping labels and the packaging.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:37:52.787Z"
+  },
+  {
+    "file": "assets/judgement-novel/backgrounds/keyart_driftline.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nKey art for a fictional co-op game: small patched-up salvage sailboats crossing a flooded world at sunset, rooftops and church spires sticking out of calm water, a giant glowing comet in the sky, a crew of three tiny figures on deck, hopeful adventurous mood, wide 16:9, no text, no logo.\n\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both images only for rendering, palette, lighting and brushwork. Keep the depicted scene original and entirely unoccupied. The finished illustration is landscape 16:9 at 1536 × 864 or larger, semi-realistic with visible soft brush texture, muted natural colours and subdued lighting consistent with the described time and setting. No readable text, logos or watermarks. Apply the no-people requirement to the boats as well: all decks are empty, with no crew, figures or silhouettes visible.\nFor the final artwork the decks must be visibly empty. Use tied-down supplies, coiled ropes and patched sailcloth for detail on deck. Render a wide view at water level, with the comet glowing softly above the submerged town in a muted sunset palette.",
+    "size": "1664x936",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T09:39:06.074Z"
+  }
+]

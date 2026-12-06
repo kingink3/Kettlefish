@@ -1,0 +1,49 @@
+[
+  {
+    "file": "rina_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a woman in her mid-30s, Mediterranean features, a round soft face with full cheeks and freckles across the nose, warm dark-brown eyes, a wide gap-toothed smile, short curly bob dyed bright pastel pink with darker roots, a pencil tucked behind her ear, oversized cream knit cardigan over a black tee with a small hand-drawn sailboat doodle, a sketchbook under her arm, ink stains on her fingers; accent colour warm terracotta; visionary, warm, stubborn about her ideas; her face must look clearly different from Marta Koval and Dana Petrenko. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nPaint an original single-person 1024x1536 portrait from scratch. The two attachments are style swatches for paint handling, brush texture, soft daylight and subdued palette exclusively. Rina's facial geometry is very different from the woman in the portrait swatch: a distinctly short, wide, softly round face with apple cheeks that are widest below her eyes, a broad curved jaw flowing into a short round chin, a little upturned nose with a rounded tip, wide-set gently hooded dark-brown eyes with level outer corners, softly straight brows, warm olive complexion and scattered freckles strongest across the bridge. Show an almost frontal head held upright and a direct, calm, attentive gaze, lips closed and relaxed. Give her springy tight chin-length dusty-pink curls with darker roots and wispy curly bangs, not a side-swept wave. Make the pencil easy to see on the viewer's left. Her arms hang naturally, one hand loosely supporting a terracotta cloth-covered sketchbook tucked against her side low at the waist. Keep the small hand-drawn sailboat on the black tee visible between the sides of an oversize cream knit cardigan, plus a few ink marks on her fingertips. Apply soft painterly shading and visible dry-brush texture with low-contrast satiny daylight, plain light warm-grey background; muted dusty pastel pink hair and earthy terracotta accents. No glasses, hoop earrings, jewelry, tablet, crossed arms, readable text, logos, watermarks or extra people.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "rina_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nMake a local expression edit of the neutral Rina portrait, the attached woman with a pink curly bob, cream cardigan and terracotta sketchbook. Rina is the sole identity and composition reference. The auburn-haired woman and the empty office are style swatches for palette, daylight and brush texture only. Let her eyes and cheeks warm up with a genuine small smile. Part her lips enough to show the natural narrow gap between her upper central incisors. Relax her shoulders subtly without shifting the pose. Preserve the face shape, facial proportions, age, warm brown eyes, freckles, curls, pencil, outfit, terracotta sleeve stripes, unlettered sailboat doodle, book, fingers, lighting and warm-grey background of the neutral Rina portrait. Preserve the same 1024x1536 portrait crop, camera position and scale. No lettering, logos, watermarks or additional people.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/rina_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "rina_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nMake a local expression edit of the neutral Rina portrait, the attached woman with a pink curly bob, cream cardigan and terracotta sketchbook. Rina is the sole identity and composition reference. The auburn-haired woman and the empty office are style swatches for palette, daylight and brush texture only. Show quiet, unmistakable concern: inner brows draw together and lift slightly, lips press together, pupils glance toward the viewer's left. Keep the head and body facing the same direction. Preserve the face shape, facial proportions, age, warm brown eyes, freckles, curls, pencil, outfit, terracotta sleeve stripes, unlettered sailboat doodle, book, fingers, lighting and warm-grey background of the neutral Rina portrait. Preserve the same 1024x1536 portrait crop, camera position and scale. No lettering, logos, watermarks or additional people.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/rina_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "rina_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nMatch the rendering, palette and brush texture of the attached style reference.\nMake a local expression edit of the neutral Rina portrait, the attached woman with a pink curly bob, cream cardigan and terracotta sketchbook. Rina is the sole identity and composition reference. The auburn-haired woman and the empty office are style swatches for palette, daylight and brush texture only. Show contained anger: draw the brows down and inward, eyes lock forward with a hard stare, lips frown and the jaw tenses. Give the impression of a tiny forward lean through the chin and neck without reframing or moving her shoulders and hands. Preserve the face shape, facial proportions, age, warm brown eyes, freckles, curls, pencil, outfit, terracotta sleeve stripes, unlettered sailboat doodle, book, fingers, lighting and warm-grey background of the neutral Rina portrait. Preserve the same 1024x1536 portrait crop, camera position and scale. No lettering, logos, watermarks or additional people.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/rina_neutral.png",
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

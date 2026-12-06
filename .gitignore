@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/story.json
+.DS_Store
+*.log

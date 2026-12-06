@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/judgement-novel/characters/marta_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nthe same woman as in the attached reference image: early 40s, Eastern European, long oval face with defined cheekbones and a straight nose, grey-blue eyes, straight dark brows, a closed-mouth half-smile, faint smile lines; shoulder-length layered dark-auburn hair with copper highlights, tucked behind her left ear; thin brown rectangular glasses pushed up on her head; small silver hoop earrings in both ears; charcoal ribbed turtleneck, open olive field jacket with snap buttons and chest pockets, brown leather belt; thin silver watch with a cream dial on her left wrist; holds a dark tablet against her chest; accent colour olive green\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit this exact reference image of Marta Koval. Preserve the exact features and age of her face, placement of glasses, hair, jewelry, hands, tablet, olive jacket, colours, light, warm-grey background, and 2:3 waist-up crop. Keep framing fixed. Only make the requested expression change, overriding the baseline half-smile as needed. Viktor and Helen are unrelated examples. Exactly one person. No legible text, logo or watermark. Output a 1024×1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "assets/judgement-novel/characters/marta_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nthe same woman as in the attached reference image: early 40s, Eastern European, long oval face with defined cheekbones and a straight nose, grey-blue eyes, straight dark brows, a closed-mouth half-smile, faint smile lines; shoulder-length layered dark-auburn hair with copper highlights, tucked behind her left ear; thin brown rectangular glasses pushed up on her head; small silver hoop earrings in both ears; charcoal ribbed turtleneck, open olive field jacket with snap buttons and chest pockets, brown leather belt; thin silver watch with a cream dial on her left wrist; holds a dark tablet against her chest; accent colour olive green\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit this exact reference image of Marta Koval. Preserve the exact features and age of her face, placement of glasses, hair, jewelry, hands, tablet, olive jacket, colours, light, warm-grey background, and 2:3 waist-up crop. Keep framing fixed. Only make the requested expression change, overriding the baseline half-smile as needed. Viktor and Helen are unrelated examples. Exactly one person. No legible text, logo or watermark. Output a 1024×1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "assets/judgement-novel/characters/marta_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward (for Viktor: openly furious; for Helen: icy, polite anger).\nthe same woman as in the attached reference image: early 40s, Eastern European, long oval face with defined cheekbones and a straight nose, grey-blue eyes, straight dark brows, a closed-mouth half-smile, faint smile lines; shoulder-length layered dark-auburn hair with copper highlights, tucked behind her left ear; thin brown rectangular glasses pushed up on her head; small silver hoop earrings in both ears; charcoal ribbed turtleneck, open olive field jacket with snap buttons and chest pockets, brown leather belt; thin silver watch with a cream dial on her left wrist; holds a dark tablet against her chest; accent colour olive green\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit this exact reference image of Marta Koval. Preserve the exact features and age of her face, placement of glasses, hair, jewelry, hands, tablet, olive jacket, colours, light, warm-grey background, and 2:3 waist-up crop. Keep framing fixed. Only make the requested expression change, overriding the baseline half-smile as needed. Viktor and Helen are unrelated examples. Exactly one person. No legible text, logo or watermark. Output a 1024×1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

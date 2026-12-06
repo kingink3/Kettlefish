@@ -1,0 +1,42 @@
+[
+  {
+    "file": "helen_neutral.png",
+    "prompt": "Perform a tightly localized removal on the attached 1024 by 1536 PNG of Helen Varga. Remove the closed laptop from the lower left of the polished wooden desk, including its shadow and reflection, and inpaint the small area of uncovered desk with the same dark polished horizontal wood grain and natural warm reflections. Leave that entire left-hand area of the tabletop empty. Keep the existing black leather notebook and the fountain pen on top of it on the right as the only objects on the desk. Leave the rest of the source absolutely fixed in the same pixel positions: same face and expression, eyes, nose, chin, hair, earrings, clothing, bracelet, fingers, pose, background, lighting, desk edge, size and framing. Apply an in-place inpaint limited to the former laptop area, no reframing or full redraw. Output one 1024x1536 PNG.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "https://github.com/kingink3/Lab/blob/c3e7ca205f1a7cf90a6c891dabcdf7b558dacad6/assets/judgement-novel/characters/helen_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "helen_pleased.png",
+    "prompt": "In-place edit of the attached final neutral Helen Varga sprite. Treat it as a locked 1024x1536 animation cel, literally overlay the two frames and edit only the small expressive details on top. Give Helen an understated genuine smile by lifting the corners of the mouth and adding a trace of lower eyelid warmth. Keep it closed-mouth and subtle. Match the original head silhouette and every anchor exactly in pixel coordinates, including the hairline, both ears and hoops, temples, eye sockets and inner eye corners, bridge and tip of the nose, cheek beauty mark, chin, jaw silhouette and base of the neck. Do not shift, stretch, tilt, turn or rescale any part of the head or face. Keep both eyes' overall positions and the mouth center fixed. Do not change skin hue, shadow shapes, texture, age or makeup. Treat all outside of eyebrow hairs, eyelids/pupils, lip corners and lip curve as frozen original source pixels. Keep the desk completely empty on the left and keep only the existing black leather notebook with the fountain pen on top at the right. Keep the exact warm-grey background, lighting, body position, hands, clothes and desk arrangement. This must switch cleanly in place with the input neutral sprite. Single vertical 1024x1536 PNG. Constrain the edits to the lip shapes, the two tiny mouth corners, and the soft gaze. Do not compress the lower face upward on smiling. Preserve the entire chin and jaw shadow from the original, especially the chin edge from x 474 to 558 and y 447 to 499. The smile must be visible without changing head geometry.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "https://github.com/kingink3/Lab/blob/542f3d4ae3489539f5fe3e85695c49fa4d6f05ab/assets/judgement-novel/characters/helen_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "helen_worried.png",
+    "prompt": "In-place edit of the attached final neutral Helen Varga sprite. Treat it as a locked 1024x1536 animation cel, literally overlay the two frames and edit only the small expressive details on top. Give Helen a worried expression: lift the inner ends of her eyebrows slightly, press her lips softly together without moving the midpoint of her mouth, and shift only her pupils slightly to screen right inside the same eye sockets. Match the original head silhouette and every anchor exactly in pixel coordinates, including the hairline, both ears and hoops, temples, eye sockets and inner eye corners, bridge and tip of the nose, cheek beauty mark, chin, jaw silhouette and base of the neck. Do not shift, stretch, tilt, turn or rescale any part of the head or face. Keep both eyes' overall positions and the mouth center fixed. Do not change skin hue, shadow shapes, texture, age or makeup. Treat all outside of eyebrow hairs, eyelids/pupils, lip corners and lip curve as frozen original source pixels. Keep the desk completely empty on the left and keep only the existing black leather notebook with the fountain pen on top at the right. Keep the exact warm-grey background, lighting, body position, hands, clothes and desk arrangement. This must switch cleanly in place with the input neutral sprite. Single vertical 1024x1536 PNG. Keep the bridge and nose tip exactly as they are, do not scrunch or wrinkle the nose. Keep both cheeks and chin shadow unchanged. The expression is quiet, communicated by the inner brows and eyes.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "https://github.com/kingink3/Lab/blob/542f3d4ae3489539f5fe3e85695c49fa4d6f05ab/assets/judgement-novel/characters/helen_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "helen_angry.png",
+    "prompt": "In-place edit of the attached final neutral Helen Varga sprite. Treat it as a locked 1024x1536 animation cel, literally overlay the two frames and edit only the small expressive details on top. Give Helen icy, polite anger: draw the inner brows slightly downward, narrow the eyes by a small amount, and flatten the curve of her closed lips, with a steady straight-on gaze. Use controlled micro-expressions and keep the jaw completely fixed. Match the original head silhouette and every anchor exactly in pixel coordinates, including the hairline, both ears and hoops, temples, eye sockets and inner eye corners, bridge and tip of the nose, cheek beauty mark, chin, jaw silhouette and base of the neck. Do not shift, stretch, tilt, turn or rescale any part of the head or face. Keep both eyes' overall positions and the mouth center fixed. Do not change skin hue, shadow shapes, texture, age or makeup. Treat all outside of eyebrow hairs, eyelids/pupils, lip corners and lip curve as frozen original source pixels. Keep the desk completely empty on the left and keep only the existing black leather notebook with the fountain pen on top at the right. Keep the exact warm-grey background, lighting, body position, hands, clothes and desk arrangement. This must switch cleanly in place with the input neutral sprite. Single vertical 1024x1536 PNG. Restraint is crucial: a mild frown localized to inner brows and closed lip corners, no nose wrinkle, nostril flare, cheek lift or jaw tightening. Never tilt her head or lower her chin. Keep the exact painted shadow under her chin and across the bridge of the nose.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "https://github.com/kingink3/Lab/blob/542f3d4ae3489539f5fe3e85695c49fa4d6f05ab/assets/judgement-novel/characters/helen_neutral.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

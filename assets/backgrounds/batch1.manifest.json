@@ -1,0 +1,68 @@
+[
+  {
+    "file": "bg_openspace_night.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: the same studio floor late at night during crunch: most lights off, a few monitors glowing, pizza boxes, a lone desk lamp, rain on the window. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Keep its exact room layout, furniture placement, camera viewpoint and framing, transforming this same room to late-night rain. Keep monitor visuals abstract without letters or numbers. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use low-saturation cool night tones and a restrained warm lamp. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "bg_warroom.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a meeting room turned into a launch war room: big wall screens with graphs and a live game map, laptops, energy drinks, sticky notes on glass walls. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "bg_liveops.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a live-ops monitoring corner: several screens with dashboards and player charts, a red alert light, headsets on hooks. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks. Draw graphs with lines, bars and unlabelled tick marks only. Leave axis margins and interface sidebars entirely free of text and digits. Make the monitoring nook a distinct view of the studio, with the monitoring desk between a concrete column and a pegboard wall.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "bg_marta_office.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small glass-walled office: tidy desk, a tablet stand, a shelf with game-industry award statuettes (no text), a plant. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "bg_viktor_office.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a corner office: framed posters of old games (abstract, no text), a standing desk, a bowl of stress balls, city view. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks. Distinguish the COO's corner office with tall windows meeting at a corner, cooler slate finishes and small deep-navy accents. The three vintage game posters show only abstract shapes, never characters or typography. In the framed posters, suggest vintage games with nonfigurative compositions of circles, grids, diagonal bands and simple geometric forms. Avoid any pixel aliens, recognisable game icons, sprites, existing game imagery or lettering.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "bg_cafe_lev.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a cosy old café in Kyiv on a weekday morning: wooden table by the window, two cups of coffee, a chess board, warm light. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks. Make this a distinct old café interior with worn wood and tall windows onto an empty Kyiv street with softly brushed late-19th-century façades. Frame the two coffee cups and chessboard together near the center. No storefront lettering, menus, numbers or people outside.",
+    "size": "1664x936",
+    "model": "gpt-image-2 (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

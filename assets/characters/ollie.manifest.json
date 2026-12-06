@@ -1,0 +1,42 @@
+[
+  {
+    "file": "ollie_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a lanky man in his early 30s, Northern European, messy sandy-blond hair, light stubble, tired but amused eyes, faded black band-style tee with an abstract wave pattern (no text) under an unzipped teal hoodie, big over-ear headphones around his neck, a mug of coffee; accent colour teal; brilliant, blunt, ignores process. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nUse the attached Marta portrait solely for the semi-realistic rendering, soft brush texture, soft daylight, and muted low-saturation warm-grey palette. Depict only Ollie, with his own face and features. Single portrait, waist-up, 1024 × 1536 pixels, no extra people, lettering, marks or logos on the mug, headphones or clothing. The faded tee graphic is an abstract wave only.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "ollie_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/ollie_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "ollie_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/ollie_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "ollie_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/judgement-novel/characters/ollie_neutral.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

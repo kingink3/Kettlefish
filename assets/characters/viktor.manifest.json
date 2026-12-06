@@ -1,0 +1,46 @@
+[
+  {
+    "file": "viktor_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a broad-shouldered man around 50, close-cropped greying hair, trimmed salt-and-pepper beard, heavy brow, navy quarter-zip sweater over a white shirt, a smart watch, phone always in hand; accent colour deep navy; looks like a man who has shipped big games and survived many launches, impatient but not cruel. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nUse the attached Marta portrait for style, palette and lighting only. Depict a single original character, Viktor Hale, adhering to his description and without copying Marta's appearance, clothes, accessories, or pose. Soft daylight, visible soft brush texture, low saturation, matte painterly finish. Keep the head and both shoulders in frame, with his phone and smartwatch clearly visible within the waist-up crop. Blank unmarked phone and watch, no lettering, branding, signatures, or other people. Output a single 1024 × 1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png"
+    ],
+    "created": "2026-12-06T00:09:45+02:00"
+  },
+  {
+    "file": "viktor_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the most recent attached image, Viktor Hale in the deep navy quarter-zip, as the exact identity and composition reference. The other attached image, Marta, is only a style reference for soft daylight, muted natural colors and visible soft brush texture. Preserve Viktor's age, facial structure, hairstyle, beard, wardrobe, watch, hand, phone, subject scale, crop and plain light warm-grey background. Change only the expression and convey relaxation without moving the shoulders in the frame. A subtle but unmistakably genuine closed-mouth smile, with softer eyes. No visible text, logos, watermark, or extra people. Single 1024 × 1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/characters/viktor_neutral.png"
+    ],
+    "created": "2026-12-06T00:12:02+02:00"
+  },
+  {
+    "file": "viktor_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the most recent attached image, Viktor Hale in the deep navy quarter-zip, as the exact identity and composition reference. The other attached image, Marta, is only a style reference for soft daylight, muted natural colors and visible soft brush texture. Preserve Viktor's age, facial structure, hairstyle, beard, wardrobe, watch, hand, phone, subject scale, crop and plain light warm-grey background. Change only the facial expression. Bring the inner brows slightly up and together, press his lips and move his eyes subtly off-camera to suggest concern. Keep the exact head angle and body pose. No visible text, logos, watermark, or extra people. Single 1024 × 1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/characters/viktor_neutral.png"
+    ],
+    "created": "2026-12-06T00:13:26+02:00"
+  },
+  {
+    "file": "viktor_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward (for Viktor: openly furious; for Helen: icy, polite anger).\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the most recent attached image, Viktor Hale in the deep navy quarter-zip, as the exact identity and composition reference. The other attached images, Marta and the open-plan studio, are only style references for soft daylight, muted natural colors and visible soft brush texture. Retain the plain warm-grey portrait background. Preserve Viktor's age, facial structure, hairstyle, beard, wardrobe, watch, hand, phone, subject scale, crop and plain light warm-grey background. Change only the facial expression. Viktor is openly furious. Intensify the downward knitted brows, glare, and set jaw. Keep the framing and body pose locked. Convey forward intensity through his face. No visible text, logos, watermark, or extra people. Single 1024 × 1536 portrait PNG.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/marta_neutral.png",
+      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
+      "assets/judgement-novel/characters/viktor_neutral.png"
+    ],
+    "created": "2026-12-06T11:51:10+02:00"
+  }
+]

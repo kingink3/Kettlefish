@@ -1,0 +1,42 @@
+[
+  {
+    "file": "assets/judgement-novel/characters/dana_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nMake a wardrobe-only edit to this exact portrait of Dana Petrenko. Replace the gray hooded sweatshirt under the burgundy blazer with a simple muted dove-gray button-front woven shirt. The shirt has a soft pointed collar with the top button open, a narrow button placket, and plain button cuffs. The shirt hangs naturally untucked over her trouser waistband; show its loose straight hem in front, below the waistband. The belt buckle and waistband should be covered by the shirt. Remove the hood and drawstrings and replace the ribbed knit cuffs with the shirt's matching woven cuffs. Use a matte fabric and the same subdued gray value as the reference.\nPreserve Dana's exact face, freckles, eyes, approved honey-blonde color and high ponytail, gold hoops, burgundy blazer, head angle and confident expression. Keep the exact new pose: torso in a slight three-quarter turn, chin raised, one hand inside the lower blazer pocket, the same stickered closed laptop held vertically under the other arm at her side. Keep the laptop, three stickers, hands, pants below the shirt, crop, camera and warm-gray background fixed. Match the lighting, understated paint texture and Style A rendering. One portrait, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "https://github.com/kingink3/Lab/blob/8eb0f4514933cbfae8aed9c4a85acae40de3c339/assets/judgement-novel/characters/dana_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "assets/judgement-novel/characters/dana_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Give her a genuine small closed-mouth smile with lifted cheeks, lightly raised mouth corners, and a soft, pleased look directed at the viewer.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/characters/dana_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "assets/judgement-novel/characters/dana_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Show restrained concern: draw the inner eyebrows up and closer together, press the lips lightly, and move both pupils slightly toward screen right while her head remains fixed. Make her look concerned, with no smile or scowl.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/characters/dana_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "assets/judgement-novel/characters/dana_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Give her controlled, visible anger: lower the inner eyebrows into a firm V, tighten the lower eyelids, set the jaw subtly, and press the lips into a flat frown while maintaining direct eye contact. Keep chin position and head tilt exactly as in the reference.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "size": "1024x1536",
+    "model": "image_gen (Codex built-in)",
+    "references": [
+      "assets/judgement-novel/characters/dana_neutral.png"
+    ],
+    "created": "2026-12-06"
+  }
+]

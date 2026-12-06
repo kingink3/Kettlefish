@@ -1,0 +1,45 @@
+[
+  {
+    "file": "lev_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a man in his early 70s, kind deep-set eyes with smile lines, white hair a bit too long at the back, neat white beard, worn brown corduroy jacket over a dark green sweater, reading glasses on a cord, an old pocket notebook and a fountain pen, sitting at a café table; accent colour warm brown; calm, wry, speaks in parables. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nUse both reference files solely for rendering, palette and light, with visible soft brush texture and muted low-saturation daylight. Single finished portrait, 1024 × 1536, one person. For Lev's appearance and composition, follow the user-supplied portrait: swept-back wavy silver-white hair, thick darker-grey brows, a neat full white beard, weathered kindly eyes, a small mole on the cheek on the viewer's right, a relaxed neutral mouth and a slight head tilt. Both hands rest together at the edge of a small round café table, with the worn closed notebook, fountain pen and a simple ivory coffee cup. Keep the reading glasses hanging against his dark green knit sweater by a brown cord. Keep the background entirely plain light warm-grey, with no café interior or other figures. No lettering, labels, logos, signatures, or watermark.\nIf the input includes the elderly man at the café table, use that supplied portrait as Lev's identity and composition reference. Any image of a woman or a studio office is solely a style reference. Render Lev's unexaggerated neutral listening expression.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "Вложение в чате — портрет Льва"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "lev_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the generated neutral portrait of Lev, the older white-haired man with a closed, attentive mouth, wearing brown corduroy and a dark green sweater at the table. If additional images are present, use the neutral portrait for identity, composition, colors, and all non-expression details. Show a modest, genuine closed-mouth smile, both corners quietly lifted, softened eyes and naturally relaxed shoulders. It should look subtly but clearly happier than the neutral portrait. Preserve his exact head proportions and beard shape. Keep the same white hair silhouette, small cheek mole on the viewer's right, neat white beard, reading glasses on a brown cord, hands, cup, notebook, fountain pen, table, soft upper-left daylight, and perfectly plain warm-grey background. Change only facial expression and the small posture adjustment specified. One finished portrait, 1024 × 1536, one person. No text, logo, signature or watermark.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/lev_neutral.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "lev_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the generated neutral portrait of Lev, the older white-haired man with a closed, attentive mouth, wearing brown corduroy and a dark green sweater at the table. If additional images are present, use the neutral portrait for identity, composition, colors, and all non-expression details. Pull his inner brows slightly together and upward, press his lips together, and shift only his eyes a little to the viewer's left. Convey quiet concern. Keep his head angle and position nearly identical to the neutral portrait. Keep the same white hair silhouette, small cheek mole on the viewer's right, neat white beard, reading glasses on a brown cord, hands, cup, notebook, fountain pen, table, soft upper-left daylight, and perfectly plain warm-grey background. Change only facial expression and the small posture adjustment specified. One finished portrait, 1024 × 1536, one person. No text, logo, signature or watermark.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/lev_neutral.png",
+      "assets/judgement-novel/characters/lev_pleased.png"
+    ],
+    "created": "2026-12-06"
+  },
+  {
+    "file": "lev_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the generated neutral portrait of Lev, the older white-haired man with a closed, attentive mouth, wearing brown corduroy and a dark green sweater at the table. If additional images are present, use the neutral portrait for identity, composition, colors, and all non-expression details. Give him a deliberate, restrained frown with lowered brows and a firmly set jaw. Let him lean forward just slightly within the same framing. Use a focused gaze and keep his lips closed. The anger should read clearly without a caricature or a shout. Keep the same white hair silhouette, small cheek mole on the viewer's right, neat white beard, reading glasses on a brown cord, hands, cup, notebook, fountain pen, table, soft upper-left daylight, and perfectly plain warm-grey background. Change only facial expression and the small posture adjustment specified. One finished portrait, 1024 × 1536, one person. No text, logo, signature or watermark.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/judgement-novel/characters/lev_neutral.png",
+      "assets/judgement-novel/characters/lev_pleased.png",
+      "assets/judgement-novel/characters/lev_worried.png"
+    ],
+    "created": "2026-12-06"
+  }
+]
