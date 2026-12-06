@@ -35,4 +35,5 @@ jobs:
           check_fixture tests/fixtures/missing-asset.ink 'Missing asset'
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit
-      - run: npm run test:browser
+      - name: Browser test on the engine demo
+        run: KETTLEFISH_STORY=story/demo-main.ink npm run build && npm run test:browser

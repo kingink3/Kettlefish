@@ -11,7 +11,6 @@ import {
 } from '../src/engine/tags.ts';
 import { playBots } from '../scripts/bots.ts';
 
-const demo = readFileSync('public/story.json', 'utf8');
 const state = readFileSync('story/lib/state.ink', 'utf8');
 
 function compileInline(body: string) {
@@ -30,6 +29,8 @@ function fixture(path: string) {
   return new Compiler(readFileSync(path, 'utf8'),
     new CompilerOptions(path, [], true, null, new PosixFileHandler(dirname(path)))).Compile().ToJson()!;
 }
+
+const demo = fixture('story/demo-main.ink');
 
 function gameAtReport(seed = 1234) {
   const game = new Game(demo, seed);
@@ -85,6 +86,7 @@ describe('Ink integration', () => {
 
   it('clamps Ink helpers and reports actual meter changes', () => {
     const source = [
+      '~ analytics = 2',
       '~ motivation = 25',
       '~ gain("analytics", 4)',
       '~ motivation = 75',

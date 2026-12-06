@@ -1,33 +1,41 @@
-// Engine inputs
-VAR player_name = ""
+// Kettlefish - game state contract (SPEC §4).
+// The engine reads these variables for the HUD and reports and writes only:
+// player_name, romance_enabled, check_result, check_chance.
+
+// --- written by the engine ---
+VAR player_name = "Alex"
 VAR romance_enabled = true
 VAR check_result = false
 VAR check_chance = 0
-
-// Career and time
-VAR role = "Junior Data Analyst"
-VAR track = "none"
-VAR chapter = 0
-VAR episode = 1
-VAR day = 1
 VAR ally_in_scene = false
 
-VAR analytics = 2
-VAR technical = 0
-VAR organisation = 0
-VAR leadership = 0
-VAR communication = 3
-VAR empathy = 0
-VAR business = 0
+// --- skills 0-10 ---
+VAR analytics = 3
+VAR technical = 2
+VAR organisation = 2
+VAR leadership = 1
+VAR communication = 2
+VAR empathy = 2
+VAR business = 1
 
+// --- factions 0-100 ---
 VAR team = 50
 VAR leadership_rep = 50
 VAR publisher = 50
 VAR players = 50
+
+// --- wellbeing 0-100 ---
 VAR energy = 80
 VAR burnout = 0
-VAR motivation = 55
+VAR motivation = 60
 
+// --- career ---
+VAR track = "none"
+VAR role = "Junior Data Analyst"
+VAR chapter = 0
+VAR episode = "0.1"
+
+// --- relationships: affinity -5..+5 ---
 VAR rel_marta = 0
 VAR rel_dana = 0
 VAR rel_helen = 0
@@ -36,15 +44,46 @@ VAR rel_viktor = 0
 VAR rel_ollie = 0
 VAR rel_sam = 0
 VAR rel_teo = 0
-VAR rel_lev = 0
-VAR rom_marta = 0
-VAR rom_dana = 0
-VAR rom_rina = 0
-VAR rom_viktor = 0
-VAR rom_ollie = 0
-VAR rom_sam = 0
-VAR rom_teo = 0
+VAR rel_lev = 1
 
+// --- romance stage: 0 none, 1 spark, 2 dating, 3 partners, -1 ended ---
+// Season 1 romanceable: dana, ollie, teo, rina. Not: marta, viktor, helen, lev, sam.
+VAR rom_dana = 0
+VAR rom_ollie = 0
+VAR rom_teo = 0
+VAR rom_rina = 0
+
+// --- key flags (k_ = shown in the chapter report) ---
+VAR k_clarified_brief = false
+VAR k_estimates_honest = false
+VAR k_owned_the_bug = false
+VAR k_told_helen_truth = false
+VAR k_teo_numbers = "none"
+VAR k_weekend_for_ollie = false
+VAR k_rated_dana = "none"
+VAR k_dana_promotion_fair = false
+VAR lead_live_events = "none"
+
+// --- social flags ---
+VAR went_to_quiz = false
+VAR karaoke_with = "none"
+VAR studied_sql = false
+VAR check_used = false
+VAR last_pick = ""
+VAR met_sam = false
+VAR went_to_meetup = false
+VAR helped_sam = false
+VAR viktor_first = "none"
+// --- engine HUD extras (not used by Season 1 story yet) ---
+VAR day = 1
+VAR rom_marta = 0
+VAR rom_viktor = 0
+VAR rom_sam = 0
+
+// ------------------------------------------------------------------
+// Helpers (SPEC §4.3). Skills, factions and characters are passed as strings:
+// gain("analytics", 1), rep("team", 3), rel("dana", 1).
+// ------------------------------------------------------------------
 === function clamp(value, low, high) ===
 ~ return MIN(high, MAX(low, value))
 
@@ -84,6 +123,7 @@ VAR rom_teo = 0
 { energy < 20:
     ~ burnout = clamp(burnout + 5, 0, 100)
 }
+~ ally_in_scene = false
 
 === function rep(faction, n) ===
 {
@@ -118,3 +158,31 @@ VAR rom_teo = 0
     - character == "lev":
         ~ rel_lev = clamp(rel_lev + n, -5, 5)
 }
+
+=== function lose(skill, n) ===
+{
+    - skill == "analytics":
+        ~ analytics = clamp(analytics - n, 0, 10)
+    - skill == "technical":
+        ~ technical = clamp(technical - n, 0, 10)
+    - skill == "organisation":
+        ~ organisation = clamp(organisation - n, 0, 10)
+    - skill == "leadership":
+        ~ leadership = clamp(leadership - n, 0, 10)
+    - skill == "communication":
+        ~ communication = clamp(communication - n, 0, 10)
+    - skill == "empathy":
+        ~ empathy = clamp(empathy - n, 0, 10)
+    - skill == "business":
+        ~ business = clamp(business - n, 0, 10)
+}
+
+=== function recover(n) ===
+~ burnout = clamp(burnout - n, 0, 100)
+
+=== function strain(n) ===
+~ burnout = clamp(burnout + n, 0, 100)
+
+=== function motivate(n) ===
+~ motivation = clamp(motivation + n, 0, 100)
+

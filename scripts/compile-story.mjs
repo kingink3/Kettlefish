@@ -3,7 +3,8 @@ import { dirname, resolve } from 'node:path';
 import { Compiler, CompilerOptions } from 'inkjs/full';
 import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
 
-const input = 'story/main.ink';
+// KETTLEFISH_STORY=story/demo-main.ink builds the engine demo (browser tests).
+const input = process.env.KETTLEFISH_STORY || 'story/main.ink';
 const output = 'public/story.json';
 const options = new CompilerOptions(input, [], true, null, new PosixFileHandler(dirname(input)));
 const compiler = new Compiler(readFileSync(input, 'utf8'), options);

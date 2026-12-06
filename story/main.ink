@@ -1,4 +1,7 @@
+// Kettlefish - Season 1 entry point.
 INCLUDE lib/state.ink
-INCLUDE demo.ink
+INCLUDE prologue.ink
+INCLUDE chapter1.ink
+INCLUDE chapter1b.ink
 
--> demo
+-> prologue
