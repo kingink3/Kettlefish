@@ -10,13 +10,16 @@
 Monday, 8:40. The office is almost empty. You open a blank note and remember Lev: write your list before anyone else writes it for you.
 What goes on top?
 * [Learn how the game makes money: payments, bundles, refunds. #icon: study]
+    ~ monday_focus = "money"
     ~ gain("business", 1)
     You spend the morning in the payments tables. By ten you know where the money comes from, and where it quietly leaks out.
 * [Meet everyone on the team for ten minutes and ask what hurts. #icon: social]
+    ~ monday_focus = "people"
     ~ rep("team", 3)
     ~ gain("empathy", 1)
     Ten conversations, ten different problems. Three of them are the same problem with different names.
 * [Map every dashboard and find the ones nobody trusts. #icon: work]
+    ~ monday_focus = "dashboards"
     ~ gain("analytics", 1)
     Out of thirty-one dashboards, nine are broken, six are duplicates and one is called "FINAL_v3_REAL".
 -
@@ -92,7 +95,11 @@ Or check the crash logs first. When retention drops right after a patch, it's us
 Marta's office is a glass box with one plant that is either very healthy or very fake.
 Viktor wants a churn dashboard for the publisher review. Who leaves, when, and what they bought before they left. # speaker: Marta
 He'll ask me for a date in an hour. So I'm asking you now. When? # speaker: Marta
-You have never seen the payments tables up close. They could be clean. They could be a swamp.
+{monday_focus == "money":
+    You spent Monday morning in the payments tables. You know where the money leaks. You don't know how much of the data is lying.
+- else:
+    You have never seen the payments tables up close. They could be clean. They could be a swamp.
+}
 * [Give a range with your assumptions and promise an update after day one. #icon: work]
     ~ last_pick = "range"
     ~ k_estimates_honest = true
@@ -389,7 +396,11 @@ Saturday. The outage schedule keeps your block dark until noon. You sit by the l
     The community channel: "Driftline fan meetup at the expo hall today, all staff welcome."
 }
 {met_sam:
-    Sam: "Sorry to write on a Saturday. The duplication bug - I reproduced it. 100% of the time. What do I do?"
+    {karaoke_with == "sam":
+        Sam: "Sorry to write on a Saturday. I didn't send it yesterday - I wanted to be sure first. I reproduced it. 100% of the time. Can you look?"
+    - else:
+        Sam: "Sorry to write on a Saturday. The duplication bug - I reproduced it. 100% of the time. What do I do?"
+    }
 }
 # evening
 * [Go to the fan meetup and talk to real players. #icon: social #cost: energy 10]

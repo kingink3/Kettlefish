@@ -74,6 +74,7 @@ VAR met_sam = false
 VAR went_to_meetup = false
 VAR helped_sam = false
 VAR helped_ollie = false
+VAR monday_focus = "none"
 VAR viktor_first = "none"
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1

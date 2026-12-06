@@ -116,7 +116,7 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
         # show: ollie pleased center
         I owe you. Seriously. Anything you need from the platform team, you ask me first. # speaker: Ollie
     }
-* [Find the root cause tonight instead of patching it all weekend. #check: technical 4 #icon: work]
+* [Find the root cause tonight instead of patching it all weekend. #check: technical 4 #cost: energy 10 #icon: work]
     ~ last_pick = "check"
     ~ check_used = true
     ~ spend_energy(10)
@@ -249,6 +249,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     # bg: riverside_evening
     # show: dana pleased center
     You walk along the embankment until your feet hurt, then end up at Lev's café after closing. Lev pretends not to see you, leaves the light on and goes home.
+    # bg: cafe_lev_night
     Whatever happens tomorrow - I don't want this to be weird. # speaker: Dana
     Then let's not make it weird. # speaker: You
     She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas from a man who has already gone home.
@@ -406,8 +407,13 @@ The same week, two offers.
 # hide: marta
 # bg: studio_kitchen
 # show: ollie neutral center
-Then Ollie, at the coffee machine, like it's an afterthought and very obviously isn't.
-Come to the platform team. We need someone who understands data AND the engine. Fewer meetings, harder problems, better coffee. # speaker: Ollie
+{rel_ollie < 0:
+    Then Ollie, at the coffee machine, not quite looking at you.
+    Viktor asked me to find someone for the platform team. Your name came up. Not from me. Fewer meetings, harder problems, better coffee. # speaker: Ollie
+- else:
+    Then Ollie, at the coffee machine, like it's an afterthought and very obviously isn't.
+    Come to the platform team. We need someone who understands data AND the engine. Fewer meetings, harder problems, better coffee. # speaker: Ollie
+}
 {helped_ollie && technical >= 4: You saved my pipeline. You're already one of us, you just haven't moved your desk. # speaker: Ollie}
 # hide: ollie
 -> track_decide
@@ -460,12 +466,12 @@ So. What did you learn about Kettlefish? # speaker: Lev
 - k_clarified_brief:
     You ask good questions. Now learn to give answers people can plan around: ranges, assumptions, early updates. # speaker: Lev #lev
 - else:
-    You work hard. Next chapter, try working on the right thing first. # speaker: Lev #lev
+    You've kept busy. Next chapter, try working on the right thing first. # speaker: Lev #lev
 }
 {
 - k_rated_dana == "undercut":
     # show: lev worried center
-    And Dana. You won a point with Viktor and paid with trust. Viktor forgets. Dana won't. # speaker: Lev #lev
+    And Dana. You won a point with Viktor and paid for it with trust. Points expire. That bill doesn't. # speaker: Lev #lev
 - k_dana_promotion_fair:
     # show: lev pleased center
     You let a fair process decide instead of a fight. That will matter more in the next chapter than you think. # speaker: Lev #lev
