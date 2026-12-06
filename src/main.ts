@@ -138,6 +138,8 @@ function render(instant = false) {
   element('roll').hidden = true;
   showNotices(frame.notices);
 
+  element('dialogue-scroll').scrollTop = 0;
+  element('choices').parentElement!.scrollTop = 0;
   element('choices').hidden = true;
   element('finish').hidden = true;
   advance().disabled = false;
@@ -325,6 +327,11 @@ try {
 }
 document.documentElement.dataset.fontSize = settings.fontSize;
 screen('title');
+const sceneMenu = element<HTMLDialogElement>('scene-menu');
+const menuTrigger = element<HTMLButtonElement>('menu-trigger');
+sceneMenu.onclick = (event) => {
+  if (event.target === sceneMenu) sceneMenu.close();
+};
 const openDialog = () => Array.from(document.querySelectorAll<HTMLDialogElement>('dialog[open]')).at(-1);
 syncTelegramBack = loadTelegram(
   () => !!openDialog() || !element('name').hidden,
@@ -368,12 +375,14 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-home]')
 for (const button of document.querySelectorAll<HTMLButtonElement>('[data-dialog]')) {
   button.onclick = () => {
     const id = button.dataset.dialog!;
+    if (sceneMenu.contains(button)) sceneMenu.close();
     if (id === 'saves') renderSlots();
     if (id === 'settings') drawSettings();
     if (id === 'status-sheet' && game) drawStatus(game);
     const dialog = element<HTMLDialogElement>(id);
     dialog.scrollTop = 0;
     dialog.showModal();
+    if (dialog === sceneMenu) menuTrigger.setAttribute('aria-expanded', 'true');
     syncTelegramBack();
     clearTimeout(autoTimer);
   };
@@ -402,6 +411,7 @@ element('confirm-reset').onclick = () => {
 
 for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog')) {
   dialog.addEventListener('close', () => {
+    if (dialog === sceneMenu) menuTrigger.setAttribute('aria-expanded', String(sceneMenu.open));
     if (dialog.id === 'chapter-report' && game && reportGame === game) {
       reportGame = null;
       game.dismissChapterReport();

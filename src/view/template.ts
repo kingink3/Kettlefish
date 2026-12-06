@@ -29,18 +29,24 @@ export const template = `
 
   <section id="scene" class="stage" hidden aria-label="Story scene">
     <header class="hud">
-      <button type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
+      <button id="status-trigger" type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
         <span class="career">
           <strong id="role"></strong>
           <span id="chapter"></span>
         </span>
         <span id="wellbeing" class="wellbeing"></span>
       </button>
-      <div class="scene-menu">
-        <button data-dialog="saves">Saves</button>
-        <button data-dialog="settings">Settings</button>
-      </div>
+      <button id="menu-trigger" class="menu-trigger" type="button" data-dialog="scene-menu"
+        aria-label="Menu" aria-haspopup="dialog" aria-controls="scene-menu" aria-expanded="false">☰</button>
     </header>
+    <dialog id="scene-menu" aria-label="Menu">
+      <div class="scene-menu-actions">
+        <button type="button" data-dialog="status-sheet">Status</button>
+        <button type="button" data-dialog="saves">Saves</button>
+        <button type="button" data-dialog="settings">Settings</button>
+        <button type="button" data-home>Back to title</button>
+      </div>
+    </dialog>
 
     <div class="scenery" id="scenery">
       <div id="background" class="image-layer"></div>
@@ -53,11 +59,15 @@ export const template = `
         <h2>Lev’s review</h2>
       </div>
       <div id="speaker" class="speaker" hidden></div>
-      <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
-        <span id="dialogue-text" aria-hidden="true"></span>
-        <span id="advance-hint" class="advance-hint" aria-hidden="true">↓</span>
-      </button>
+      <div id="dialogue-scroll" class="dialogue-scroll" tabindex="0" role="group" aria-label="Dialogue text">
+        <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
+          <span id="dialogue-text" aria-hidden="true"></span>
+        </button>
+      </div>
+      <span id="advance-hint" class="advance-hint" aria-hidden="true">↓</span>
       <p id="dialogue-accessible" class="sr-only" aria-live="polite"></p>
+    </div>
+    <div class="scene-actions">
       <div id="choices" class="choices" aria-label="Choices" hidden></div>
       <button id="finish" type="button" data-home hidden>Back to title</button>
     </div>

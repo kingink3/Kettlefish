@@ -82,18 +82,16 @@ function buildBars() {
   return wellbeing.map((meter) => {
     const item = document.createElement('span');
     item.className = 'meter ' + meter.id;
-    const label = document.createElement('span');
-    const name = document.createElement('span');
-    name.textContent = meter.label;
-    const count = document.createElement('span');
-    label.append(name, count);
+    const icon = document.createElement('span');
+    icon.textContent = meter.icon;
+    icon.setAttribute('aria-hidden', 'true');
     const bar = document.createElement('meter');
     bar.min = meter.min;
     bar.max = meter.max;
     bar.setAttribute('aria-label', meter.label);
-    item.append(label, bar);
+    item.append(icon, bar);
     element('wellbeing').append(item);
-    return { ...meter, item, count, bar };
+    return { ...meter, item, bar };
   });
 }
 
@@ -140,17 +138,22 @@ export function drawStage(game: Game) {
     layer.show(portraitPath(character, emotion));
   }
 
-  element('role').textContent = String(game.read('role') ?? '');
-  element('chapter').textContent = 'Chapter ' + game.read('chapter') + ' · Episode ' + game.read('episode');
-  for (const { id, min, max, item, bar, count } of bars) {
+  const role = String(game.read('role') ?? '');
+  element('role').textContent = role;
+  element('role').title = role;
+  const chapter = 'Ch ' + game.read('chapter') + ' · ' + game.read('episode');
+  element('chapter').textContent = chapter;
+  const values = bars.map(({ id, label, min, max, item, bar }) => {
     const value = clamp(Number(game.read(id)), min, max);
     const warning = id === 'burnout' && value >= 50;
     item.classList.toggle('warning', warning);
     if (warning) bar.setAttribute('aria-valuetext', value + ' of ' + max + ', elevated');
     else bar.removeAttribute('aria-valuetext');
-    count.textContent = String(value);
+    item.title = label + ' ' + value + ' / ' + max + (warning ? ' (elevated)' : '');
     bar.value = value;
-  }
+    return item.title;
+  });
+  element('status-trigger').setAttribute('aria-description', [role, chapter, ...values].join('. '));
 }
 
 const activityIcons: Record<string, string> = { study: '▤', rest: '☾', social: '♫', romance: '♥', work: '⚒' };
