@@ -128,6 +128,7 @@ export const en = {
   k_weekend_for_ollie: "Made time for Ollie over the weekend",
   k_rated_dana: "Dana’s performance review",
   k_dana_promotion_fair: "Handled Dana’s promotion fairly",
+  k_lead_live_events: "Live Events lead",
   yes: "Yes",
   no: "No",
   fair: "Fair",

@@ -62,7 +62,7 @@ VAR k_teo_numbers = "none"
 VAR k_weekend_for_ollie = false
 VAR k_rated_dana = "none"
 VAR k_dana_promotion_fair = false
-VAR lead_live_events = "none"
+VAR k_lead_live_events = "none"
 
 // --- social flags ---
 VAR went_to_quiz = false
@@ -73,6 +73,7 @@ VAR last_pick = ""
 VAR met_sam = false
 VAR went_to_meetup = false
 VAR helped_sam = false
+VAR helped_ollie = false
 VAR viktor_first = "none"
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1

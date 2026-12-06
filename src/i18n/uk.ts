@@ -130,6 +130,7 @@ export const uk = {
   k_weekend_for_ollie: "Час для Оллі на вихідних",
   k_rated_dana: "Оцінка роботи Дани",
   k_dana_promotion_fair: "Справедливе рішення щодо підвищення Дани",
+  k_lead_live_events: "Хто очолив команду ігрових подій",
   yes: "Так",
   no: "Ні",
   fair: "Справедлива оцінка",
