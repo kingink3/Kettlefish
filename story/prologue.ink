@@ -4,7 +4,7 @@
 ~ chapter = 0
 ~ episode = "0.1"
 # title: Prologue - First Week
-# bg: keyart_driftline
+# bg: openspace_day
 Kettlefish. A hundred and forty people, one live game, and a flooded world full of boats.
 Driftline has two million players, a publisher that pays by milestone, and a server bill nobody likes to talk about.
 On Monday it also has you.
@@ -63,8 +63,8 @@ He's gone before you can ask anything else, already filming a short video for th
     You send him one chart on Thursday: yes, they hate the prices, and the loudest ones are the players who pay the most.
     # show: teo pleased right
     That's exactly my argument for the publisher. You're my new favourite person. # speaker: Teo
-    ~ rel(rel_teo, 1)
-    ~ gain(communication, 1)
+    ~ rel("teo", 1)
+    ~ gain("communication", 1)
     ~ spend_energy(5)
 * [Stay late tonight and send him a full sentiment report by morning. #cost: energy 20]
     ~ last_pick = "overdeliver"
@@ -75,8 +75,8 @@ He's gone before you can ask anything else, already filming a short video for th
     Whoa. This is... a lot. Thanks! I'll read it... at some point. # speaker: Teo
     On Friday he shows the publisher one slide out of forty. The one with the bait prices.
     He needed one number. You gave him forty slides and a bad night's sleep.
-    ~ rel(rel_teo, 1)
-    ~ gain(analytics, 1)
+    ~ rel("teo", 1)
+    ~ gain("analytics", 1)
 * [Put it after Marta's tasks. "Whenever" means it can wait. #icon: rest]
     ~ last_pick = "wait"
     You spend the week learning the data warehouse. It's useful. Nobody asks.
@@ -84,8 +84,8 @@ He's gone before you can ask anything else, already filming a short video for th
     # show: teo angry right
     The publisher call is in twenty minutes. Do you have anything? Anything at all? # speaker: Teo
     You have nothing. He goes in with nothing and comes out with a frown you will see again.
-    ~ rel(rel_teo, -1)
-    ~ rep(team, -3)
+    ~ rel("teo", -1)
+    ~ rep("team", -3)
 -
 # hide: all
 -> all_hands
@@ -115,7 +115,7 @@ You tell him about Marta who gives no instructions, Dana who gives numbers witho
     # show: lev pleased center
     You asked what it was for. Most people don't - they're afraid of looking slow. # speaker: Lev #lev
     A request without a deadline is a question, not a gift. Asking cost you five minutes and saved you three days. # speaker: Lev #lev
-    ~ rel(rel_lev, 1)
+    ~ rel("lev", 1)
 - last_pick == "overdeliver":
     A night of work for a "whenever". Your report was good, and nobody needed most of it. # speaker: Lev #lev
     Next time ask what decision the work feeds. The decision tells you the size of the job. # speaker: Lev #lev

@@ -1,0 +1,148 @@
+import { labelFor, meterById } from '../config/meters.ts';
+
+export const positions = ['left', 'center', 'right'] as const;
+export type Position = typeof positions[number];
+export type Portrait = { character: string; emotion: string };
+export type Scene = { background: string | null; portraits: Partial<Record<Position, Portrait>> };
+
+const assetId = /^[a-z][a-z0-9_]*$/;
+
+export function isAssetId(value: unknown): value is string {
+  return typeof value === 'string' && assetId.test(value);
+}
+
+export function backgroundPath(id: string) {
+  return 'assets/backgrounds/bg_' + id + '.webp';
+}
+
+export function portraitPath(character: string, emotion: string) {
+  return 'assets/characters/' + character + '_' + emotion + '.webp';
+}
+
+export type LineTag =
+  | { kind: 'bg' | 'hide' | 'speaker' | 'title' | 'toast' | 'event' | 'chapter_end'; value: string }
+  | { kind: 'show'; position: Position; character: string; emotion: string }
+  | { kind: 'lev' | 'evening' };
+
+function splitTag(tag: string) {
+  const match = /^([a-z_]+)(?:\s*:\s*(.*))?$/.exec(tag.trim());
+  if (!match || match[2] === '') throw new Error('Malformed tag: ' + tag);
+  return { name: match[1], value: match[2] };
+}
+
+export function parseLineTags(tags: readonly string[] = []): LineTag[] {
+  return tags.map((tag) => {
+    const { name, value } = splitTag(tag);
+    if (value === undefined && (name === 'lev' || name === 'evening')) return { kind: name };
+    if (value) {
+      switch (name) {
+        case 'bg':
+        case 'hide':
+        case 'event':
+          if (isAssetId(value)) return { kind: name, value };
+          break;
+        case 'speaker':
+        case 'title':
+        case 'toast':
+          return { kind: name, value };
+        case 'chapter_end':
+          if (/^\d+$/.test(value)) return { kind: name, value };
+          break;
+        case 'show': {
+          const [character, emotion, position, extra] = value.split(/\s+/);
+          if (!extra && isAssetId(character) && isAssetId(emotion) && positions.includes(position as Position)) {
+            return { kind: name, position: position as Position, character, emotion };
+          }
+          break;
+        }
+      }
+    }
+    throw new Error('Unknown or invalid line tag: ' + tag);
+  });
+}
+
+export function taggedAssets(tags: LineTag[]) {
+  return tags.flatMap((tag) => {
+    if (tag.kind === 'bg') return [backgroundPath(tag.value)];
+    if (tag.kind === 'show') return [portraitPath(tag.character, tag.emotion)];
+    return [];
+  });
+}
+
+export function updateScene(scene: Scene, tags: LineTag[]): Scene {
+  const next = { background: scene.background, portraits: { ...scene.portraits } };
+  for (const tag of tags) {
+    if (tag.kind === 'bg') next.background = tag.value;
+    if (tag.kind === 'hide' && tag.value === 'all') next.portraits = {};
+    if (tag.kind === 'hide' || tag.kind === 'show') {
+      const character = tag.kind === 'show' ? tag.character : tag.value;
+      for (const position of positions) {
+        if (next.portraits[position]?.character === character) delete next.portraits[position];
+      }
+    }
+    if (tag.kind === 'show') next.portraits[tag.position] = { character: tag.character, emotion: tag.emotion };
+  }
+  return next;
+}
+
+type Scalar = string | boolean | number;
+type Operator = '>=' | '<=' | '>' | '<' | '==' | '!=' | '=';
+export type Requirement = { id: string; operator: Operator; value: Scalar };
+type Amount = { id: string; amount: number };
+export type ChoiceTags = { requirements: Requirement[]; check?: Amount; cost?: Amount; icon?: string; romance: boolean };
+export type ReadVariable = (id: string) => unknown;
+
+export function parseRequirement(raw: string): Requirement {
+  const match = /^([a-z][a-z0-9_]*)\s*(>=|<=|==|!=|>|<|=)\s*(-?\d+(?:\.\d+)?|true|false|"(?:[^"\\]|\\.)*")$/.exec(raw.trim());
+  if (!match) throw new Error('Invalid requirement: ' + raw);
+  const operator = match[2] as Operator;
+  const value: Scalar = JSON.parse(match[3]);
+  if ((['>', '<', '>=', '<='].includes(operator) && typeof value !== 'number')
+    || (typeof value === 'number' && !Number.isFinite(value))) throw new Error('Invalid requirement: ' + raw);
+  return { id: match[1], operator, value };
+}
+
+export function meetsRequirement({ id, operator, value }: Requirement, read: ReadVariable) {
+  const actual = read(id);
+  if (actual === null || actual === undefined) throw new Error('Unknown requirement variable: ' + id);
+  if (operator === '==' || operator === '=') return actual === value;
+  if (operator === '!=') return actual !== value;
+  if (typeof actual !== 'number' || typeof value !== 'number') throw new Error('Requirement expects a number: ' + id);
+  switch (operator) {
+    case '>=': return actual >= value;
+    case '<=': return actual <= value;
+    case '>': return actual > value;
+    case '<': return actual < value;
+  }
+}
+
+export function requirementLabel({ id, operator, value }: Requirement) {
+  const sign = ({ '>=': '', '<=': '≤ ', '>': '> ', '<': '< ', '==': '= ', '=': '= ', '!=': '≠ ' })[operator];
+  return labelFor(id) + ' ' + sign + value;
+}
+
+export function parseChoiceTags(tags: readonly string[] = []): ChoiceTags {
+  const result: ChoiceTags = { requirements: [], romance: false };
+  for (const tag of tags) {
+    const { name, value } = splitTag(tag);
+    if (name === 'romance' && value === undefined) {
+      result.romance = true;
+    } else if (name === 'req' && value) {
+      result.requirements.push(parseRequirement(value));
+    } else if ((name === 'check' || name === 'cost') && value) {
+      const match = /^([a-z][a-z0-9_]*)\s+(\d+)$/.exec(value);
+      const meter = match && meterById.get(match[1]);
+      const amount = match ? Number(match[2]) : NaN;
+      if (!match || !meter || !Number.isSafeInteger(amount) || result[name]
+        || (name === 'check' && (meter.group !== 'Skills' || amount > meter.max))) {
+        throw new Error('Invalid ' + name + ' tag: ' + tag);
+      }
+      result[name] = { id: match[1], amount };
+    } else if (name === 'icon' && value && ['study', 'rest', 'social', 'romance', 'work'].includes(value)) {
+      result.icon = value;
+    } else {
+      throw new Error('Unknown or invalid choice tag: ' + tag);
+    }
+  }
+  return result;
+}

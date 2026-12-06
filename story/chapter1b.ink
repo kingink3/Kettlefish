@@ -26,18 +26,18 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     You're going to make the campaign look like a failure. # speaker: Teo
     It made thirty thousand players. The bundle cost us some. Both are true, and Viktor should hear both from us, not from the board. # speaker: You
     On Thursday Viktor uses your slide. A board member asks about the bundle. Viktor has the answer ready in one sentence, because it's on the slide.
-    ~ rep(leadership_rep, 3)
-    ~ rel(rel_teo, -1)
-    ~ rel(rel_dana, 1)
-    ~ gain(business, 1)
+    ~ rep("leadership_rep", 3)
+    ~ rel("teo", -1)
+    ~ rel("dana", 1)
+    ~ gain("business", 1)
 * [Remove the refunds but put the full number in a footnote. #icon: work]
     ~ last_pick = "footnote"
     ~ k_teo_numbers = "footnote"
     # show: teo pleased right
     Perfect. Nobody reads footnotes. # speaker: Teo
     Someone on the board reads footnotes. She reads it out loud. Viktor's face doesn't move, which is worse than if it did.
-    ~ rel(rel_teo, 1)
-    ~ rep(leadership_rep, -3)
+    ~ rel("teo", 1)
+    ~ rep("leadership_rep", -3)
 * [Rebuild the chart so refunds sit with the broken bundle, not the campaign. #req: analytics>=4 #icon: work]
     ~ last_pick = "rebuilt"
     ~ k_teo_numbers = "rebuilt"
@@ -46,10 +46,10 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     That's... actually fair to everyone. How did you do that? # speaker: Teo
     # show: dana pleased left
     Show me the query later. I want to steal it. # speaker: Dana
-    ~ rel(rel_teo, 1)
-    ~ rel(rel_dana, 1)
-    ~ rep(leadership_rep, 5)
-    ~ gain(analytics, 1)
+    ~ rel("teo", 1)
+    ~ rel("dana", 1)
+    ~ rep("leadership_rep", 5)
+    ~ gain("analytics", 1)
 * [Refuse, and tell Marta that Teo asked you to hide refunds. #icon: work]
     ~ last_pick = "escalate"
     ~ k_teo_numbers = "escalated"
@@ -57,8 +57,8 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     # show: marta worried center
     Marta listens, then sighs.
     I'll talk to him. But next time talk to him first. He's not a villain. He's scared of Viktor, like everyone with a slide on Thursday. # speaker: Marta
-    ~ rel(rel_teo, -2)
-    ~ rel(rel_marta, 1)
+    ~ rel("teo", -2)
+    ~ rel("marta", 1)
 -
 # hide: all
 {
@@ -87,8 +87,8 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
 * [Help on Saturday, and say clearly that Sunday is yours. #icon: work #cost: energy 15]
     ~ last_pick = "boundary"
     ~ spend_energy(15)
-    ~ rel(rel_ollie, 1)
-    ~ gain(technical, 1)
+    ~ rel("ollie", 1)
+    ~ gain("technical", 1)
     Saturday, then. Sunday I'm offline. Really offline. # speaker: You
     # show: ollie pleased center
     Deal. One day with you beats three days alone with this thing. # speaker: Ollie
@@ -100,8 +100,8 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
     ~ k_weekend_for_ollie = true
     ~ spend_energy(30)
     ~ strain(8)
-    ~ rel(rel_ollie, 2)
-    ~ gain(technical, 1)
+    ~ rel("ollie", 2)
+    ~ gain("technical", 1)
     Two days of logs, cold pizza and Ollie's terrible playlists. You learn more about networks in forty hours than in the rest of your life.
     On Sunday at 23:00 the graphs come back to life. Ollie stands up and does a short, terrible victory dance.
     {romance_enabled && rom_ollie == 1:
@@ -122,8 +122,8 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
         At 22:15 you find it: a timezone bug in one join that only breaks after the clocks change. One line. The pipeline is green by midnight.
         # show: ollie pleased center
         One line. I spent six hours on it. Who ARE you? # speaker: Ollie
-        ~ rel(rel_ollie, 2)
-        ~ gain(technical, 1)
+        ~ rel("ollie", 2)
+        ~ gain("technical", 1)
         ~ rest(10)
     - else:
         You chase a theory about the message queue until 3 a.m. It's wrong. It's beautifully, thoroughly wrong.
@@ -139,8 +139,8 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
     # show: ollie angry center
     Viktor doesn't do "late". He does "who's responsible". Forget it, I'll manage. # speaker: Ollie
     He manages. On Monday he looks like a ghost, and he doesn't sit next to you at lunch.
-    ~ rel(rel_ollie, -1)
-    ~ gain(organisation, 1)
+    ~ rel("ollie", -1)
+    ~ gain("organisation", 1)
 -
 # hide: all
 {
@@ -182,16 +182,16 @@ The room is very quiet. Somewhere outside, a printer jams.
     # show: viktor neutral center
     Balanced. Specific. Fine. # speaker: Viktor
     He writes one word on a sticky note. You can't read it upside down.
-    ~ gain(leadership, 1)
-    ~ rep(leadership_rep, 2)
+    ~ gain("leadership", 1)
+    ~ rep("leadership_rep", 2)
 * [Only praise her. Peers shouldn't rate each other for the boss. #icon: work]
     ~ last_pick = "praise"
     ~ k_rated_dana = "praised"
     She's excellent. And I'd rather not rank colleagues behind their backs - I'd say the same to her face. # speaker: You
     # show: viktor angry center
     I didn't ask for loyalty, I asked for data. Loyalty I can get from a dog. # speaker: Viktor
-    ~ rep(leadership_rep, -3)
-    ~ rel(rel_dana, 1)
+    ~ rep("leadership_rep", -3)
+    ~ rel("dana", 1)
 * [Hint that Dana struggles with people. It's true enough, and it helps you. #icon: work]
     ~ last_pick = "undercut"
     ~ k_rated_dana = "undercut"
@@ -199,7 +199,7 @@ The room is very quiet. Somewhere outside, a printer jams.
     # show: viktor pleased center
     Useful. Thank you. # speaker: Viktor
     You leave the office with a strange taste in your mouth, like you bit a coin.
-    ~ rep(leadership_rep, 3)
+    ~ rep("leadership_rep", 3)
     ~ motivate(-5)
 -
 # hide: all
@@ -249,7 +249,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     Then let's not make it weird. # speaker: You
     She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas from a man who has already gone home.
     ~ rom_dana = 2
-    ~ rel(rel_dana, 1)
+    ~ rel("dana", 1)
 * {romance_enabled && rom_ollie >= 1} [Dinner with Ollie. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
     ~ motivate(10)
@@ -262,7 +262,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     He kisses you, slowly this time, like there's nowhere else to be.
     The door closes. The rest of the night stays behind it.
     ~ rom_ollie = 3
-    ~ rel(rel_ollie, 1)
+    ~ rel("ollie", 1)
     ~ rest(10)
 * {romance_enabled && rom_teo >= 1} [Terrible wine on Teo's rooftop. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
@@ -272,11 +272,11 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     The scheduled outage hits his district at nine. The whole city goes dark below you, and the stars come out like someone switched them on.
     Teo stops talking for once. Then he kisses you, and it's the least performed thing he has ever done.
     ~ rom_teo = 2
-    ~ rel(rel_teo, 1)
+    ~ rel("teo", 1)
 * [Prepare for tomorrow: what you've done and what you'd do as lead. #icon: study #cost: energy 10]
     ~ spend_energy(10)
-    ~ gain(organisation, 1)
-    ~ gain(leadership, 1)
+    ~ gain("organisation", 1)
+    ~ gain("leadership", 1)
     # bg: home_blackout
     One page. Three wins, two mistakes, one plan for the first month. You read it out loud to the fridge. The fridge seems convinced.
 * [Rest. Whatever happens, happens. #icon: rest]
@@ -321,10 +321,10 @@ So. How do you want to do this? # speaker: Dana
         ~ lead_live_events = "dana"
         Marta reads both twice. Dana. {player_name}, your plan has better questions. Hers has more answers. Next time. # speaker: Marta
         It stings. But the process was clean, and you were part of it.
-        ~ rel(rel_dana, 1)
+        ~ rel("dana", 1)
     }
-    ~ rel(rel_marta, 2)
-    ~ gain(leadership, 1)
+    ~ rel("marta", 2)
+    ~ gain("leadership", 1)
 * [Step back for Dana - she's been here longer and wants it more. #icon: work]
     ~ last_pick = "step_back"
     ~ k_dana_promotion_fair = true
@@ -335,8 +335,8 @@ So. How do you want to do this? # speaker: Dana
     I'm sure. Just don't make me regret it. # speaker: You
     # show: marta worried center
     When Marta comes back she looks at you a little longer than at Dana. Did you choose, or did you give up? You're not entirely sure yourself.
-    ~ rel(rel_dana, 2)
-    ~ gain(empathy, 1)
+    ~ rel("dana", 2)
+    ~ gain("empathy", 1)
     ~ motivate(-5)
 * [Make your case for yourself, with your wins on the table. #icon: work]
     ~ last_pick = "pitch"
@@ -347,14 +347,14 @@ So. How do you want to do this? # speaker: Dana
         # show: dana angry left
         And what you told Viktor about me. That was part of your case too, right? # speaker: Dana
         You get the role. You lose something that will be much harder to get back.
-        ~ rel(rel_dana, -3)
-        ~ rep(team, -5)
+        ~ rel("dana", -3)
+        ~ rep("team", -5)
     - else:
         # show: dana neutral left
         Good pitch. I'd have made the same one. Congratulations - I'll be watching. Closely. # speaker: Dana
-        ~ rel(rel_dana, -1)
+        ~ rel("dana", -1)
     }
-    ~ gain(leadership, 1)
+    ~ gain("leadership", 1)
 -
 {rom_dana >= 2:
     Later, Dana catches you in the corridor and squeezes your hand. Dinner on Friday. Whoever leads, you're paying. # speaker: Dana
@@ -408,14 +408,14 @@ Two paths. Both real. Neither is a mistake.
     }
     # show: marta pleased center
     Good. Your first problem starts on Monday. It's called "people". # speaker: Marta
-    ~ rel(rel_marta, 1)
+    ~ rel("marta", 1)
 * [Engineering: go deep into data and the game's technology. #icon: study]
     ~ track = "engineering"
     ~ role = "Data Engineer, Platform"
     # show: ollie pleased center
     Bring a mug. The servers don't sleep, so neither do we. Kidding. Mostly. # speaker: Ollie
     {rom_ollie >= 2: He squeezes your shoulder on the way out, a second longer than a colleague would.}
-    ~ rel(rel_ollie, 1)
+    ~ rel("ollie", 1)
 * [Ask Lev first. #icon: social]
     # hide: all
     # bg: cafe_lev

@@ -1,0 +1,184 @@
+import { readFileSync } from 'node:fs';
+import { dirname } from 'node:path';
+import { Compiler, CompilerOptions } from 'inkjs/full';
+import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
+import { describe, expect, it } from 'vitest';
+import { Game } from '../src/engine/game.ts';
+import { checkChance, clamp, meterToasts, nextRandom } from '../src/engine/rules.ts';
+import { fingerprint, readSave, writeSave } from '../src/engine/saves.ts';
+import {
+  meetsRequirement, parseChoiceTags, parseLineTags, parseRequirement, requirementLabel, taggedAssets, updateScene,
+} from '../src/engine/tags.ts';
+import { playBots } from '../scripts/bots.ts';
+
+const state = readFileSync('story/lib/state.ink', 'utf8');
+
+function compileInline(body: string) {
+  const functionStart = state.indexOf('=== function');
+  const source = state.slice(0, functionStart) + body + '\n' + state.slice(functionStart);
+  const compiler = new Compiler(source);
+  try {
+    return compiler.Compile().ToJson()!;
+  } catch (error) {
+    if (compiler.errors.length) throw new Error(compiler.errors.join('\n'), { cause: error });
+    throw error;
+  }
+}
+
+function fixture(path: string) {
+  return new Compiler(readFileSync(path, 'utf8'),
+    new CompilerOptions(path, [], true, null, new PosixFileHandler(dirname(path)))).Compile().ToJson()!;
+}
+
+const demo = fixture('story/demo-main.ink');
+
+function gameAtReport(seed = 1234) {
+  const game = new Game(demo, seed);
+  game.start('Alex', true);
+  while (game.story.canContinue && game.choices().length === 0) game.advance();
+  return game;
+}
+
+describe('checks and requirements', () => {
+  it('uses missing points, the ally bonus, and the 10–90 bounds', () => {
+    expect(checkChance(4, 4, false)).toBe(50);
+    expect(checkChance(3, 4, false)).toBe(40);
+    expect(checkChance(3, 4, true)).toBe(50);
+    expect(checkChance(7, 4, true)).toBe(60);
+    expect(checkChance(0, 10, false)).toBe(10);
+    expect(checkChance(0, 10, true)).toBe(10);
+    expect(clamp(100, 10, 90)).toBe(90);
+    expect(nextRandom(123).value).toBeGreaterThanOrEqual(0);
+    expect(nextRandom(123).value).toBeLessThan(1);
+  });
+
+  it('parses numeric, boolean and string requirements and combines multiple tags', () => {
+    const tags = parseChoiceTags(['req: analytics >= 4', 'req: energy < 50', 'req: flag == true']);
+    const values: Record<string, unknown> = { analytics: 4, energy: 50, flag: true, track: 'engineering' };
+    const read = (id: string) => values[id];
+    expect(tags.requirements.map((req) => meetsRequirement(req, read))).toEqual([true, false, true]);
+    expect(requirementLabel(tags.requirements[0])).toBe('Analytics 4');
+    expect(meetsRequirement(parseRequirement('track != "management"'), read)).toBe(true);
+    expect(meetsRequirement(parseRequirement('energy <= 50'), read)).toBe(true);
+    expect(() => parseRequirement('analytics >>> 4')).toThrow('Invalid requirement');
+    expect(() => parseRequirement('analytics >= "4"')).toThrow('Invalid requirement');
+    expect(() => meetsRequirement(parseRequirement('fake >= 4'), read)).toThrow('Unknown requirement variable');
+  });
+});
+
+describe('Ink integration', () => {
+  it('parses and applies line tags and rejects misspelled tags', () => {
+    const tags = parseLineTags([
+      'bg: openspace_day', 'show: marta pleased left', 'speaker: Marta', 'show: marta neutral right',
+      'lev', 'chapter_end: 0', 'evening', 'title: First shift', 'toast: Hello', 'event: hello',
+    ]);
+    expect(taggedAssets(tags)).toEqual([
+      'assets/backgrounds/bg_openspace_day.webp',
+      'assets/characters/marta_pleased.webp',
+      'assets/characters/marta_neutral.webp',
+    ]);
+    const scene = updateScene({ background: null, portraits: {} }, tags);
+    expect(scene.portraits).toEqual({ right: { character: 'marta', emotion: 'neutral' } });
+    expect(updateScene(scene, parseLineTags(['hide: all'])).portraits).toEqual({});
+    expect(() => parseLineTags(['speker: Marta'])).toThrow('Unknown or invalid line tag');
+    expect(() => parseChoiceTags(['cost: missing 10'])).toThrow('Invalid cost tag');
+  });
+
+  it('clamps Ink helpers and reports actual meter changes', () => {
+    const source = [
+      '~ analytics = 2',
+      '~ motivation = 25',
+      '~ gain("analytics", 4)',
+      '~ motivation = 75',
+      '~ gain("analytics", 1)',
+      '~ gain("technical", 20)',
+      '~ spend_energy(100)',
+      '~ end_episode()',
+      '~ rest(10)',
+      '~ rep("team", 100)',
+      '~ rel("ollie", -20)',
+      'The helpers have run.',
+      '-> END',
+    ].join('\n');
+    const game = new Game(compileInline(source), 1);
+    game.start('Alex', true);
+    expect(game.read('analytics')).toBe(6);
+    expect(game.read('technical')).toBe(10);
+    expect(game.read('energy')).toBe(10);
+    expect(game.read('burnout')).toBe(5);
+    expect(game.read('team')).toBe(100);
+    expect(game.read('rel_ollie')).toBe(-5);
+    expect(game.frame.notices).toContain('−70 Energy');
+    expect(game.frame.notices).toContain('+50 Team');
+    expect(meterToasts({ energy: 80, rom_ollie: 0 }, { energy: 80, rom_ollie: 1 }, false)).toEqual([]);
+  });
+
+  it('shows the cost, preserves disabled choices, and uses Ink to spend energy', () => {
+    const game = gameAtReport();
+    const [required, check, cost] = game.choices();
+    expect(required.enabled).toBe(false);
+    expect(() => game.choose(required.index)).toThrow('unavailable');
+    expect(check.chance).toBe(40);
+    expect(cost.cost).toEqual({ id: 'energy', amount: 10 });
+    game.choose(cost.index);
+    expect(game.read('energy')).toBe(70);
+    expect(game.frame.notices).toContain('−10 Energy');
+  });
+
+  it('uses the engine romance tag independently of Ink choice guards', () => {
+    const source = '\nChoose.\n* [Flirt. # romance] -> END\n* [Say goodnight.] -> END\n';
+    const game = new Game(compileInline(source), 1);
+    game.start('Alex', false);
+    expect(game.choices().map((choice) => choice.text)).toEqual(['Say goodnight.']);
+    game.setRomance(true);
+    expect(game.choices().map((choice) => choice.text)).toEqual(['Flirt.', 'Say goodnight.']);
+  });
+
+  it('round-trips the exact frame, choice tags, Ink state and next check roll', () => {
+    const first = gameAtReport();
+    const storyId = fingerprint(demo);
+    const entries = new Map<string, string>();
+    const storage = {
+      getItem: (key: string) => entries.get(key) ?? null,
+      setItem: (key: string, value: string) => entries.set(key, value),
+    } as Storage;
+
+    writeSave(storage, 'auto', first.save(storyId));
+    expect(readSave(storage, 1, storyId)).toBeNull();
+    expect(readSave(storage, 'auto', 'unrelated-story')).toBeNull();
+    const restored = Game.restore(demo, readSave(storage, 'auto', storyId)!);
+    expect(restored.frame).toEqual(first.frame);
+    expect(restored.scene).toEqual(first.scene);
+    expect(restored.choices()).toEqual(first.choices());
+    expect(restored.read('player_name')).toBe('Alex');
+    const check = first.choices().find((option) => option.check)!;
+    const roll = first.choose(check.index);
+    expect(roll).toEqual(restored.choose(check.index));
+    expect(restored.frame).toEqual(first.frame);
+    expect(restored.read('check_result')).toBe(roll?.success);
+    expect(restored.read('check_chance')).toBe(40);
+    writeSave(storage, 3, restored.save(storyId));
+    expect(readSave(storage, 3, storyId)?.frame).toEqual(restored.frame);
+  });
+});
+
+describe('bot playtests', () => {
+  it('reaches the ending and both skill-check outcomes', () => {
+    const { branches, endings } = playBots(demo, 40);
+    expect(Array.from(endings.values())).toEqual([40]);
+    expect(Array.from(branches.keys()).some((key) => key.endsWith('check passed'))).toBe(true);
+    expect(Array.from(branches.keys()).some((key) => key.endsWith('check failed'))).toBe(true);
+  });
+
+  it('fails on a runtime dead end or missing art', () => {
+    expect(() => playBots(fixture('tests/fixtures/dead-end.ink'), 1)).toThrow('Dead end');
+    expect(() => playBots(fixture('tests/fixtures/missing-asset.ink'), 1)).toThrow('Missing asset');
+  });
+
+  it('fails on invalid Ink values and unknown tags', () => {
+    const invalid = compileInline('~ energy = 101\nA line.\n-> END\n');
+    const tagged = compileInline('A line. # unknown\n-> END\n');
+    expect(() => playBots(invalid, 1)).toThrow('energy outside');
+    expect(() => playBots(tagged, 1)).toThrow('Unknown or invalid line tag');
+  });
+});

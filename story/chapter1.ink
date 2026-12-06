@@ -10,14 +10,14 @@
 Monday, 8:40. The office is almost empty. You open a blank note and remember Lev: write your list before anyone else writes it for you.
 What goes on top?
 * [Learn how the game makes money: payments, bundles, refunds. #icon: study]
-    ~ gain(business, 1)
+    ~ gain("business", 1)
     You spend the morning in the payments tables. By ten you know where the money comes from, and where it quietly leaks out.
 * [Meet everyone on the team for ten minutes and ask what hurts. #icon: social]
-    ~ rep(team, 3)
-    ~ gain(empathy, 1)
+    ~ rep("team", 3)
+    ~ gain("empathy", 1)
     Ten conversations, ten different problems. Three of them are the same problem with different names.
 * [Map every dashboard and find the ones nobody trusts. #icon: work]
-    ~ gain(analytics, 1)
+    ~ gain("analytics", 1)
     Out of thirty-one dashboards, nine are broken, six are duplicates and one is called "FINAL_v3_REAL".
 -
 -> ep_1_1
@@ -47,9 +47,9 @@ Or check the crash logs first. When retention drops on a Tuesday, it's usually m
     With the scope that small, you have time for Ollie's crash logs. They show it: the tutorial crashes on cheap Android phones.
     You send one chart at 12:40 and one sentence: "New Android players, tutorial crash, here's the log."
     Pausing the event won't help, then. Ollie, it's yours. Thanks, {player_name}. # speaker: Marta
-    ~ rel(rel_marta, 1)
-    ~ rel(rel_ollie, 1)
-    ~ gain(communication, 1)
+    ~ rel("marta", 1)
+    ~ rel("ollie", 1)
+    ~ gain("communication", 1)
     ~ spend_energy(5)
 * [Send a rough but honest answer by lunch and say what you haven't checked yet. #icon: work]
     ~ last_pick = "rough"
@@ -57,7 +57,7 @@ Or check the crash logs first. When retention drops on a Tuesday, it's usually m
     You run Dana's cohort split and send it at noon with three lines: what you know, what you don't, what you'd check next.
     # show: marta neutral center
     Fine. The crash idea is good, check it. And next time ask me what I need it for. I would have told you to skip the cohort split. # speaker: Marta
-    ~ gain(analytics, 1)
+    ~ gain("analytics", 1)
     ~ spend_energy(10)
 * [Skip lunch and build a full deck on every cohort and every platform. #cost: energy 20]
     ~ last_pick = "overdeliver"
@@ -67,8 +67,8 @@ Or check the crash logs first. When retention drops on a Tuesday, it's usually m
     # show: marta worried center
     I needed one chart at twelve. I paused the event without you, and the event wasn't the problem. # speaker: Marta
     Slide nineteen. Next time, put slide nineteen first. # speaker: Marta
-    ~ rel(rel_marta, -1)
-    ~ gain(analytics, 1)
+    ~ rel("marta", -1)
+    ~ gain("analytics", 1)
 -
 # hide: all
 {
@@ -102,9 +102,9 @@ You have never seen the payments tables up close. They could be clean. They coul
     That I can plan around. Tell me tomorrow, even if the news is bad. Especially if it's bad. # speaker: Marta
     The data is a swamp: refunds stored twice, currencies mixed, a table nobody has touched since launch.
     On day two you tell her: eight days. She tells Viktor: eight days. Nobody is surprised, nobody shouts.
-    ~ rel(rel_marta, 1)
-    ~ rep(leadership_rep, 3)
-    ~ gain(organisation, 1)
+    ~ rel("marta", 1)
+    ~ rep("leadership_rep", 3)
+    ~ gain("organisation", 1)
 * [Say Friday. A confident date looks professional in your second week. #icon: work]
     ~ last_pick = "optimistic"
     Friday. # speaker: You
@@ -116,16 +116,16 @@ You have never seen the payments tables up close. They could be clean. They coul
     # show: marta angry center
     On Friday Marta has to tell Viktor the date has moved. She does not enjoy it, and she makes sure you know.
     I can defend a late date. I can't defend a surprise. # speaker: Marta
-    ~ rel(rel_marta, -1)
-    ~ rep(leadership_rep, -5)
+    ~ rel("marta", -1)
+    ~ rep("leadership_rep", -5)
 * [Refuse to name any date until you have looked at the data. #icon: work]
     ~ last_pick = "refuse"
     I can't estimate what I haven't seen. # speaker: You
     # show: marta worried center
     Viktor won't accept "I don't know". Nobody above me will. Give me something to work with. # speaker: Marta
     You don't. She gives Viktor a number herself - "next week" - and it's wrong, and it's her name on it.
-    ~ rel(rel_marta, -1)
-    ~ gain(analytics, 1)
+    ~ rel("marta", -1)
+    ~ gain("analytics", 1)
 -
 # hide: all
 {
@@ -169,10 +169,10 @@ Viktor shoots messengers. Make sure you're not the messenger, or make sure you'r
     Six percent. On Monday I'd have said a number that was six percent wrong to people who own us. # speaker: Viktor
     ...Fine. Send me the corrected slide in an hour. And the name of whoever built the report. # speaker: Viktor
     You send the slide. You don't send the name.
-    ~ rel(rel_viktor, 1)
-    ~ rep(leadership_rep, 3)
-    ~ rel(rel_dana, 1)
-    ~ gain(leadership, 1)
+    ~ rel("viktor", 1)
+    ~ rep("leadership_rep", 3)
+    ~ rel("dana", 1)
+    ~ gain("leadership", 1)
 * [Encourage Dana to send it herself - she found it, it's her win. #icon: work]
     ~ last_pick = "dana"
     ~ viktor_first = "dana"
@@ -183,8 +183,8 @@ Viktor shoots messengers. Make sure you're not the messenger, or make sure you'r
     # show: dana pleased left
     She laughs for the first time since you met her. You go through the numbers twice. She sends it.
     Viktor answers with one word: "Thanks." From Viktor, Ollie says, that's a medal.
-    ~ rel(rel_dana, 2)
-    ~ gain(empathy, 1)
+    ~ rel("dana", 2)
+    ~ gain("empathy", 1)
 * [Leave it to Marta. She saw the thread, it's her call. #icon: rest]
     ~ last_pick = "leave"
     ~ viktor_first = "angry"
@@ -194,8 +194,8 @@ Viktor shoots messengers. Make sure you're not the messenger, or make sure you'r
     # show: viktor angry center
     Twelve people knew. Twelve! And nobody thought to tell me? # speaker: Viktor
     His eyes stop on you, the newest face in the room, and stay there a second too long.
-    ~ rep(leadership_rep, -5)
-    ~ rel(rel_viktor, -1)
+    ~ rep("leadership_rep", -5)
+    ~ rel("viktor", -1)
 -
 # hide: all
 {
@@ -224,8 +224,8 @@ What do you do with your evening?
 * [Take the SQL course you bookmarked last week. #icon: study #cost: energy 15]
     ~ studied_sql = true
     ~ spend_energy(15)
-    ~ gain(analytics, 1)
-    ~ gain(technical, 1)
+    ~ gain("analytics", 1)
+    ~ gain("technical", 1)
     # bg: home_blackout
     Window functions, then a scheduled power cut. You finish the last lesson by candlelight on your phone, and for the first time the swamp in the payments tables looks like a map.
 * [Go home and rest. It's been a long week. #icon: rest]
@@ -237,7 +237,7 @@ What do you do with your evening?
     ~ went_to_quiz = true
     ~ spend_energy(10)
     ~ motivate(10)
-    ~ rep(team, 5)
+    ~ rep("team", 5)
     -> quiz_night
 -
 -> ep_1_4
@@ -262,7 +262,7 @@ At the end Lev drags out a karaoke machine older than Driftline's servers.
 Who do you spend the last hour with?
 * [Sing a duet with Dana. #icon: social]
     ~ karaoke_with = "dana"
-    ~ rel(rel_dana, 1)
+    ~ rel("dana", 1)
     # show: dana pleased center
     You both know every word of a terrible pop song from 2009. That feels like a secret you now share.
     {romance_enabled:
@@ -274,7 +274,7 @@ Who do you spend the last hour with?
     }
 * [Sing a duet with Ollie. #icon: social]
     ~ karaoke_with = "ollie"
-    ~ rel(rel_ollie, 1)
+    ~ rel("ollie", 1)
     # show: ollie pleased center
     Ollie can't sing at all and does it with total conviction. You laugh so hard you miss your line twice.
     {romance_enabled:
@@ -284,7 +284,7 @@ Who do you spend the last hour with?
     }
 * [Let Teo drag you into his show tune. #icon: social]
     ~ karaoke_with = "teo"
-    ~ rel(rel_teo, 1)
+    ~ rel("teo", 1)
     # show: teo pleased center
     Teo picks a musical number with a dance break. You end up doing the dance break. Someone films it. By morning it has four hundred views in the studio chat.
     {romance_enabled:
@@ -294,8 +294,8 @@ Who do you spend the last hour with?
     }
 * [Sit with Sam so he isn't alone at the edge of the table. #icon: social]
     ~ karaoke_with = "sam"
-    ~ rel(rel_sam, 2)
-    ~ gain(empathy, 1)
+    ~ rel("sam", 2)
+    ~ gain("empathy", 1)
     # show: sam worried center
     Sam talks, slowly at first. He found a bug that duplicates items, reported it, and nobody answered. He thinks he did something wrong.
     You didn't. Send it to me tomorrow. If it's what you think, it matters. # speaker: You
@@ -303,8 +303,8 @@ Who do you spend the last hour with?
     He smiles for the first time all night.
 * [Stay at the table and talk shop with Lev. #icon: social]
     ~ karaoke_with = "lev"
-    ~ rel(rel_lev, 1)
-    ~ gain(business, 1)
+    ~ rel("lev", 1)
+    ~ gain("business", 1)
     # show: lev pleased center
     Lev tells you how his studio almost died in 1998 because the publisher moved a milestone by three months. You take notes on a napkin. He pretends not to notice.
 -
@@ -339,9 +339,9 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     She writes something with the fountain pen. It takes a while.
     # show: teo angry right
     After the call Teo doesn't look at you for the rest of the day. On Monday he brings you a coffee anyway. He doesn't say why.
-    ~ rel(rel_helen, 1)
-    ~ rep(publisher, 5)
-    ~ rel(rel_teo, -1)
+    ~ rel("helen", 1)
+    ~ rep("publisher", 5)
+    ~ rel("teo", -1)
 * [Mute the call, talk to Teo, and let him correct it himself. #icon: work]
     ~ last_pick = "teo"
     You mute and type to Teo: "You have to fix this. Now. I'll back you."
@@ -351,17 +351,17 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     Noted. Please keep the roadmap and the reality in the same document, Mr Marin. # speaker: Helen
     # show: teo pleased right
     After the call Teo exhales like he's been underwater. Thanks. That was the most terrifying ten seconds of my year. # speaker: Teo
-    ~ rel(rel_teo, 2)
-    ~ rep(publisher, 2)
-    ~ gain(communication, 1)
+    ~ rel("teo", 2)
+    ~ rep("publisher", 2)
+    ~ gain("communication", 1)
 * [Say you'll "pull the numbers" and sort it out with Teo later. #icon: work]
     ~ last_pick = "cover"
     I'll pull the numbers for Friday. # speaker: You
     On Friday there are no numbers to pull. Helen asks twice. Teo blames "a tracking issue". You sit next to him and say nothing.
     # show: helen angry center
     Twice in one month. I'll mention this at the milestone review. # speaker: Helen
-    ~ rep(publisher, -8)
-    ~ rel(rel_helen, -1)
+    ~ rep("publisher", -8)
+    ~ rel("helen", -1)
     ~ motivate(-10)
 -
 # hide: all
@@ -395,8 +395,8 @@ Saturday. Your phone buzzes twice.
     ~ went_to_meetup = true
     ~ spend_energy(10)
     ~ motivate(10)
-    ~ rep(players, 5)
-    ~ gain(business, 1)
+    ~ rep("players", 5)
+    ~ gain("business", 1)
     # bg: expo_booth
     # show: teo pleased center
     A hall full of people in homemade captain hats. A boy of twelve explains to you, very patiently, why the bait prices are a crime.
@@ -413,8 +413,8 @@ Saturday. Your phone buzzes twice.
 * {met_sam} [Help Sam write up the duplication bug properly. #icon: work #cost: energy 10]
     ~ helped_sam = true
     ~ spend_energy(10)
-    ~ rel(rel_sam, 2)
-    ~ gain(technical, 1)
+    ~ rel("sam", 2)
+    ~ gain("technical", 1)
     # bg: cafe_lev
     # show: sam worried center
     You meet Sam at Lev's café. He has eleven pages of notes and is ashamed of all of them.

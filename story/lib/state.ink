@@ -74,41 +74,108 @@ VAR met_sam = false
 VAR went_to_meetup = false
 VAR helped_sam = false
 VAR viktor_first = "none"
+// --- engine HUD extras (not used by Season 1 story yet) ---
+VAR day = 1
+VAR rom_marta = 0
+VAR rom_viktor = 0
+VAR rom_sam = 0
 
 // ------------------------------------------------------------------
-// Helpers
+// Helpers (SPEC §4.3). Skills, factions and characters are passed as strings:
+// gain("analytics", 1), rep("team", 3), rel("dana", 1).
 // ------------------------------------------------------------------
+=== function clamp(value, low, high) ===
+~ return MIN(high, MAX(low, value))
 
-=== function clamp(x, lo, hi) ===
-{
-- x < lo: ~ return lo
-- x > hi: ~ return hi
-- else: ~ return x
+=== function gain(skill, n) ===
+~ temp amount = n
+{ motivation < 30 and n > 0:
+    ~ amount = FLOOR(n / 2.0)
+- else:
+    { motivation > 70 and n > 0:
+        ~ amount = n + 1
+    }
 }
-
-// Skill gain, halved (rounded down, min 1) when motivation is low, +1 when high.
-=== function gain(ref skill, n) ===
-~ temp g = n
 {
-- motivation < 30: ~ g = MAX(1, FLOOR(n / 2))
-- motivation > 70: ~ g = n + 1
+    - skill == "analytics":
+        ~ analytics = clamp(analytics + amount, 0, 10)
+    - skill == "technical":
+        ~ technical = clamp(technical + amount, 0, 10)
+    - skill == "organisation":
+        ~ organisation = clamp(organisation + amount, 0, 10)
+    - skill == "leadership":
+        ~ leadership = clamp(leadership + amount, 0, 10)
+    - skill == "communication":
+        ~ communication = clamp(communication + amount, 0, 10)
+    - skill == "empathy":
+        ~ empathy = clamp(empathy + amount, 0, 10)
+    - skill == "business":
+        ~ business = clamp(business + amount, 0, 10)
 }
-~ skill = clamp(skill + g, 0, 10)
-
-=== function lose(ref skill, n) ===
-~ skill = clamp(skill - n, 0, 10)
-
-=== function rep(ref faction, n) ===
-~ faction = clamp(faction + n, 0, 100)
-
-=== function rel(ref r, n) ===
-~ r = clamp(r + n, -5, 5)
 
 === function spend_energy(n) ===
 ~ energy = clamp(energy - n, 0, 100)
 
 === function rest(n) ===
 ~ energy = clamp(energy + n, 0, 100)
+
+=== function end_episode() ===
+{ energy < 20:
+    ~ burnout = clamp(burnout + 5, 0, 100)
+}
+~ ally_in_scene = false
+
+=== function rep(faction, n) ===
+{
+    - faction == "team":
+        ~ team = clamp(team + n, 0, 100)
+    - faction == "leadership" or faction == "leadership_rep":
+        ~ leadership_rep = clamp(leadership_rep + n, 0, 100)
+    - faction == "publisher":
+        ~ publisher = clamp(publisher + n, 0, 100)
+    - faction == "players":
+        ~ players = clamp(players + n, 0, 100)
+}
+
+=== function rel(character, n) ===
+{
+    - character == "marta":
+        ~ rel_marta = clamp(rel_marta + n, -5, 5)
+    - character == "dana":
+        ~ rel_dana = clamp(rel_dana + n, -5, 5)
+    - character == "helen":
+        ~ rel_helen = clamp(rel_helen + n, -5, 5)
+    - character == "rina":
+        ~ rel_rina = clamp(rel_rina + n, -5, 5)
+    - character == "viktor":
+        ~ rel_viktor = clamp(rel_viktor + n, -5, 5)
+    - character == "ollie":
+        ~ rel_ollie = clamp(rel_ollie + n, -5, 5)
+    - character == "sam":
+        ~ rel_sam = clamp(rel_sam + n, -5, 5)
+    - character == "teo":
+        ~ rel_teo = clamp(rel_teo + n, -5, 5)
+    - character == "lev":
+        ~ rel_lev = clamp(rel_lev + n, -5, 5)
+}
+
+=== function lose(skill, n) ===
+{
+    - skill == "analytics":
+        ~ analytics = clamp(analytics - n, 0, 10)
+    - skill == "technical":
+        ~ technical = clamp(technical - n, 0, 10)
+    - skill == "organisation":
+        ~ organisation = clamp(organisation - n, 0, 10)
+    - skill == "leadership":
+        ~ leadership = clamp(leadership - n, 0, 10)
+    - skill == "communication":
+        ~ communication = clamp(communication - n, 0, 10)
+    - skill == "empathy":
+        ~ empathy = clamp(empathy - n, 0, 10)
+    - skill == "business":
+        ~ business = clamp(business - n, 0, 10)
+}
 
 === function recover(n) ===
 ~ burnout = clamp(burnout - n, 0, 100)
@@ -119,9 +186,3 @@ VAR viktor_first = "none"
 === function motivate(n) ===
 ~ motivation = clamp(motivation + n, 0, 100)
 
-// Call at the end of every episode.
-=== function end_episode() ===
-{ energy < 20:
-    ~ strain(5)
-}
-~ ally_in_scene = false
