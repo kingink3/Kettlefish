@@ -75,6 +75,7 @@ VAR went_to_meetup = false
 VAR helped_sam = false
 VAR helped_ollie = false
 VAR monday_focus = "none"
+VAR helen_burned = false
 VAR viktor_first = "none"
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1
@@ -122,7 +123,10 @@ VAR rom_sam = 0
 ~ energy = clamp(energy + n, 0, 100)
 
 === function end_episode() ===
-{ energy < 20:
+{
+- energy < 10:
+    ~ burnout = clamp(burnout + 10, 0, 100)
+- energy < 20:
     ~ burnout = clamp(burnout + 5, 0, 100)
 }
 ~ ally_in_scene = false

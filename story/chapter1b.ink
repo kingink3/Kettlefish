@@ -11,7 +11,8 @@
 # bg: warroom
 # show: teo neutral right
 The anniversary campaign brought thirty thousand new players in a week. It also brought a wave of refunds from a broken bundle that charged some people twice.
-Viktor presents the campaign to the board on Thursday. Teo has the slide open before you sit down.
+On Thursday Viktor presents the campaign at the publisher's milestone review. Helen will be there. Teo has the slide open before you sit down.
+{helen_burned: After the leaderboard story, Helen checks every number twice.}
 Can you make the chart without the refund spike? It's a one-off. It's noise. It's not the campaign's fault the bundle broke. # speaker: Teo
 {went_to_meetup: You think of the boy with the captain hat. Some of those refunds belonged to his parents.}
 Dana doesn't look up from her screen.
@@ -25,9 +26,11 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     ~ k_teo_numbers = "full"
     # show: teo angry right
     You're going to make the campaign look like a failure. # speaker: Teo
-    It brought in thirty thousand players. The bundle cost us some. Both are true, and Viktor should hear both from us, not from the board. # speaker: You
-    On Thursday Viktor uses your slide. A board member asks about the bundle. Viktor has the answer ready in one sentence, because it's on the slide.
+    It brought in thirty thousand players. The bundle cost us some. Both are true, and Viktor should hear both from us, not from Helen. # speaker: You
+    On Thursday Viktor uses your slide. Helen asks about the bundle. Viktor has the answer ready in one sentence, because it's on the slide.
     ~ rep("leadership_rep", 3)
+    ~ rep("publisher", 3)
+    ~ rel("helen", 1)
     ~ rel("teo", -1)
     ~ rel("dana", 1)
     ~ gain("business", 1)
@@ -36,10 +39,12 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     ~ k_teo_numbers = "footnote"
     # show: teo pleased right
     Perfect. Nobody reads footnotes. # speaker: Teo
-    One board member reads footnotes. She reads this one out loud. Viktor's face doesn't move, which is worse than if it did.
+    Helen reads footnotes. She reads this one out loud, fountain pen in hand. Viktor's face doesn't move, which is worse than if it did.
     ~ rel("teo", 1)
     ~ rep("leadership_rep", -3)
-* [Rebuild the chart so refunds sit with the broken bundle, not the campaign. #req: analytics>=4 #icon: work]
+    ~ rep("publisher", -5)
+    ~ rel("helen", -1)
+* [Rebuild the chart so refunds sit with the broken bundle, not the campaign. #req: analytics>=5 #icon: work]
     ~ last_pick = "rebuilt"
     ~ k_teo_numbers = "rebuilt"
     You split the campaign and the bundle into two clean lines. The campaign looks good. The bundle looks exactly like what it was: a bug with a price tag.
@@ -50,6 +55,7 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
     ~ rel("teo", 1)
     ~ rel("dana", 1)
     ~ rep("leadership_rep", 5)
+    ~ rep("publisher", 3)
     ~ gain("analytics", 1)
 * [Refuse, and tell Marta that Teo asked you to hide refunds. #icon: work]
     ~ last_pick = "escalate"
@@ -64,7 +70,7 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
 # hide: all
 {
 - last_pick == "full" || last_pick == "rebuilt":
-    Bad news that travels up with context is information. Bad news that the board finds by itself is a scandal. # speaker: Lev #lev
+    Bad news that travels up with context is information. Bad news that the publisher finds by itself is a scandal. # speaker: Lev #lev
 - last_pick == "footnote":
     A footnote is a hiding place with a receipt. Someone always reads it, and then they wonder what else is down there. # speaker: Lev #lev
 - else:
@@ -89,6 +95,7 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
     ~ last_pick = "boundary"
     ~ helped_ollie = true
     ~ spend_energy(15)
+    ~ strain(3)
     ~ rel("ollie", 1)
     ~ gain("technical", 1)
     Saturday, then. Sunday I'm offline. Really offline. # speaker: You
@@ -102,7 +109,7 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
     ~ k_weekend_for_ollie = true
     ~ helped_ollie = true
     ~ spend_energy(30)
-    ~ strain(8)
+    ~ strain(12)
     ~ rel("ollie", 2)
     ~ gain("technical", 1)
     Two days of logs, cold pizza and Ollie's terrible playlists. You learn more about networks in forty hours than in your whole life before.
@@ -116,7 +123,7 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
         # show: ollie pleased center
         I owe you. Seriously. Anything you need from the platform team, you ask me first. # speaker: Ollie
     }
-* [Find the root cause tonight instead of patching it all weekend. #check: technical 4 #cost: energy 10 #icon: work]
+* [Find the root cause tonight instead of patching it all weekend. #check: technical 3 #cost: energy 10 #icon: work]
     ~ last_pick = "check"
     ~ check_used = true
     ~ spend_energy(10)
@@ -135,7 +142,7 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
         # show: ollie worried center
         Thanks for trying. Next time maybe don't bet the whole night on a hunch. # speaker: Ollie
         ~ spend_energy(15)
-        ~ strain(5)
+        ~ strain(8)
     }
 * [Say no, and suggest he tell Viktor the numbers will be late. #icon: rest]
     ~ last_pick = "no"
@@ -280,13 +287,14 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     ~ rel("teo", 1)
 * [Prepare for tomorrow: what you've done and what you'd do as lead. #icon: study #cost: energy 10]
     ~ spend_energy(10)
+    ~ strain(3)
     ~ gain("organisation", 1)
     ~ gain("leadership", 1)
     # bg: home_blackout
     One page. Three wins, two mistakes, one plan for the first month. You read it out loud to the fridge. The fridge seems convinced.
 * [Rest. Whatever happens, happens. #icon: rest]
     ~ rest(25)
-    ~ recover(8)
+    ~ recover(5)
     # bg: home_blackout
     You cook a real dinner, call your mother, and are asleep before midnight.
 -
@@ -477,7 +485,13 @@ So. What did you learn about Kettlefish? # speaker: Lev
     You let a fair process decide instead of a fight. That will matter more in the next chapter than you think. # speaker: Lev #lev
 }
 {k_told_helen_truth: The publisher knows you won't dress up a design doc as a feature. That's worth more than one good call. # speaker: Lev #lev}
-{burnout >= 20: You look tired. Burnout doesn't arrive - it accumulates. Take a real weekend before the next chapter. # speaker: Lev #lev}
+{
+- burnout >= 50:
+    # show: lev worried center
+    You're running on fumes, and you've stopped noticing. That's the dangerous part. Before the next chapter: a real week off, not a weekend with a laptop. # speaker: Lev #lev
+- burnout >= 20:
+    You look tired. Burnout doesn't arrive - it accumulates. Take a real weekend before the next chapter. # speaker: Lev #lev
+}
 {went_to_meetup: And keep going to those meetups. The boy with the captain hat is your real boss. # speaker: Lev #lev}
 Two months ago I asked who in that office you trust. Don't answer. Just notice who you'd call first if Driftline went down tonight. # speaker: Lev #lev
 # show: lev pleased center

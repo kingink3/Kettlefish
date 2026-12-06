@@ -63,6 +63,7 @@ export const en = {
   chance: "Chance {chance}%",
   requirement: "{label} {sign}{value}",
   cost: "{label} -{amount}",
+  notEnough: "Not enough {label} ({amount} needed)",
   meterToast: "{delta} {label}",
   slot: "Slot {slot} - {summary}",
   empty: "Empty",

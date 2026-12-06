@@ -71,7 +71,7 @@ He's gone before you can ask anything else, already filming a short video for th
 * [Stay late tonight and send him a full sentiment report by morning. #cost: energy 20]
     ~ last_pick = "overdeliver"
     ~ spend_energy(20)
-    ~ strain(3)
+    ~ strain(6)
     You stay until the cleaners arrive. Forty slides, every channel, every complaint, a word cloud you are secretly proud of.
     # show: teo pleased right
     Whoa. This is... a lot. Thanks! I'll read it... at some point. # speaker: Teo

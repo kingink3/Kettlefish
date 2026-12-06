@@ -40,6 +40,7 @@ It's always cohorts. Split by install date and country, you'll have it in an hou
 # show: ollie neutral right
 Or check the crash logs first. When retention drops right after a patch, it's usually my fault, not the players'. # speaker: Ollie
 "Polish it" could mean a chart in Slack. It could mean a deck for Viktor. You have two hours.
+{monday_focus == "dashboards": At least you know where to look. Of the three retention dashboards, two are broken. You trust the third.}
 * [Ask Marta who will see it and how deep she needs the answer by lunch. #icon: work]
     ~ last_pick = "clarify"
     ~ k_clarified_brief = true
@@ -65,6 +66,7 @@ Or check the crash logs first. When retention drops right after a patch, it's us
 * [Skip lunch and build a full deck on every cohort and every platform. #cost: energy 20]
     ~ last_pick = "overdeliver"
     ~ spend_energy(20)
+    ~ strain(5)
     # hide: all
     You skip lunch. You deliver twenty-two slides at 13:55. Slide nineteen shows the Android crash.
     # show: marta worried center
@@ -118,7 +120,7 @@ He'll ask me for a date in an hour. So I'm asking you now. When? # speaker: Mart
     Great. I'll tell Viktor. # speaker: Marta
     The data is a swamp. On Wednesday you find refunds stored twice. On Thursday night you are still in it, eating crackers over the keyboard.
     ~ spend_energy(20)
-    ~ strain(3)
+    ~ strain(6)
     # show: marta angry center
     On Friday Marta has to tell Viktor the date has moved. She does not enjoy it, and she makes sure you know.
     I can defend a late date. I can't defend a surprise. # speaker: Marta
@@ -158,6 +160,7 @@ Someone should send it to Viktor before the board meeting on Monday. # speaker: 
 # show: marta worried right
 Marta reads the thread in the team channel, types "good catch", and goes into a meeting.
 By lunch the thread has twelve emoji and zero owners.
+{monday_focus == "people": On Monday three people described this same problem to you in different words: reports go out and nobody checks them. Now it has a number.}
 Ollie stops on his way to the kitchen.
 # show: ollie neutral right
 Viktor shoots messengers. Either don't be the messenger, or be right. # speaker: Ollie
@@ -230,6 +233,7 @@ What do you do with your evening?
 * [Take the SQL course you bookmarked last week. #icon: study #cost: energy 15]
     ~ studied_sql = true
     ~ spend_energy(15)
+    ~ strain(3)
     ~ gain("analytics", 1)
     ~ gain("technical", 1)
     # bg: home_blackout
@@ -364,6 +368,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     ~ gain("communication", 1)
 * [Say you'll "pull the numbers" and sort it out with Teo later. #icon: work]
     ~ last_pick = "cover"
+    ~ helen_burned = true
     I'll pull the numbers for next Friday. # speaker: You
     A week later there are no numbers to pull. Helen asks twice. Teo blames "a tracking issue". You sit next to him and say nothing.
     # show: helen angry center
@@ -425,6 +430,7 @@ Saturday. The outage schedule keeps your block dark until noon. You sit by the l
 * {met_sam} [Help Sam write up the duplication bug properly. #icon: work #cost: energy 10]
     ~ helped_sam = true
     ~ spend_energy(10)
+    ~ strain(3)
     ~ rel("sam", 2)
     ~ gain("technical", 1)
     # bg: cafe_lev

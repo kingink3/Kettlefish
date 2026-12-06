@@ -41,7 +41,7 @@ All state lives in **Ink variables** (single source of truth, saved with the Ink
 
 ### 4.3 Wellbeing (0-100)
 - `energy` - spent by hard decisions and overtime, restored by rest, evenings, weekends.
-- `burnout` - accumulates: +5 each time an episode ends with `energy < 20`, plus story effects (crunch, on-call). Reduced only by real rest (vacation, weekend off, therapy-like conversations). At ≥ 50 the HUD warns; at ≥ 80 the story may trigger a burnout event (the Ink decides).
+- `burnout` - accumulates: +5 each time an episode ends with `energy < 20` (+10 if `energy < 10`), plus story effects (`strain(n)` on overwork: late nights, working weekends, crunch, on-call). Reduced only by real rest (vacation, weekend off, therapy-like conversations). At ≥ 50 the HUD warns; at ≥ 80 the story may trigger a burnout event (the Ink decides).
 - `motivation` - grows with meaning, recognition, learning and good relationships; falls with unfairness, pointless work, being ignored. Low motivation (< 30) halves skill gains (Ink function `gain(skill, n)` reads it); high (> 70) adds +1 on learning.
 - Ink helper functions in `story/lib/state.ink`: `gain(skill, n)`, `spend_energy(n)`, `rest(n)`, `clamp`, `rep(faction, n)`, `rel(char, n)`.
 
@@ -81,7 +81,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 |---|---|
 | `# req: analytics>=4` (several allowed, AND) | If unmet: show the option **disabled** with its requirement (“Analytics 4”) |
 | `# check: communication 4` | Push-your-luck option: shown with a chance; on pick the engine rolls (§5.3) |
-| `# cost: energy 10` | Shows the cost on the option |
+| `# cost: energy 10` | Shows the cost on the option; the option is disabled ("Not enough Energy") while the meter is below the cost |
 | `# icon: study|rest|social|romance|work` | Icon for evening cards |
 | `# romance` | Hidden when `romance_enabled` is false (the story should also guard it) |
 

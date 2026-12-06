@@ -106,7 +106,7 @@ describe('Ink integration', () => {
     expect(game.read('analytics')).toBe(6);
     expect(game.read('technical')).toBe(10);
     expect(game.read('energy')).toBe(10);
-    expect(game.read('burnout')).toBe(5);
+    expect(game.read('burnout')).toBe(10); // energy 0 at episode end: +10 (SPEC 4.3)
     expect(game.read('team')).toBe(100);
     expect(game.read('rel_ollie')).toBe(-5);
     expect(game.frame.notices).toContain('-70 Energy');
@@ -124,6 +124,29 @@ describe('Ink integration', () => {
     game.choose(cost.index);
     expect(game.read('energy')).toBe(70);
     expect(game.frame.notices).toContain('-10 Energy');
+  });
+
+  it('adds +5 burnout below 20 energy and +10 below 10 at episode end', () => {
+    const run = (energy: number) => {
+      const game = new Game(compileInline([`~ energy = ${energy}`, '~ end_episode()', 'Done.', '-> END'].join('\n')), 1);
+      game.start('Alex', true);
+      return game.read('burnout');
+    };
+    expect([run(25), run(15), run(5)]).toEqual([0, 5, 10]);
+  });
+
+  it('disables a choice whose cost is above the current meter', () => {
+    const game = new Game(compileInline([
+      '~ energy = 15', 'Evening.',
+      '* [Study. # cost: energy 20] -> END',
+      '* [Rest.] -> END',
+    ].join('\n')), 1);
+    game.start('Alex', true);
+    while (game.story.canContinue) game.advance();
+    const [study, rest] = game.choices();
+    expect(study).toMatchObject({ enabled: false, affordable: false });
+    expect(() => game.choose(study.index)).toThrow('unavailable');
+    expect(rest).toMatchObject({ enabled: true, affordable: true });
   });
 
   it('keeps evening presentation until a choice and clears Lev presentation on an untagged line', () => {

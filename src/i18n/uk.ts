@@ -65,6 +65,7 @@ export const uk = {
   chance: "Шанс {chance}%",
   requirement: "{label} {sign}{value}",
   cost: "{label} -{amount}",
+  notEnough: "Недостатньо: {label} (потрібно {amount})",
   meterToast: "{delta} {label}",
   slot: "Комірка {slot} - {summary}",
   empty: "Порожньо",
