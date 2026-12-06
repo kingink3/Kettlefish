@@ -78,7 +78,9 @@ export function drawStatus(game: Game) {
       bar.max = max;
       bar.value = value;
       bar.setAttribute('aria-hidden', 'true');
-      item.append(bar);
+      const barRow = node('dd', '', 'system-bar');
+      barRow.append(bar);
+      item.append(barRow);
       list.append(item);
     }
     group.append(list);

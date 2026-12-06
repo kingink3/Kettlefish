@@ -114,6 +114,7 @@ export const template = `
       <label class="toggle"><input id="romance" type="checkbox"> Enable optional romance</label>
     </div>
     <div class="settings-actions">
+      <button id="export-play-log" type="button">Export play log</button>
       <button id="reset-save" type="button" class="danger">Reset save</button>
     </div>
     <form method="dialog"><button class="primary">Close</button></form>

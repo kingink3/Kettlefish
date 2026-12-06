@@ -1,4 +1,5 @@
 import compiledStory from '../public/story.json?raw';
+import { downloadPlayLog, PlayLog } from './engine/play-log.ts';
 import { Game, type Save } from './engine/game.ts';
 import { clearSaves, fingerprint, manualSlots, readSave, writeSave, type Slot } from './engine/saves.ts';
 import { defaultSettings, readSettings, textSpeedDelay, writeSettings, type FontSize, type Settings, type TextSpeed } from './settings.ts';
@@ -22,7 +23,10 @@ const storage: Storage = {
   clear: () => localStorage.clear(),
 };
 
+const log = new PlayLog(storage);
 let game: Game | null = null;
+let hiddenGame: Game | null = null;
+let syncTelegramBack = () => {};
 let settings = defaultSettings;
 let autoTimer: number | undefined;
 let reportGame: Game | null = null;
@@ -39,6 +43,7 @@ function message(text = '') {
 function screen(id: 'title' | 'name' | 'scene') {
   for (const view of ['title', 'name', 'scene']) element(view).hidden = view !== id;
   if (id === 'title') element<HTMLButtonElement>('continue-game').disabled = !readSave(storage, 'auto', storyId);
+  syncTelegramBack();
 }
 
 function save(slot: Slot) {
@@ -57,6 +62,7 @@ function restore(snapshot: Save | null) {
     restored.setRomance(settings.romance);
     restored.choices();
     game = restored;
+    log.record({ type: 'return' });
     screen('scene');
     save('auto');
     render(true);
@@ -94,6 +100,7 @@ function showChapterReport() {
   reportGame = game;
   report.scrollTop = 0;
   report.showModal();
+  syncTelegramBack();
   clearTimeout(autoTimer);
 }
 
@@ -131,10 +138,6 @@ function render(instant = false) {
   element('roll').hidden = true;
   showNotices(frame.notices);
 
-  if (!instant) {
-    for (const name of game.events) document.dispatchEvent(new CustomEvent('kettlefish:story-event', { detail: name }));
-  }
-
   element('choices').hidden = true;
   element('finish').hidden = true;
   advance().disabled = false;
@@ -168,6 +171,14 @@ function render(instant = false) {
   });
 }
 
+function recordFrame(current: Game) {
+  for (const name of current.events) {
+    log.record({ type: 'event', name });
+    document.dispatchEvent(new CustomEvent('kettlefish:story-event', { detail: name }));
+  }
+  if (current.frame.chapterEnd !== undefined) log.record({ type: 'chapter_end', chapter: Number(current.frame.chapterEnd) });
+}
+
 function nextLine(fromCard = false) {
   if (!game || rolling !== undefined || game.frame.chapterEnd !== undefined) return;
   if (typing !== undefined) {
@@ -188,6 +199,7 @@ function nextLine(fromCard = false) {
   try {
     game.advance();
     save('auto');
+    recordFrame(game);
     render();
   } catch (error) {
     failStory(error);
@@ -198,8 +210,17 @@ function choose(index: number) {
   if (!game || rolling !== undefined || game.frame.chapterEnd !== undefined) return;
   clearTimeout(autoTimer);
   try {
+    const option = game.choices().find((candidate) => candidate.index === index && candidate.enabled);
+    if (!option) return;
+    const episode = game.read('episode');
     const roll = game.choose(index);
     save('auto');
+    log.record({
+      type: 'choice', episode: typeof episode === 'number' ? episode : String(episode ?? ''),
+      textHash: fingerprint(option.text), index,
+    });
+    if (roll && option.check) log.record({ type: 'check', skill: option.check.id, chance: roll.chance, result: roll.success });
+    recordFrame(game);
     if (!roll) {
       render();
       return;
@@ -230,6 +251,7 @@ function home() {
   typing = undefined;
   rolling = undefined;
   game = null;
+  hiddenGame = null;
   reportGame = null;
   for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog[open]')) dialog.close();
   message();
@@ -303,7 +325,15 @@ try {
 }
 document.documentElement.dataset.fontSize = settings.fontSize;
 screen('title');
-loadTelegram();
+const openDialog = () => Array.from(document.querySelectorAll<HTMLDialogElement>('dialog[open]')).at(-1);
+syncTelegramBack = loadTelegram(
+  () => !!openDialog() || !element('name').hidden,
+  () => {
+    const dialog = openDialog();
+    if (dialog) dialog.close();
+    else if (!element('name').hidden) home();
+  },
+);
 
 element('new-game').onclick = () => {
   screen('name');
@@ -324,6 +354,8 @@ element<HTMLFormElement>('name-form').onsubmit = (event) => {
     game = fresh;
     screen('scene');
     save('auto');
+    log.record({ type: 'start' });
+    recordFrame(fresh);
     render();
   } catch (error) {
     failStory(error);
@@ -342,6 +374,7 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-dialog]
     const dialog = element<HTMLDialogElement>(id);
     dialog.scrollTop = 0;
     dialog.showModal();
+    syncTelegramBack();
     clearTimeout(autoTimer);
   };
 }
@@ -350,9 +383,11 @@ element<HTMLInputElement>('auto-advance').onchange = () => updateSettings({ auto
 element<HTMLSelectElement>('text-speed').onchange = () => updateSettings({ textSpeed: element<HTMLSelectElement>('text-speed').value as TextSpeed });
 element<HTMLSelectElement>('font-size').onchange = () => updateSettings({ fontSize: element<HTMLSelectElement>('font-size').value as FontSize });
 
+element('export-play-log').onclick = () => downloadPlayLog(log);
 element('reset-save').onclick = () => {
   element('reset-error').hidden = true;
   element<HTMLDialogElement>('reset-confirm').showModal();
+  syncTelegramBack();
 };
 element('confirm-reset').onclick = () => {
   try {
@@ -377,10 +412,20 @@ for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog')) {
     }
     showChapterReport();
     scheduleAutoAdvance();
+    syncTelegramBack();
   });
 }
 
 reduceMotion.addEventListener('change', () => {
   if (reduceMotion.matches && typing !== undefined) completeLine();
 });
-document.addEventListener('visibilitychange', scheduleAutoAdvance);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && game && hiddenGame !== game) {
+    hiddenGame = game;
+    log.record({ type: 'quit' });
+  } else if (!document.hidden && hiddenGame) {
+    if (hiddenGame === game) log.record({ type: 'return' });
+    hiddenGame = null;
+  }
+  scheduleAutoAdvance();
+});
