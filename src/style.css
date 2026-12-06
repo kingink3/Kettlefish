@@ -138,7 +138,9 @@
   .stage {
     --hud-height: 45px;
     --dialogue-height: 9.8rem;
+    --stage-width: min(90rem, calc(100dvw - var(--safe-left) - var(--safe-right)));
     --stage-height: max(calc(100dvh - var(--safe-top) - var(--safe-bottom)), calc(var(--hud-height) + var(--dialogue-height) + 10rem));
+    width: min(100%, var(--stage-width));
     height: var(--stage-height);
     display: grid;
     grid-template: var(--hud-height) auto var(--dialogue-height) minmax(0, 1fr) / minmax(0, 1fr);
@@ -168,8 +170,8 @@
   .career { display: flex; min-width: 0; gap: .4em; align-items: baseline; white-space: nowrap; font-size: .78rem; }
   .career strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .career span { flex: none; color: var(--muted); }
-  .scene-menu { display: flex; gap: .35rem; }
-  .scene-menu button { padding-inline: .45rem; font-size: .78rem; }
+  .menu-trigger { width: 44px; height: 44px; padding: 0; font-size: 1.15rem; }
+  .menu-trigger:focus-visible { outline-offset: -3px; }
   .wellbeing { display: flex; gap: clamp(3px, 1.4vw, .65rem); }
   .meter { display: grid; justify-items: center; gap: 3px; width: clamp(16px, 6vw, 2.5rem); color: #e7dfcd; font: .8rem/1 system-ui, sans-serif; }
   .meter meter { width: 100%; height: 5px; border: 0; background: #554b3d; border-radius: 1rem; }
@@ -316,7 +318,7 @@
 @layer responsive {
   @media (min-width: 880px) {
     .stage {
-      width: min(100%, 90rem, calc((100dvh - 1rem) * 16 / 9));
+      --stage-width: min(90rem, calc(100dvw - var(--safe-left) - var(--safe-right)), calc((100dvh - var(--safe-top) - var(--safe-bottom) - 1rem) * 16 / 9));
       min-height: 0;
       height: auto;
       aspect-ratio: 16 / 9;

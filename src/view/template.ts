@@ -36,11 +36,17 @@ export const template = `
         </span>
         <span id="wellbeing" class="wellbeing"></span>
       </button>
-      <div class="scene-menu">
-        <button data-dialog="saves">Saves</button>
-        <button data-dialog="settings">Settings</button>
-      </div>
+      <button id="menu-trigger" class="menu-trigger" type="button" data-dialog="scene-menu"
+        aria-label="Menu" aria-haspopup="dialog" aria-controls="scene-menu" aria-expanded="false">☰</button>
     </header>
+    <dialog id="scene-menu" aria-label="Menu">
+      <div class="scene-menu-actions">
+        <button type="button" data-dialog="status-sheet">Status</button>
+        <button type="button" data-dialog="saves">Saves</button>
+        <button type="button" data-dialog="settings">Settings</button>
+        <button type="button" data-home>Back to title</button>
+      </div>
+    </dialog>
 
     <div class="scenery" id="scenery">
       <div id="background" class="image-layer"></div>
