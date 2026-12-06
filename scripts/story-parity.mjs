@@ -1,15 +1,18 @@
-function countChoiceStrings(container, start) {
+function tokenAfterBlock(container, start) {
+  const opener = container[start];
+  const closer = '/' + opener;
   let depth = 1;
   for (let index = start + 1; index < container.length; index++) {
-    if (container[index] === 'ev') depth++;
-    if (container[index] === '/ev' && --depth === 0) {
-      const choice = container[index + 1];
-      if (!choice || typeof choice !== 'object' || !Object.hasOwn(choice, '*')) return 0;
-      // ChoicePoint flags 2 and 4 indicate its start and choice-only text.
-      return Number(!!(choice.flg & 2)) + Number(!!(choice.flg & 4));
-    }
+    if (container[index] === opener) depth++;
+    if (container[index] === closer && --depth === 0) return container[index + 1];
   }
-  return 0;
+}
+
+function countChoiceStrings(container, start) {
+  const choice = tokenAfterBlock(container, start);
+  if (!choice || typeof choice !== 'object' || !Object.hasOwn(choice, '*')) return 0;
+  // ChoicePoint flags 2 and 4 indicate its start and choice-only text.
+  return Number(!!(choice.flg & 2)) + Number(!!(choice.flg & 4));
 }
 
 // Ink saves contain container paths and instruction offsets. Keep every slot
@@ -28,7 +31,7 @@ function normalizeContainer(container, inheritedMode) {
       const choiceText = choiceStrings > 0 && mode === 'logic' && modes.length === 1;
       if (choiceText) choiceStrings--;
       modes.push(mode);
-      mode = choiceText ? 'prose' : 'literal';
+      mode = choiceText || tokenAfterBlock(container, index) === 'out' ? 'prose' : 'literal';
     } else if (token === '/ev' || token === '/str') {
       mode = modes.pop() ?? inheritedMode;
     } else if (token === '#') {

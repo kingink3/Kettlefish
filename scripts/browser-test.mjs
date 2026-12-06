@@ -161,7 +161,7 @@ async function run(browserType, context, width, height, useCheck) {
     await checkText(choice(/Rebuild the cohort/).locator('small'), mobile);
     assert.match(await choice(/Rebuild the cohort/).innerText(), /Analytics 4/);
     assert.match(await choice(/Ask the producer/).innerText(), /Chance 40%/);
-    assert.match(await choice(/Check the raw event/).innerText(), /Energy −10/);
+    assert.match(await choice(/Check the raw event/).innerText(), /Energy -10/);
     const reportLine = await line.textContent();
 
     await sceneAction('Saves');
@@ -178,7 +178,7 @@ async function run(browserType, context, width, height, useCheck) {
       await page.locator('#roll').waitFor({ state: 'hidden' });
     } else {
       await choice(/Check the raw event/).click();
-      assert.match(await page.locator('#toasts').innerText(), /−10 Energy/);
+      assert.match(await page.locator('#toasts').innerText(), /-10 Energy/);
     }
     const afterChoice = await line.textContent();
     await next();
@@ -375,11 +375,116 @@ async function testTelegram() {
   console.log('Telegram: hash and proxy launch, SDK, safe areas, theme and nested BackButton passed.');
 }
 
+async function testLocalisation() {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce', locale: 'en-US' });
+    page.setDefaultTimeout(6000);
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(String(error)));
+    page.on('request', (request) => {
+      if (!request.url().startsWith(origin + '/')) errors.push('Unexpected network request: ' + request.url());
+    });
+    const lang = () => page.locator('html').getAttribute('lang');
+    const line = page.locator('#dialogue-text');
+    const next = () => page.locator('#dialogue-advance').click();
+    const settings = page.locator('#settings');
+    const changeLanguage = async (value) => {
+      await page.locator('#language').selectOption(value);
+      assert.equal(await lang(), value);
+      await settings.locator('form button').click();
+    };
+    const sceneSettings = async () => {
+      await page.locator('#menu-trigger').click();
+      await page.locator('#scene-menu [data-dialog="settings"]').click();
+    };
+    const readSave = () => page.evaluate(() => JSON.parse(localStorage.getItem('kettlefish.save.auto')));
+    const martaLine = 'Ти, мабуть, Alex. Марта Коваль, лайв-опс і аналітика.';
+    await page.goto(url);
+    assert.equal(await lang(), 'en');
+    await page.locator('#new-game').click();
+    assert.equal(await page.locator('#name-gender').isVisible(), false);
+    await page.locator('#player-name').fill('Alex');
+    await page.locator('#name-form [type="submit"]').click();
+    await page.locator('#card-advance').click();
+    for (let step = 0; step < 10 && !(await line.textContent()).includes('Marta Koval'); step++) await next();
+    assert.match(await line.textContent(), /You must be Alex\. Marta Koval/);
+
+    await sceneSettings();
+    await changeLanguage('uk');
+    assert.equal(await line.textContent(), martaLine);
+    assert.equal(await page.locator('#speaker').textContent(), 'Марта');
+    assert.equal(await page.locator('#role').textContent(), 'Молодший аналітик даних');
+    await page.locator('#status-trigger').click();
+    assert.equal(await page.locator('#status-title').textContent(), 'Профіль персонажа');
+    assert.equal(await page.locator('#status-groups').getByText('Енергія', { exact: true }).count(), 1);
+    await page.locator('#status-sheet form button').click();
+
+    for (let step = 0; step < 20 && !(await line.textContent()).includes('Правило перше'); step++) await next();
+    assert.match(await line.textContent(), /^Новий аналітик\?/);
+    await sceneSettings();
+    await page.locator('#settings-gender').selectOption('feminine');
+    await settings.locator('form button').click();
+    assert.match(await line.textContent(), /^Нова аналітикиня\?/);
+    assert.equal((await readSave()).locale, 'uk');
+    assert.equal((await readSave()).gender, 'feminine');
+    const savedLine = await line.textContent();
+
+    // Without an explicit language preference, an English browser resumes the Ukrainian save.
+    await page.evaluate(() => {
+      const prefs = JSON.parse(localStorage.getItem('kettlefish.settings'));
+      delete prefs.language;
+      localStorage.setItem('kettlefish.settings', JSON.stringify(prefs));
+    });
+    await page.reload();
+    assert.equal(await lang(), 'en');
+    await page.locator('#continue-game').click();
+    assert.equal(await lang(), 'uk');
+    assert.equal(await line.textContent(), savedLine);
+
+    // An explicit preference takes precedence on Continue, at the same line.
+    await page.locator('#menu-trigger').click();
+    await page.locator('#scene-menu [data-home]').click();
+    await page.locator('#title [data-dialog="settings"]').click();
+    await changeLanguage('en');
+    await page.locator('#continue-game').click();
+    assert.match(await line.textContent(), /^New analyst\? Rule one:/);
+    assert.equal((await readSave()).locale, 'en');
+    assert.deepEqual(errors, []);
+    await page.close();
+
+    const ukrainian = await browser.newPage({ viewport: { width: 390, height: 844 }, locale: 'uk-UA' });
+    await ukrainian.goto(url);
+    assert.equal(await ukrainian.locator('html').getAttribute('lang'), 'uk');
+    await ukrainian.locator('#new-game').click();
+    assert.equal(await ukrainian.getByLabel('Звертатися до мене:').isVisible(), true);
+    await ukrainian.getByLabel('Звертатися до мене:').selectOption('feminine');
+    await ukrainian.locator('#player-name').fill('Леся');
+    await ukrainian.locator('#name-form [type="submit"]').click();
+    assert.match(await ukrainian.locator('#card-heading').textContent(), /^Пролог/);
+
+    const telegram = await browser.newPage({ locale: 'en-US' });
+    await telegram.addInitScript(() => {
+      window.TelegramWebviewProxy = {};
+      window.Telegram = { WebApp: { ready() {}, expand() {}, initDataUnsafe: { user: { language_code: 'uk' } } } };
+    });
+    await telegram.goto(url);
+    assert.equal(await telegram.locator('html').getAttribute('lang'), 'uk');
+  } finally {
+    await browser.close();
+  }
+  console.log('Chromium 390×844: EN/UK switch, gender, save language, and browser and Telegram defaults passed.');
+}
+
 try {
-  await run(chromium, { isMobile: true, hasTouch: true }, 390, 844, false);
-  await run(chromium, {}, 1300, 800, true);
-  await run(webkit, devices['iPhone 13'], 390, 844, false);
-  await testTelegram();
+  if (process.argv.includes('--locales')) {
+    await testLocalisation();
+  } else {
+    await run(chromium, { isMobile: true, hasTouch: true }, 390, 844, false);
+    await run(chromium, {}, 1300, 800, true);
+    await run(webkit, devices['iPhone 13'], 390, 844, false);
+    await testTelegram();
+  }
 } finally {
   await new Promise((resolve, reject) => server.httpServer.close((error) => error ? reject(error) : resolve()));
 }
