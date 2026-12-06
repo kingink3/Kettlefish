@@ -1,0 +1,179 @@
+import { characterNames, labelFor, wellbeing } from '../config/meters.ts';
+import { portraitConfig } from '../config/scene.ts';
+import type { Game } from '../engine/game.ts';
+import { clamp } from '../engine/rules.ts';
+import { backgroundPath, portraitPath, positions, requirementLabel } from '../engine/tags.ts';
+
+export function element<T extends HTMLElement = HTMLElement>(id: string) {
+  const node = document.getElementById(id);
+  if (!node) throw new Error('Missing view element: ' + id);
+  return node as T;
+}
+
+function assetUrl(path: string) {
+  return import.meta.env.BASE_URL + path;
+}
+
+class ImageLayer {
+  private path: string | null = null;
+  private active: HTMLImageElement | null = null;
+  private pending: HTMLImageElement | null = null;
+
+  constructor(private container: HTMLElement) {}
+
+  show(path: string | null) {
+    if (this.path === path) return;
+    this.path = path;
+    this.pending?.remove();
+    this.pending = null;
+    if (!path) {
+      this.retireActive();
+      return;
+    }
+
+    const image = new Image();
+    image.alt = '';
+    image.decoding = 'async';
+    this.pending = image;
+    image.onload = () => {
+      if (this.pending !== image) return;
+      this.pending = null;
+      this.retireActive();
+      this.active = image;
+      this.container.append(image);
+      requestAnimationFrame(() => image.classList.add('shown'));
+    };
+    image.onerror = () => {
+      if (this.pending === image) {
+        this.pending = null;
+        this.retireActive();
+      }
+    };
+    image.src = assetUrl(path);
+  }
+
+  private retireActive() {
+    if (this.active) {
+      const old = this.active;
+      old.classList.remove('shown');
+      setTimeout(() => old.remove(), 250);
+      this.active = null;
+    }
+  }
+}
+
+let bootstrapBg: ImageLayer;
+
+function buildCards() {
+  return positions.map((position) => {
+    const card = document.createElement('figure');
+    card.className = 'portrait ' + position;
+    card.dataset.mode = portraitConfig.mode;
+    const images = document.createElement('div');
+    images.className = 'image-layer';
+    const caption = document.createElement('figcaption');
+    card.append(images, caption);
+    element('cast').append(card);
+    return { position, card, caption, layer: new ImageLayer(images) };
+  });
+}
+
+function buildBars() {
+  return wellbeing.map((meter) => {
+    const item = document.createElement('div');
+    item.className = 'meter ' + meter.id;
+    const label = document.createElement('span');
+    const name = document.createElement('span');
+    name.textContent = meter.label;
+    const count = document.createElement('span');
+    label.append(name, count);
+    const bar = document.createElement('meter');
+    bar.min = meter.min;
+    bar.max = meter.max;
+    bar.setAttribute('aria-label', meter.label);
+    item.append(label, bar);
+    element('wellbeing').append(item);
+    return { ...meter, item, count, bar };
+  });
+}
+
+let cards: ReturnType<typeof buildCards>;
+let bars: ReturnType<typeof buildBars>;
+
+export function initScene() {
+  bootstrapBg = new ImageLayer(element('background'));
+  cards = buildCards();
+  bars = buildBars();
+}
+
+const requested = new Set<string>();
+
+export function preload(paths: string[]) {
+  for (const path of paths) {
+    if (requested.has(path)) continue;
+    requested.add(path);
+    const image = new Image();
+    image.onerror = () => { requested.delete(path); };
+    image.src = assetUrl(path);
+  }
+}
+
+export function drawStage(game: Game) {
+  bootstrapBg.show(game.scene.background ? backgroundPath(game.scene.background) : null);
+  const speaker = game.frame.speaker.toLowerCase();
+  for (const { position, card, caption, layer } of cards) {
+    const portrait = game.scene.portraits[position];
+    if (!portrait) {
+      card.classList.remove('occupied', 'speaking');
+      layer.show(null);
+      continue;
+    }
+
+    const { character, emotion } = portrait;
+    const label = characterNames[character] ?? labelFor(character);
+    caption.textContent = label;
+    card.style.setProperty('--accent', portraitConfig.accents[character] ?? '#a99579');
+    card.classList.add('occupied');
+    card.classList.toggle('speaking', speaker === character || speaker === label.toLowerCase());
+    layer.show(portraitPath(character, emotion));
+  }
+
+  element('role').textContent = String(game.read('role') ?? '');
+  element('chapter').textContent = 'Chapter ' + game.read('chapter') + ' · Episode ' + game.read('episode');
+  for (const { id, min, max, item, bar, count } of bars) {
+    const value = clamp(Number(game.read(id)), min, max);
+    const warning = id === 'burnout' && value >= 50;
+    item.classList.toggle('warning', warning);
+    if (warning) bar.setAttribute('aria-valuetext', value + ' of ' + max + ', elevated');
+    else bar.removeAttribute('aria-valuetext');
+    count.textContent = String(value);
+    bar.value = value;
+  }
+}
+
+export function drawChoices(game: Game, choose: (index: number) => void) {
+  const container = element('choices');
+  const buttons = game.choices().map((option) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.disabled = !option.enabled;
+    const title = document.createElement('span');
+    title.textContent = option.text;
+    button.append(title);
+    const details = [
+      ...option.requirements.map(requirementLabel),
+      option.chance === undefined ? '' : 'Chance ' + option.chance + '%',
+      option.cost ? labelFor(option.cost.id) + ' −' + option.cost.amount : '',
+    ].filter(Boolean);
+    if (details.length) {
+      const metadata = document.createElement('small');
+      metadata.textContent = details.join(' · ');
+      button.append(metadata);
+    }
+    button.onclick = () => choose(option.index);
+    return button;
+  });
+  container.replaceChildren(...buttons);
+  container.hidden = buttons.length === 0;
+  return buttons.length;
+}
