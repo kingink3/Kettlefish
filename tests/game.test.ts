@@ -129,8 +129,8 @@ describe('Ink integration', () => {
   it('keeps evening presentation until a choice and clears Lev presentation on an untagged line', () => {
     const game = new Game(compileInline([
       'Go out. # evening', 'Pick an activity.',
-      '* [Rest. # icon: rest] -> rest',
-      '=== rest ===', 'Take it easy. # lev', 'See you tomorrow. # lev',
+      '* [Rest. # icon: rest] -> demo_rest',
+      '=== demo_rest ===', 'Take it easy. # lev', 'See you tomorrow. # lev',
       'The café closes.', '-> END',
     ].join('\n')), 1);
     game.start('Alex', true);
