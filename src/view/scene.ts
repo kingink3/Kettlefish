@@ -80,7 +80,7 @@ function buildCards() {
 
 function buildBars() {
   return wellbeing.map((meter) => {
-    const item = document.createElement('div');
+    const item = document.createElement('span');
     item.className = 'meter ' + meter.id;
     const label = document.createElement('span');
     const name = document.createElement('span');
@@ -125,6 +125,7 @@ export function drawStage(game: Game) {
     const portrait = game.scene.portraits[position];
     if (!portrait) {
       card.classList.remove('occupied', 'speaking');
+      delete card.dataset.character;
       layer.show(null);
       continue;
     }
@@ -132,6 +133,7 @@ export function drawStage(game: Game) {
     const { character, emotion } = portrait;
     const label = characterNames[character] ?? labelFor(character);
     caption.textContent = label;
+    card.dataset.character = character;
     card.style.setProperty('--accent', portraitConfig.accents[character] ?? '#a99579');
     card.classList.add('occupied');
     card.classList.toggle('speaking', speaker === character || speaker === label.toLowerCase());
@@ -151,15 +153,29 @@ export function drawStage(game: Game) {
   }
 }
 
+const activityIcons: Record<string, string> = { study: '▤', rest: '☾', social: '♫', romance: '♥', work: '⚒' };
+
 export function drawChoices(game: Game, choose: (index: number) => void) {
   const container = element('choices');
+  container.classList.toggle('evening', game.frame.evening);
+  container.setAttribute('aria-label', game.frame.evening ? 'Evening activities' : 'Choices');
   const buttons = game.choices().map((option) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.disabled = !option.enabled;
     const title = document.createElement('span');
     title.textContent = option.text;
-    button.append(title);
+    const content = document.createElement('span');
+    content.className = 'choice-content';
+    content.append(title);
+    if (option.icon && game.frame.evening) {
+      const icon = document.createElement('span');
+      icon.className = 'activity-icon';
+      icon.setAttribute('aria-hidden', 'true');
+      icon.textContent = activityIcons[option.icon];
+      button.append(icon);
+    }
+    button.append(content);
     const details = [
       ...option.requirements.map(requirementLabel),
       option.chance === undefined ? '' : 'Chance ' + option.chance + '%',
@@ -168,7 +184,7 @@ export function drawChoices(game: Game, choose: (index: number) => void) {
     if (details.length) {
       const metadata = document.createElement('small');
       metadata.textContent = details.join(' · ');
-      button.append(metadata);
+      content.append(metadata);
     }
     button.onclick = () => choose(option.index);
     return button;

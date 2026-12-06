@@ -3,6 +3,7 @@ import { dirname } from 'node:path';
 import { Compiler, CompilerOptions } from 'inkjs/full';
 import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
 import { describe, expect, it } from 'vitest';
+import { decisionsSince } from '../src/engine/chapter.ts';
 import { Game } from '../src/engine/game.ts';
 import { checkChance, clamp, meterToasts, nextRandom } from '../src/engine/rules.ts';
 import { fingerprint, readSave, writeSave } from '../src/engine/saves.ts';
@@ -123,6 +124,45 @@ describe('Ink integration', () => {
     game.choose(cost.index);
     expect(game.read('energy')).toBe(70);
     expect(game.frame.notices).toContain('−10 Energy');
+  });
+
+  it('keeps evening presentation until a choice and clears Lev presentation on an untagged line', () => {
+    const game = new Game(compileInline([
+      'Go out. # evening', 'Pick an activity.',
+      '* [Rest. # icon: rest] -> demo_rest',
+      '=== demo_rest ===', 'Take it easy. # lev', 'See you tomorrow. # lev',
+      'The café closes.', '-> END',
+    ].join('\n')), 1);
+    game.start('Alex', true);
+    game.advance();
+    expect(game.frame.evening).toBe(true);
+    expect(game.choices()[0].icon).toBe('rest');
+    game.choose(0);
+    expect(game.frame).toMatchObject({ evening: false, lev: true });
+    game.advance();
+    expect(game.frame.lev).toBe(true);
+    game.advance();
+    expect(game.frame.lev).toBe(false);
+  });
+
+  it('keeps a baseline across saves and tracks only decisions made in the chapter', () => {
+    const game = new Game(compileInline([
+      '~ analytics = 4', '~ k_owned_the_bug = true', 'The prologue.',
+      '~ chapter = 1', '~ gain("analytics", 1)', 'The first chapter.',
+      '~ k_rated_dana = "fair"', 'Quarter closed. # chapter_end: 1',
+      'Keep going.', '-> END',
+    ].join('\n')), 1);
+    game.start('Alex', true);
+    game.advance();
+    const restored = Game.restore(game.compiled, game.save('inline'));
+    restored.advance();
+    expect(restored.chapterStart?.meters.analytics).toBe(4);
+    expect(restored.read('analytics')).toBe(5);
+    expect(decisionsSince(restored.chapterStart, restored.chapterSnapshot())).toEqual([['k_rated_dana', 'fair']]);
+    expect(restored.frame.chapterEnd).toBe('1');
+    expect(Game.restore(game.compiled, restored.save('inline')).frame.chapterEnd).toBe('1');
+    restored.dismissChapterReport();
+    expect(Game.restore(game.compiled, restored.save('inline')).frame.chapterEnd).toBeUndefined();
   });
 
   it('uses the engine romance tag independently of Ink choice guards', () => {

@@ -29,11 +29,13 @@ export const template = `
 
   <section id="scene" class="stage" hidden aria-label="Story scene">
     <header class="hud">
-      <div class="career">
-        <strong id="role"></strong>
-        <span id="chapter"></span>
-      </div>
-      <div id="wellbeing" class="wellbeing"></div>
+      <button type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
+        <span class="career">
+          <strong id="role"></strong>
+          <span id="chapter"></span>
+        </span>
+        <span id="wellbeing" class="wellbeing"></span>
+      </button>
       <div class="scene-menu">
         <button data-dialog="saves">Saves</button>
         <button data-dialog="settings">Settings</button>
@@ -45,7 +47,11 @@ export const template = `
       <div class="cast" id="cast"></div>
     </div>
 
-    <div class="dialogue">
+    <div class="dialogue" id="dialogue" role="region" aria-label="Dialogue">
+      <div class="lev-review-header" id="lev-review-header" hidden>
+        <img id="lev-review-portrait" alt="" width="54" height="64">
+        <h2>Lev’s review</h2>
+      </div>
       <div id="speaker" class="speaker" hidden></div>
       <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
         <span id="dialogue-text" aria-hidden="true"></span>
@@ -67,10 +73,61 @@ export const template = `
     <div id="toasts" class="toasts" aria-live="polite"></div>
   </section>
 
+  <dialog id="status-sheet" class="system-dialog" aria-labelledby="status-title">
+    <header>
+      <h2 id="status-title" tabindex="-1" autofocus>Status sheet</h2>
+      <p id="status-role" class="status-role"></p>
+      <p id="status-track"></p>
+    </header>
+    <div id="status-groups" class="system-grid"></div>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+
+  <dialog id="chapter-report" class="system-dialog" aria-labelledby="report-title">
+    <header>
+      <p id="report-chapter"></p>
+      <h2 id="report-title" tabindex="-1" autofocus>Quarterly report</h2>
+    </header>
+    <p id="report-history" hidden>This save predates chapter tracking. Only current decisions are available.</p>
+    <div id="report-groups" class="system-grid"></div>
+    <form method="dialog"><button class="primary">Continue</button></form>
+  </dialog>
+
   <dialog id="settings" aria-labelledby="settings-title">
     <h2 id="settings-title">Settings</h2>
-    <label class="toggle"><input id="romance" type="checkbox"> Enable optional romance</label>
-    <form method="dialog"><button>Close</button></form>
+    <div class="settings-fields">
+      <label class="setting">Text speed
+        <select id="text-speed">
+          <option value="slow">Slow</option>
+          <option value="normal">Normal</option>
+          <option value="fast">Fast</option>
+          <option value="instant">Instant</option>
+        </select>
+      </label>
+      <label class="setting">Font size
+        <select id="font-size">
+          <option value="normal">Normal</option>
+          <option value="large">Large</option>
+        </select>
+      </label>
+      <label class="toggle"><input id="auto-advance" type="checkbox"> Auto-advance dialogue</label>
+      <label class="toggle"><input id="romance" type="checkbox"> Enable optional romance</label>
+    </div>
+    <div class="settings-actions">
+      <button id="export-play-log" type="button">Export play log</button>
+      <button id="reset-save" type="button" class="danger">Reset save</button>
+    </div>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+
+  <dialog id="reset-confirm" aria-labelledby="reset-title" aria-describedby="reset-description">
+    <h2 id="reset-title">Reset saves?</h2>
+    <p id="reset-description">This deletes your autosave and all three manual slots.</p>
+    <form method="dialog">
+      <button autofocus>Cancel</button>
+      <button id="confirm-reset" type="button" class="danger">Delete saves</button>
+    </form>
+    <p id="reset-error" role="alert" hidden></p>
   </dialog>
 
   <dialog id="saves" aria-labelledby="saves-title">
