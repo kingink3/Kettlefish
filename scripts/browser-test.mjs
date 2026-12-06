@@ -85,7 +85,7 @@ async function run(browserType, context, width, height, useCheck) {
 
     await advanceUntil(choice(/Join Ollie for karaoke/));
     await choice(/Join Ollie for karaoke/).click();
-    assert.equal(await choice(/Ask Ollie out/).isVisible(), true);
+    await advanceUntil(choice(/Ask Ollie out/));
     await button('Settings').click();
     await page.getByRole('checkbox', { name: 'Enable optional romance' }).uncheck();
     await button('Close').click();
