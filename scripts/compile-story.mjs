@@ -7,8 +7,13 @@ const input = 'story/main.ink';
 const output = 'public/story.json';
 const options = new CompilerOptions(input, [], true, null, new PosixFileHandler(dirname(input)));
 const compiler = new Compiler(readFileSync(input, 'utf8'), options);
-const story = compiler.Compile();
-if (compiler.errors.length || compiler.warnings.length) {
+let story;
+try {
+  story = compiler.Compile();
+} catch (error) {
+  if (compiler.errors.length === 0) throw error;
+}
+if (!story || compiler.errors.length || compiler.warnings.length) {
   throw new Error([...compiler.errors, ...compiler.warnings].join('\n'));
 }
 mkdirSync(dirname(output), { recursive: true });

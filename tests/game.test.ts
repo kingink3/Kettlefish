@@ -14,6 +14,18 @@ import { playBots } from '../scripts/bots.ts';
 const demo = readFileSync('public/story.json', 'utf8');
 const state = readFileSync('story/lib/state.ink', 'utf8');
 
+function compileInline(body: string) {
+  const functionStart = state.indexOf('=== function');
+  const source = state.slice(0, functionStart) + body + '\n' + state.slice(functionStart);
+  const compiler = new Compiler(source);
+  try {
+    return compiler.Compile().ToJson()!;
+  } catch (error) {
+    if (compiler.errors.length) throw new Error(compiler.errors.join('\n'), { cause: error });
+    throw error;
+  }
+}
+
 function fixture(path: string) {
   return new Compiler(readFileSync(path, 'utf8'),
     new CompilerOptions(path, [], true, null, new PosixFileHandler(dirname(path)))).Compile().ToJson()!;
@@ -73,7 +85,6 @@ describe('Ink integration', () => {
 
   it('clamps Ink helpers and reports actual meter changes', () => {
     const source = [
-      state,
       '~ motivation = 25',
       '~ gain("analytics", 4)',
       '~ motivation = 75',
@@ -87,7 +98,7 @@ describe('Ink integration', () => {
       'The helpers have run.',
       '-> END',
     ].join('\n');
-    const game = new Game(new Compiler(source).Compile().ToJson()!, 1);
+    const game = new Game(compileInline(source), 1);
     game.start('Alex', true);
     expect(game.read('analytics')).toBe(6);
     expect(game.read('technical')).toBe(10);
@@ -113,8 +124,8 @@ describe('Ink integration', () => {
   });
 
   it('uses the engine romance tag independently of Ink choice guards', () => {
-    const source = state + '\nChoose.\n* [Flirt. # romance] -> END\n* [Say goodnight.] -> END\n';
-    const game = new Game(new Compiler(source).Compile().ToJson()!, 1);
+    const source = '\nChoose.\n* [Flirt. # romance] -> END\n* [Say goodnight.] -> END\n';
+    const game = new Game(compileInline(source), 1);
     game.start('Alex', false);
     expect(game.choices().map((choice) => choice.text)).toEqual(['Say goodnight.']);
     game.setRomance(true);
@@ -163,8 +174,8 @@ describe('bot playtests', () => {
   });
 
   it('fails on invalid Ink values and unknown tags', () => {
-    const invalid = new Compiler(state + '\n~ energy = 101\nA line.\n-> END\n').Compile().ToJson()!;
-    const tagged = new Compiler(state + '\nA line. # unknown\n-> END\n').Compile().ToJson()!;
+    const invalid = compileInline('~ energy = 101\nA line.\n-> END\n');
+    const tagged = compileInline('A line. # unknown\n-> END\n');
     expect(() => playBots(invalid, 1)).toThrow('energy outside');
     expect(() => playBots(tagged, 1)).toThrow('Unknown or invalid line tag');
   });
