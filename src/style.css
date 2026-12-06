@@ -143,7 +143,7 @@
     width: min(100%, var(--stage-width));
     height: var(--stage-height);
     display: grid;
-    grid-template: var(--hud-height) auto var(--dialogue-height) minmax(0, 1fr) / minmax(0, 1fr);
+    grid-template: var(--hud-height) minmax(0, 1fr) var(--dialogue-height) / minmax(0, 1fr);
   }
   .hud {
     z-index: 2;
@@ -184,10 +184,10 @@
 
   .scenery {
     position: relative;
-    align-self: start;
+    grid-area: 2 / 1;
+    align-self: stretch;
     width: 100%;
-    aspect-ratio: 4 / 3;
-    max-height: calc(var(--stage-height) - var(--hud-height) - var(--dialogue-height) - 5rem);
+    height: 100%;
     overflow: hidden;
     background: radial-gradient(ellipse at 50% 65%, #645742, #373229 73%);
   }
@@ -278,8 +278,11 @@
   .advance-hint { position: absolute; right: .45rem; bottom: .3rem; color: #decbae; }
   .scene-actions {
     z-index: 1;
-    align-self: start;
+    grid-area: 2 / 1;
+    align-self: end;
     max-height: 100%;
+    background: linear-gradient(to bottom, #25231e00, #25231ee6 2.5rem);
+    padding-top: 2.5rem;
     overflow: auto;
     padding: .35rem .85rem .45rem;
     overflow-wrap: anywhere;
