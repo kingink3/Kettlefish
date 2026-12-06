@@ -1,33 +1,41 @@
 import { Story } from 'inkjs';
+import { snapshotChapter, type ChapterSnapshot } from './chapter.ts';
 import { checkChance, meterToasts, nextRandom, readMeters } from './rules.ts';
 import {
   meetsRequirement, parseChoiceTags, parseLineTags, taggedAssets, updateScene,
   type ChoiceTags, type Scene,
 } from './tags.ts';
 
-export type Frame = { text: string; speaker: string; title: string; notices: string[] };
+export type Frame = {
+  text: string; speaker: string; title: string; notices: string[];
+  lev: boolean; evening: boolean; chapterEnd?: string;
+};
 export type Option = ChoiceTags & {
   index: number; text: string; path: string; enabled: boolean; chance?: number;
 };
 export type Save = {
   version: 1; storyId: string; ink: string; seed: number;
   scene: Scene; frame: Frame; savedAt: number;
+  chapterStart?: ChapterSnapshot;
 };
 
 export type Roll = { chance: number; success: boolean };
 
-const emptyFrame = (): Frame => ({ text: '', speaker: '', title: '', notices: [] });
+const emptyFrame = (): Frame => ({ text: '', speaker: '', title: '', notices: [], lev: false, evening: false });
 
 export class Game {
   readonly story: Story;
   scene: Scene = { background: null, portraits: {} };
   frame = emptyFrame();
   events: string[] = [];
+  chapterStart: ChapterSnapshot | null = null;
+  private readonly flagIds: string[];
   private seed: number;
 
   constructor(readonly compiled: string, seed: number) {
     this.story = new Story(compiled);
     this.seed = seed >>> 0;
+    this.flagIds = Object.keys(this.story.variablesState).filter((id) => /^k_[a-z0-9_]+$/.test(id));
   }
 
   read = (id: string) => this.story.variablesState.$(id);
@@ -35,7 +43,18 @@ export class Game {
   start(name: string, romance: boolean, inspectLine?: (assets: string[]) => void) {
     this.story.variablesState.$('player_name', name);
     this.setRomance(romance);
+    const initial = this.chapterSnapshot();
     this.advance(inspectLine);
+    // The opening card follows any Ink setup for the first chapter.
+    this.chapterStart ??= this.frame.title ? this.chapterSnapshot() : initial;
+  }
+
+  chapterSnapshot() {
+    return snapshotChapter(this.read, this.flagIds);
+  }
+
+  dismissChapterReport() {
+    this.frame = { ...this.frame, chapterEnd: undefined };
   }
 
   setRomance(enabled: boolean) {
@@ -77,6 +96,7 @@ export class Game {
       this.story.variablesState.$('check_chance', roll.chance);
     }
     this.story.ChooseChoiceIndex(index);
+    this.frame = { ...this.frame, evening: false };
     this.advance(inspectLine);
     return roll;
   }
@@ -84,11 +104,15 @@ export class Game {
   advance(inspectLine?: (assets: string[]) => void) {
     const before = readMeters(this.read);
     const frame = emptyFrame();
+    frame.evening = this.frame.evening;
     this.events = [];
     let steps = 0;
     while (this.story.canContinue) {
       if (++steps > 500) throw new Error('Story produced too many empty lines.');
+      const previousChapter = this.read('chapter');
+      const beforeLine = this.chapterSnapshot();
       const text = this.story.Continue()?.trim() ?? '';
+      if (this.read('chapter') !== previousChapter) this.chapterStart = beforeLine;
       const tags = parseLineTags(this.story.currentTags ?? []);
       inspectLine?.(taggedAssets(tags));
       this.scene = updateScene(this.scene, tags);
@@ -98,9 +122,12 @@ export class Game {
           case 'title': frame.title = tag.value; break;
           case 'toast': frame.notices.push(tag.value); break;
           case 'event': this.events.push(tag.value); break;
+          case 'lev': frame.lev = true; break;
+          case 'evening': frame.evening = true; break;
+          case 'chapter_end': frame.chapterEnd = tag.value; break;
         }
       }
-      if (text || frame.title) {
+      if (text || frame.title || frame.chapterEnd !== undefined) {
         frame.text = text;
         break;
       }
@@ -126,6 +153,7 @@ export class Game {
     return {
       version: 1, storyId, ink: this.story.state.ToJson(), seed: this.seed,
       scene: this.scene, frame: this.frame, savedAt: Date.now(),
+      ...(this.chapterStart && { chapterStart: this.chapterStart }),
     };
   }
 
@@ -133,7 +161,8 @@ export class Game {
     const game = new Game(compiled, save.seed);
     game.story.state.LoadJson(save.ink);
     game.scene = save.scene;
-    game.frame = save.frame;
+    game.frame = { ...emptyFrame(), ...save.frame };
+    game.chapterStart = save.chapterStart ?? null;
     return game;
   }
 }
