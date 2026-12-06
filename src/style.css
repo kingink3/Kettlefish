@@ -136,38 +136,49 @@
 
 @layer scene {
   .stage {
-    --hud-height: 9rem;
+    --hud-height: 45px;
     --dialogue-height: 9.8rem;
     --stage-height: max(calc(100dvh - var(--safe-top) - var(--safe-bottom)), calc(var(--hud-height) + var(--dialogue-height) + 10rem));
     height: var(--stage-height);
     display: grid;
-    grid-template: auto auto var(--dialogue-height) minmax(0, 1fr) / minmax(0, 1fr);
+    grid-template: var(--hud-height) auto var(--dialogue-height) minmax(0, 1fr) / minmax(0, 1fr);
   }
   .hud {
     z-index: 2;
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    gap: .4rem .65rem;
-    padding: .65rem .75rem;
-    background: #302c24f5;
+    gap: 6px;
+    padding-inline: .35rem;
+    background: #302c24;
     border-block-end: 1px solid #796b5a;
   }
-  .career { display: grid; }
-  .career span { font-size: .78rem; color: var(--muted); }
+  .status-trigger {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(5px, 2vw, 1rem);
+    min-width: 0;
+    padding: 0 .35rem;
+    border: 0;
+    background: transparent;
+    text-align: left;
+  }
+  .status-trigger:focus-visible { outline-offset: -3px; }
+  .career { display: flex; min-width: 0; gap: .4em; align-items: baseline; white-space: nowrap; font-size: .78rem; }
+  .career strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .career span { flex: none; color: var(--muted); }
   .scene-menu { display: flex; gap: .35rem; }
-  .scene-menu button { padding-inline: .6rem; font-size: .84rem; }
-  .wellbeing { grid-row: 2; grid-column: 1 / -1; display: flex; gap: .65rem; }
-  .meter { min-width: 0; flex: 1; display: grid; gap: .14rem; color: #e7dfcd; font-size: .72rem; }
-  .meter > span { display: flex; justify-content: space-between; gap: .15rem; }
-  .meter meter { width: 100%; height: .42rem; border: 0; background: #554b3d; border-radius: 1rem; }
+  .scene-menu button { padding-inline: .45rem; font-size: .78rem; }
+  .wellbeing { display: flex; gap: clamp(3px, 1.4vw, .65rem); }
+  .meter { display: grid; justify-items: center; gap: 3px; width: clamp(16px, 6vw, 2.5rem); color: #e7dfcd; font: .8rem/1 system-ui, sans-serif; }
+  .meter meter { width: 100%; height: 5px; border: 0; background: #554b3d; border-radius: 1rem; }
   meter::-webkit-meter-bar { background: #554b3d; border: 0; }
   meter::-webkit-meter-optimum-value { background: #aab686; }
   meter::-moz-meter-bar { background: #aab686; }
-  .burnout meter::-webkit-meter-optimum-value { background: #d78c77; }
-  .burnout meter::-moz-meter-bar { background: #d78c77; }
-  .warning { color: #ffd0bb; }
-  .warning > span::before { content: '▲'; margin-right: .12rem; }
+  .meter.warning { color: #ffd0bb; }
+  .meter.warning meter::-webkit-meter-optimum-value { background: #d78c77; }
+  .meter.warning meter::-moz-meter-bar { background: #d78c77; }
 
   .scenery {
     position: relative;
@@ -290,7 +301,7 @@
   .toasts {
     position: absolute;
     z-index: 5;
-    top: 7.1rem;
+    top: calc(var(--hud-height) + .4rem);
     right: .8rem;
     display: grid;
     justify-items: end;
@@ -309,21 +320,18 @@
       min-height: 0;
       height: auto;
       aspect-ratio: 16 / 9;
-      grid-template-rows: auto minmax(0, 1fr) var(--dialogue-height) 1rem;
+      grid-template-rows: var(--hud-height) minmax(0, 1fr) var(--dialogue-height) 1rem;
       border: 1px solid #827361;
       border-radius: 1rem;
       overflow: hidden;
     }
     .scenery { position: absolute; inset: 0; z-index: -1; height: 100%; max-height: none; }
-    .cast { inset: 4rem 7% calc(var(--dialogue-height) + 1.5rem); }
+    .cast { inset: calc(var(--hud-height) + 1rem) 7% calc(var(--dialogue-height) + 1.5rem); }
     .portrait { width: min(75%, 14rem, 33dvh); }
-    .hud { grid-template-columns: 1fr minmax(250px, 37%) auto; gap: 1rem; padding: .7rem 1rem; }
-    .wellbeing { grid-area: auto; }
     .dialogue { grid-area: 3 / 1; margin-inline: 6%; border: 1px solid #9a8a72; border-radius: .8rem; }
     .scene-actions { grid-area: 2 / 1; align-self: end; margin-inline: 6%; padding-inline: 0; }
     .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .choices button:only-child { grid-column: 1 / -1; }
-    .toasts { top: 4.4rem; }
   }
 
   @media (prefers-reduced-motion: reduce) {

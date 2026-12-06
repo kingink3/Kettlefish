@@ -16,25 +16,10 @@
   .title-screen, .name-screen, .stage { min-height: calc(100dvh - var(--safe-top) - var(--safe-bottom)); }
   .message { bottom: max(.7rem, var(--safe-bottom)); }
   .title-menu, .name-screen form { border-top: 3px solid var(--wine); background: #2b271f; }
-  .hud { background: #302c24; }
   .dialogue { background: #2e2922; }
   .portrait figcaption { background: #29261d; }
   button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #ecd8a6; outline-offset: 3px; }
   #player-name { font: inherit; }
-
-  .status-trigger {
-    display: grid;
-    min-width: 0;
-    gap: .4rem 1rem;
-    padding: .45rem .65rem;
-    text-align: left;
-    background: #393329;
-    border-color: #8f806d;
-  }
-  .status-trigger .career strong { overflow-wrap: anywhere; }
-  .status-trigger .wellbeing { grid-area: auto; }
-  .status-trigger .meter > span { flex-wrap: wrap; }
-  .scene-menu { flex-wrap: wrap; align-items: start; }
 
   dialog {
     max-width: calc(100% - var(--safe-left) - var(--safe-right) - 1rem);
@@ -133,20 +118,13 @@
       width: min(100%, 90rem, calc((100dvh - var(--safe-top) - var(--safe-bottom) - 1rem) * 16 / 9));
       min-height: 0;
     }
-    .hud { grid-template-columns: minmax(0, 1fr) auto; }
-    .status-trigger { grid-template-columns: minmax(9rem, 1fr) minmax(0, 1.8fr); align-items: center; }
     .choices.evening { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
 
   @media (max-width: 879px) {
     :root { font-size: 18px; }
     :root[data-font-size="large"] { font-size: 22px; }
-    .hud { grid-template-columns: minmax(0, 1fr); }
-    .hud .scene-menu { justify-content: end; }
-    .career span, .scene-menu button, .meter, .portrait figcaption, .speaker, .choices small { font-size: 1rem; }
-    .status-trigger .wellbeing { gap: .5rem; }
-    .status-trigger .meter { min-width: 0; }
-    .status-trigger .meter span { overflow-wrap: anywhere; }
+    .portrait figcaption, .speaker, .choices small { font-size: 1rem; }
     .dialogue-advance, .title-card p { font-size: 1rem; }
   }
 }

@@ -29,7 +29,7 @@ export const template = `
 
   <section id="scene" class="stage" hidden aria-label="Story scene">
     <header class="hud">
-      <button type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
+      <button id="status-trigger" type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
         <span class="career">
           <strong id="role"></strong>
           <span id="chapter"></span>
