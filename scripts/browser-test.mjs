@@ -39,8 +39,15 @@ async function run(browserType, context, width, height, useCheck) {
     await page.getByRole('textbox', { name: 'What should the team call you?' }).fill('Alex');
     assert.equal(await page.getByText(/Includes optional romance/).isVisible(), true);
     await button('Begin').click();
-    await page.locator('#card-heading').getByText('First shift').waitFor();
+    await page.locator('#card-heading').waitFor();
+    assert.equal(await page.locator('#card-heading').textContent(), 'First shift');
+    if (useCheck) await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.locator('#card-advance').click();
+    if (useCheck) {
+      await next();
+      assert.match(await line.textContent(), /last of the overnight alerts/);
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+    }
     await page.locator('#background img.shown').waitFor();
     await page.locator('#cast .left img.shown').waitFor();
     await checkWidth();

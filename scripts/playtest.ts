@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { Compiler, CompilerOptions, PosixFileHandler } from 'inkjs/full';
+import { Compiler, CompilerOptions } from 'inkjs/full';
+import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
 import { playBots } from './bots.ts';
 
 try {

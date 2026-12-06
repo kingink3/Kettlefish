@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { Compiler, CompilerOptions, PosixFileHandler } from 'inkjs/full';
+import { Compiler, CompilerOptions } from 'inkjs/full';
+import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
 import { describe, expect, it } from 'vitest';
 import { Game } from '../src/engine/game.ts';
 import { checkChance, clamp, meterToasts, nextRandom } from '../src/engine/rules.ts';

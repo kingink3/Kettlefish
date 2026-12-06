@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
-import { Compiler, CompilerOptions, PosixFileHandler } from 'inkjs/full';
+import { Compiler, CompilerOptions } from 'inkjs/full';
+import { PosixFileHandler } from 'inkjs/compiler/FileHandler/PosixFileHandler';
 
 const input = 'story/main.ink';
 const output = 'public/story.json';
