@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run story
+      - run: npm test
+      - run: npm run playtest:bots
+      - name: Reject broken story fixtures
+        run: |
+          check_fixture() {
+            local output
+            if output=$(npm run playtest:bots -- "$1" 2>&1); then
+              printf '%s\n' "$output"
+              return 1
+            fi
+            printf '%s\n' "$output"
+            grep -Fq "$2" <<< "$output"
+          }
+          check_fixture tests/fixtures/dead-end.ink 'Dead end'
+          check_fixture tests/fixtures/missing-asset.ink 'Missing asset'
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:browser

@@ -1,0 +1,28 @@
+{
+  "name": "kettlefish",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "story": "node scripts/compile-story.mjs",
+    "dev": "npm run story && vite",
+    "build": "npm run story && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "playtest:bots": "vite-node --script scripts/playtest.ts",
+    "test:browser": "node scripts/browser-test.mjs"
+  },
+  "dependencies": {
+    "inkjs": "2.4.0"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1",
+    "typescript": "5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4",
+    "vite-node": "3.2.4"
+  }
+}
