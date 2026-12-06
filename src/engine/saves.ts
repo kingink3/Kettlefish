@@ -5,7 +5,6 @@ import { isAssetId, positions } from './tags.ts';
 export type Slot = 'auto' | 1 | 2 | 3;
 export const manualSlots = [1, 2, 3] as const;
 const key = (slot: Slot) => 'kettlefish.save.' + slot;
-const romanceKey = 'kettlefish.romance';
 
 export function fingerprint(text: string) {
   let hash = 2166136261;
@@ -50,12 +49,4 @@ export function writeSave(store: Storage, slot: Slot, save: Save) {
 
 export function clearSaves(store: Storage) {
   for (const slot of ['auto', ...manualSlots] as const) store.removeItem(key(slot));
-}
-
-export function readRomance(store: Storage) {
-  return store.getItem(romanceKey) !== 'off';
-}
-
-export function writeRomance(store: Storage, enabled: boolean) {
-  store.setItem(romanceKey, enabled ? 'on' : 'off');
 }

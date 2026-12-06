@@ -22,6 +22,7 @@ There are two numbers on my desk that should agree, and they don't. Tell me whic
 * [Check the raw event export. # cost: energy 10]
     ~ spend_energy(10)
     ~ gain("analytics", 1)
+    ~ k_owned_the_bug = true
     -> report_export
 * [Send the verified totals and flag the gap.]
     -> report_on_time
@@ -70,7 +71,7 @@ You leave your laptop in its bag and let the morning report wait until morning. 
 ~ karaoke_with_ollie = true
 ~ rel("ollie", 1)
 The bar is down a flight of stairs. By the time you get there, Ollie has put a glass of water beside the second microphone and talked the host into giving you an extra verse.
-Ollie misses the opening cue and laughs through the rest of the song. Next time around, you both come in early. # show: ollie pleased right
+Ollie misses the opening cue and laughs through the rest of the song. Next time around, you both come in early. # show: ollie pleased right # evening
 * {romance_enabled} [Ask Ollie out for coffee, just the two of you. # romance # icon: romance]
     ~ rom_ollie = 1
     At the door, you wait for the others to head for the tram. Ollie pulls out a phone and opens the map to find a café near the studio.

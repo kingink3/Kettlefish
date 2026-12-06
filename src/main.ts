@@ -1,10 +1,13 @@
 import compiledStory from '../public/story.json?raw';
 import { Game, type Save } from './engine/game.ts';
-import { fingerprint, manualSlots, readRomance, readSave, writeRomance, writeSave, type Slot } from './engine/saves.ts';
+import { clearSaves, fingerprint, manualSlots, readSave, writeSave, type Slot } from './engine/saves.ts';
+import { defaultSettings, readSettings, textSpeedDelay, writeSettings, type FontSize, type Settings, type TextSpeed } from './settings.ts';
 import { loadTelegram } from './telegram.ts';
 import { drawChoices, drawStage, element, initScene, preload } from './view/scene.ts';
+import { drawChapterReport, drawLevReview, drawStatus } from './view/systems.ts';
 import { template } from './view/template.ts';
 import './style.css';
+import './view/systems.css';
 
 const storyId = fingerprint(compiledStory);
 const advance = () => element<HTMLButtonElement>('dialogue-advance');
@@ -20,7 +23,9 @@ const storage: Storage = {
 };
 
 let game: Game | null = null;
-let romance = true;
+let settings = defaultSettings;
+let autoTimer: number | undefined;
+let reportGame: Game | null = null;
 let typing: number | undefined;
 let rolling: number | undefined;
 let toastTimer: number | undefined;
@@ -49,7 +54,7 @@ function restore(snapshot: Save | null) {
   if (!snapshot) return;
   try {
     const restored = Game.restore(compiledStory, snapshot);
-    restored.setRomance(romance);
+    restored.setRomance(settings.romance);
     restored.choices();
     game = restored;
     screen('scene');
@@ -71,6 +76,27 @@ function showNotices(notices: string[]) {
   if (notices.length) toastTimer = window.setTimeout(() => container.replaceChildren(), 3400);
 }
 
+function scheduleAutoAdvance() {
+  clearTimeout(autoTimer);
+  if (!settings.autoAdvance || !game?.story.canContinue || game.frame.title || game.frame.chapterEnd !== undefined
+    || typing !== undefined || rolling !== undefined || advance().disabled || document.hidden
+    || document.querySelector('dialog[open]')) return;
+
+  const delay = Math.max(1600, game.frame.text.trim().split(/\s+/).length * 300);
+  autoTimer = window.setTimeout(() => nextLine(), delay);
+}
+
+function showChapterReport() {
+  const chapter = game?.frame.chapterEnd;
+  if (!game || chapter === undefined || document.querySelector('dialog[open]')) return;
+  const report = element<HTMLDialogElement>('chapter-report');
+  drawChapterReport(game, chapter);
+  reportGame = game;
+  report.scrollTop = 0;
+  report.showModal();
+  clearTimeout(autoTimer);
+}
+
 function completeLine() {
   if (!game) return;
   clearInterval(typing);
@@ -83,13 +109,16 @@ function completeLine() {
   if (!game.ended && !game.story.canContinue && shownChoices === 0) {
     message('No choices are available. Open a saved game to resume.');
   }
+  scheduleAutoAdvance();
 }
 
 function render(instant = false) {
   if (!game) return;
   clearInterval(typing);
+  clearTimeout(autoTimer);
   typing = undefined;
   drawStage(game);
+  drawLevReview(game);
 
   const { frame } = game;
   element('speaker').textContent = frame.speaker;
@@ -110,7 +139,8 @@ function render(instant = false) {
   element('finish').hidden = true;
   advance().disabled = false;
   element('advance-hint').hidden = false;
-  if (instant || reduceMotion.matches || frame.title || !frame.text) {
+  const delay = textSpeedDelay[settings.textSpeed];
+  if (instant || !delay || reduceMotion.matches || frame.title || frame.chapterEnd !== undefined || !frame.text) {
     completeLine();
   } else {
     const text = Array.from(frame.text);
@@ -121,8 +151,10 @@ function render(instant = false) {
       end += 2;
       line.textContent = text.slice(0, end).join('');
       if (end >= text.length) completeLine();
-    }, 26);
+    }, delay);
   }
+
+  showChapterReport();
 
   // A separate Ink instance looks ahead without advancing the player or their RNG.
   const current = game;
@@ -137,7 +169,7 @@ function render(instant = false) {
 }
 
 function nextLine(fromCard = false) {
-  if (!game || rolling !== undefined) return;
+  if (!game || rolling !== undefined || game.frame.chapterEnd !== undefined) return;
   if (typing !== undefined) {
     completeLine();
     return;
@@ -163,7 +195,8 @@ function nextLine(fromCard = false) {
 }
 
 function choose(index: number) {
-  if (!game || rolling !== undefined) return;
+  if (!game || rolling !== undefined || game.frame.chapterEnd !== undefined) return;
+  clearTimeout(autoTimer);
   try {
     const roll = game.choose(index);
     save('auto');
@@ -193,10 +226,12 @@ function failStory(error: unknown) {
 function home() {
   clearInterval(typing);
   clearTimeout(rolling);
+  clearTimeout(autoTimer);
   typing = undefined;
   rolling = undefined;
-  for (const dialog of document.querySelectorAll('dialog[open]')) (dialog as HTMLDialogElement).close();
   game = null;
+  reportGame = null;
+  for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog[open]')) dialog.close();
   message();
   screen('title');
 }
@@ -235,13 +270,38 @@ function renderSlots() {
   }));
 }
 
+function drawSettings() {
+  element<HTMLInputElement>('romance').checked = settings.romance;
+  element<HTMLInputElement>('auto-advance').checked = settings.autoAdvance;
+  element<HTMLSelectElement>('text-speed').value = settings.textSpeed;
+  element<HTMLSelectElement>('font-size').value = settings.fontSize;
+}
+
+function updateSettings(updates: Partial<Settings>) {
+  settings = { ...settings, ...updates };
+  document.documentElement.dataset.fontSize = settings.fontSize;
+  try {
+    writeSettings(storage, settings);
+  } catch {
+    message('This setting could not be saved on this device.');
+  }
+  if (game && updates.romance !== undefined) {
+    game.setRomance(settings.romance);
+    save('auto');
+    if (rolling === undefined) render(true);
+  }
+  if (settings.textSpeed === 'instant' && typing !== undefined) completeLine();
+  scheduleAutoAdvance();
+}
+
 element('app').innerHTML = template;
 initScene();
 try {
-  romance = readRomance(storage);
+  settings = readSettings(storage);
 } catch {
   message('Device storage is unavailable. Saves may not survive a reload.');
 }
+document.documentElement.dataset.fontSize = settings.fontSize;
 screen('title');
 loadTelegram();
 
@@ -260,7 +320,7 @@ element<HTMLFormElement>('name-form').onsubmit = (event) => {
   }
   try {
     const fresh = new Game(compiledStory, crypto.getRandomValues(new Uint32Array(1))[0]);
-    fresh.start(name, romance);
+    fresh.start(name, settings.romance);
     game = fresh;
     screen('scene');
     save('auto');
@@ -275,20 +335,52 @@ element('card-advance').onclick = () => nextLine(true);
 for (const button of document.querySelectorAll<HTMLButtonElement>('[data-home]')) button.onclick = home;
 for (const button of document.querySelectorAll<HTMLButtonElement>('[data-dialog]')) {
   button.onclick = () => {
-    if (button.dataset.dialog === 'saves') renderSlots();
-    if (button.dataset.dialog === 'settings') element<HTMLInputElement>('romance').checked = romance;
-    element<HTMLDialogElement>(button.dataset.dialog!).showModal();
+    const id = button.dataset.dialog!;
+    if (id === 'saves') renderSlots();
+    if (id === 'settings') drawSettings();
+    if (id === 'status-sheet' && game) drawStatus(game);
+    const dialog = element<HTMLDialogElement>(id);
+    dialog.scrollTop = 0;
+    dialog.showModal();
+    clearTimeout(autoTimer);
   };
 }
-element<HTMLInputElement>('romance').onchange = (event) => {
-  romance = (event.currentTarget as HTMLInputElement).checked;
-  try {
-    writeRomance(storage, romance);
-  } catch {
-    message('This setting could not be saved on this device.');
-  }
-  if (!game) return;
-  game.setRomance(romance);
-  save('auto');
-  if (rolling === undefined) render(true);
+element<HTMLInputElement>('romance').onchange = () => updateSettings({ romance: element<HTMLInputElement>('romance').checked });
+element<HTMLInputElement>('auto-advance').onchange = () => updateSettings({ autoAdvance: element<HTMLInputElement>('auto-advance').checked });
+element<HTMLSelectElement>('text-speed').onchange = () => updateSettings({ textSpeed: element<HTMLSelectElement>('text-speed').value as TextSpeed });
+element<HTMLSelectElement>('font-size').onchange = () => updateSettings({ fontSize: element<HTMLSelectElement>('font-size').value as FontSize });
+
+element('reset-save').onclick = () => {
+  element('reset-error').hidden = true;
+  element<HTMLDialogElement>('reset-confirm').showModal();
 };
+element('confirm-reset').onclick = () => {
+  try {
+    clearSaves(storage);
+    home();
+  } catch {
+    const error = element('reset-error');
+    error.textContent = 'The saves could not be deleted. Check your device storage settings.';
+    error.hidden = false;
+  }
+};
+
+for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog')) {
+  dialog.addEventListener('close', () => {
+    if (dialog.id === 'chapter-report' && game && reportGame === game) {
+      reportGame = null;
+      game.dismissChapterReport();
+      save('auto');
+      if (!game.frame.text && !game.frame.title && game.story.canContinue) nextLine();
+      else if (!advance().disabled) advance().focus();
+      else (element('choices').querySelector<HTMLButtonElement>('button:enabled') ?? element('finish')).focus();
+    }
+    showChapterReport();
+    scheduleAutoAdvance();
+  });
+}
+
+reduceMotion.addEventListener('change', () => {
+  if (reduceMotion.matches && typing !== undefined) completeLine();
+});
+document.addEventListener('visibilitychange', scheduleAutoAdvance);
