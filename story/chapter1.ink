@@ -27,7 +27,7 @@ What goes on top?
 // ------------------------------------------------------------------
 = ep_1_1
 ~ episode = "1.1"
-# bg: openspace_day
+# bg: liveops
 # show: marta worried center
 Marta stops at your desk without sitting down.
 Day 1 retention dropped two points after the fishing update. Can you take a look? Polish it by lunch. # speaker: Marta
@@ -243,7 +243,7 @@ What do you do with your evening?
 -> ep_1_4
 
 = quiz_night
-# bg: cafe_lev
+# bg: cafe_lev_night
 # show: lev pleased center
 On Thursdays Lev pushes the tables together, puts beer next to the croissants and calls his café a pub.
 Your team is called "Off By One". Dana chose the name. Nobody argued.

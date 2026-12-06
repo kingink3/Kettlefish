@@ -8,7 +8,7 @@
 // ------------------------------------------------------------------
 = ep_1_5
 ~ episode = "1.5"
-# bg: openspace_day
+# bg: warroom
 # show: teo neutral right
 The anniversary campaign brought thirty thousand new players in a week. It also brought a wave of refunds from a broken bundle that charged some people twice.
 Viktor presents the campaign to the board on Thursday. Teo has the slide open before you sit down.
@@ -253,7 +253,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
 * {romance_enabled && rom_ollie >= 1} [Dinner with Ollie. #icon: romance #romance #cost: energy 5]
     ~ spend_energy(5)
     ~ motivate(10)
-    # bg: cafe_lev
+    # bg: cafe_lev_night
     # show: ollie pleased center
     Ollie chose Lev's café anyway. He talks less than usual and listens more, and keeps forgetting to eat.
     Late, at your door, neither of you says goodnight.
