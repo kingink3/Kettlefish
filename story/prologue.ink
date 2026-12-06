@@ -1,9 +1,9 @@
-// Prologue — First day. Episode 0.1 "No due date".
+// Prologue - First day. Episode 0.1 "No due date".
 
 === prologue ===
 ~ chapter = 0
 ~ episode = "0.1"
-# title: Prologue — First Day
+# title: Prologue - First Day
 # bg: keyart_driftline
 Kettlefish. A hundred and forty people, one live game, and a flooded world full of boats.
 Driftline has two million players and a publisher who pays by milestone.
@@ -27,7 +27,7 @@ Nobody tells you what to do for two hours. Then a message pops up.
 = teo_request
 # show: teo pleased right
 Hey, new analyst! Teo, marketing and community. Welcome aboard. # speaker: Teo
-Small thing — could you pull how players feel about the new fishing update? Reddit, Discord, reviews. No rush. Whenever. # speaker: Teo
+Small thing - could you pull how players feel about the new fishing update? Reddit, Discord, reviews. No rush. Whenever. # speaker: Teo
 He's gone before you can ask anything else.
 "Whenever" can mean tonight. It can also mean never.
 * [Ask Teo what the numbers are for and by when he needs them. #icon: work]
@@ -70,7 +70,7 @@ You tell him about Teo and "whenever".
 {
 - k_clarified_brief:
     # show: lev pleased center
-    You asked what it was for. Most people don't — they're afraid of looking slow. # speaker: Lev #lev
+    You asked what it was for. Most people don't - they're afraid of looking slow. # speaker: Lev #lev
     A request without a deadline is a question, not a gift. Asking cost you five minutes and saved you three days. # speaker: Lev #lev
     ~ rel(rel_lev, 1)
 - energy < 70:

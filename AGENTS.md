@@ -9,4 +9,4 @@ The project is tracked in the owner's Lab repo (`project-20261205-judgement-nove
 - **Do not edit or regenerate art** in `assets/` unless a task says so. `*.manifest.json` files record how each image was generated.
 - No runtime network calls except those allowed in SPEC §9; no analytics senders, accounts, backend, payments, bot tokens or secrets.
 - Before finishing: `npm ci && npm run story && npm test && npm run playtest:bots && npm run build` must pass (once these scripts exist). Say in the PR what you checked and at which screen sizes.
-- Game text and UI: English. PR descriptions may be in English.
+- Game text and UI: English. Use only the short hyphen `-` in all text (UI, story, docs shown to players), never `—` or `–`. PR descriptions may be in English.

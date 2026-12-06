@@ -17,7 +17,8 @@ v1 = the engine plus one demo scene. The first content for testers — **Prologu
 - Career tracks after Chapter 1: **Management** (team lead → head of department → director) and **Engineering** (senior → tech lead → staff/principal → CTO). Shared events are played from the role of your track.
 - Wellbeing: **energy + burnout + motivation** (§4.3).
 - Social life matters: evening/weekend choices (study vs rest vs pub/karaoke with someone) unlock later events inside the chapter.
-- **Romance** is optional and adult. It is a workplace dilemma with consequences when hierarchy is involved (§4.5). Intimate scenes happen off-screen (fade to black); the build-up may be tasteful and lightly suggestive; nothing explicit.
+- **Romance** is optional and adult. Relationships inside a team or across the hierarchy are **not** a problem in this world (owner decision 2026-12-06): no disclosure or conflict-of-interest dilemmas. Intimate scenes stop at the door: a drink inside is fine, then the scene ends; the build-up may be tasteful and lightly suggestive; nothing explicit.
+- **Text style:** use only the short hyphen `-` in all game text, never the long dash `—` or `–` (owner decision 2026-12-06).
 - No paid choices; a reasonable baseline option is always available; failure is soft (you can be fired — the story continues elsewhere).
 - Platform: static web app (GitHub Pages) + Telegram Mini App from the same build. No backend in v1.
 - Art: Style A painterly portraits, 9 characters × 4 expressions, 15 backgrounds (already in Lab `assets/judgement-novel/`; copied to this repo as WebP).
@@ -52,7 +53,7 @@ For each of `marta, dana, helen, rina, viktor, ollie, sam, teo, lev`:
 - `rel_<id>` — affinity −5…+5;
 - `rom_<id>` — romance stage `0 none, 1 spark, 2 dating, 3 partners, -1 ended` (only for characters the story allows; Lev and Helen are not romanceable in Season 1);
 - flags in Ink (e.g. `karaoke_with_ollie`, `dating_known_at_work`).
-Rules the content must follow (the engine only displays): all characters are adults; if a romance partner becomes your boss or report, the story raises a disclosure/conflict-of-interest dilemma with faction consequences; intimate scenes fade to black. A **Settings → Romance** toggle (default ON) sets Ink variable `romance_enabled`; when OFF, romance options are hidden by the story (`{romance_enabled: …}`), friendships stay.
+Rules the content must follow (the engine only displays): all characters are adults; dating a teammate, your report or your boss causes no dilemma by itself; intimate scenes stop at the door (a drink inside is fine). A **Settings → Romance** toggle (default ON) sets Ink variable `romance_enabled`; when OFF, romance options are hidden by the story (`{romance_enabled: …}`), friendships stay.
 
 ### 4.6 Flags and time
 Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode`, `day` variables for the HUD.

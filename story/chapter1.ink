@@ -1,12 +1,12 @@
-// Chapter 1 — The Analyst. Episodes 1.1–1.8, two evenings, a weekend and the track choice.
+// Chapter 1 - The Analyst. Episodes 1.1-1.8, two evenings, a weekend and the track choice.
 
 === chapter1 ===
 ~ chapter = 1
-# title: Chapter 1 — The Analyst
+# title: Chapter 1 - The Analyst
 -> ep_1_1
 
 // ------------------------------------------------------------------
-// 1.1 "Polish it by lunch" — expectations
+// 1.1 "Polish it by lunch" - expectations
 // ------------------------------------------------------------------
 = ep_1_1
 ~ episode = "1.1"
@@ -40,7 +40,7 @@ Day 1 retention dropped two points after the fishing update. Can you take a look
 -> ep_1_2
 
 // ------------------------------------------------------------------
-// 1.2 "Give me a date" — estimates
+// 1.2 "Give me a date" - estimates
 // ------------------------------------------------------------------
 = ep_1_2
 ~ episode = "1.2"
@@ -72,7 +72,7 @@ You have never seen the payments tables. They could be clean. They could be a sw
     I can't estimate what I haven't seen. # speaker: You
     # show: marta worried center
     Viktor won't accept "I don't know". Give me something to work with. # speaker: Marta
-    You never give her a number. She gives Viktor one herself — and it's wrong.
+    You never give her a number. She gives Viktor one herself - and it's wrong.
     ~ rel(rel_marta, -1)
     ~ gain(analytics, 1)
 -
@@ -80,13 +80,13 @@ You have never seen the payments tables. They could be clean. They could be a sw
 -> ep_1_3
 
 // ------------------------------------------------------------------
-// 1.3 "Someone should send it to Viktor" — no owner
+// 1.3 "Someone should send it to Viktor" - no owner
 // ------------------------------------------------------------------
 = ep_1_3
 ~ episode = "1.3"
 # bg: openspace_day
 # show: dana neutral left
-Dana Petrenko — the other analyst, hired three months before you — leans over your monitor.
+Dana Petrenko - the other analyst, hired three months before you - leans over your monitor.
 Look. Revenue in the board report is double-counting refunds. Someone should send it to Viktor before Monday. # speaker: Dana
 # show: marta worried right
 Marta reads the thread in the team channel, types "good catch", and goes into a meeting.
@@ -103,7 +103,7 @@ Twelve people saw it. Nobody owns it.
     ~ rep(leadership_rep, 3)
     ~ rel(rel_dana, 1)
     ~ gain(leadership, 1)
-* [Encourage Dana to send it herself — she found it, it's her win. #icon: work]
+* [Encourage Dana to send it herself - she found it, it's her win. #icon: work]
     You found it. It should come from you. I'll help with the numbers. # speaker: You
     # show: dana worried left
     Viktor eats analysts for breakfast. # speaker: Dana
@@ -124,13 +124,13 @@ Twelve people saw it. Nobody owns it.
 -> evening_1
 
 // ------------------------------------------------------------------
-// Evening 1 — Thursday
+// Evening 1 - Thursday
 // ------------------------------------------------------------------
 = evening_1
 # bg: openspace_night
 Thursday. The office empties out by seven.
 # show: ollie pleased right
-Ollie Brandt — the network engineer everyone is a bit afraid of — stops by your desk with his headphones on his neck.
+Ollie Brandt - the network engineer everyone is a bit afraid of - stops by your desk with his headphones on his neck.
 Quiz night at Lev's café. Dana's coming, half of live ops is coming. You in? # speaker: Ollie
 What do you do with your evening?
 # evening
@@ -199,7 +199,7 @@ Who do you sing with?
 -> ep_1_4
 
 // ------------------------------------------------------------------
-// 1.4 "The feature that's already there" — client promises
+// 1.4 "The feature that's already there" - client promises
 // ------------------------------------------------------------------
 = ep_1_4
 ~ episode = "1.4"
@@ -211,7 +211,7 @@ Teo told us the seasonal leaderboard is already live in the test build. I'd like
 Teo looks at you. The leaderboard is a design doc and a hope.
 * [Tell Helen it's not live yet, and offer the data you do have. #icon: work]
     ~ k_told_helen_truth = true
-    The leaderboard isn't in the build yet — it's planned for the next season. I can show how players use the current events on Friday. # speaker: You
+    The leaderboard isn't in the build yet - it's planned for the next season. I can show how players use the current events on Friday. # speaker: You
     # show: helen neutral center
     I see. Thank you for being precise. I'll adjust my notes. # speaker: Helen
     # show: teo angry right
@@ -222,7 +222,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
 * [Mute the call, talk to Teo, and let him correct it himself. #icon: work]
     You mute and type to Teo: "You have to fix this. I'll back you."
     # show: teo worried right
-    He unmutes. Small correction from my side — the leaderboard is in design, not in the build. My mistake. # speaker: Teo
+    He unmutes. Small correction from my side - the leaderboard is in design, not in the build. My mistake. # speaker: Teo
     # show: helen neutral center
     Noted. Please keep the roadmap and the reality in the same document. # speaker: Helen
     ~ rel(rel_teo, 1)
@@ -242,7 +242,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
 -> ep_1_5
 
 // ------------------------------------------------------------------
-// 1.5 "Fix the numbers" — truth upward
+// 1.5 "Fix the numbers" - truth upward
 // ------------------------------------------------------------------
 = ep_1_5
 ~ episode = "1.5"
@@ -277,7 +277,7 @@ Viktor is presenting the campaign to the board. Can you make the chart without t
 * [Refuse, and tell Marta that Teo asked you to hide refunds. #icon: work]
     ~ k_teo_numbers = "escalated"
     # show: marta worried left
-    Marta sighs. I'll talk to him. Next time talk to him first — he's not a villain, he's scared of Viktor. # speaker: Marta
+    Marta sighs. I'll talk to him. Next time talk to him first - he's not a villain, he's scared of Viktor. # speaker: Marta
     ~ rel(rel_teo, -2)
     ~ rel(rel_marta, 1)
 -
@@ -286,7 +286,7 @@ Viktor is presenting the campaign to the board. Can you make the chart without t
 -> weekend_ollie
 
 // ------------------------------------------------------------------
-// 1.6 "Just this weekend" — rescue a peer's project (weekend)
+// 1.6 "Just this weekend" - rescue a peer's project (weekend)
 // ------------------------------------------------------------------
 = weekend_ollie
 ~ episode = "1.6"
@@ -315,7 +315,7 @@ Could you give me the weekend? Just this one. # speaker: Ollie
     {romance_enabled && rom_ollie == 1:
         # show: ollie pleased center
         He leans back, rubs his eyes, and for a second rests his head on your shoulder.
-        I owe you. Not pizza — something real. Dinner. Next week. # speaker: Ollie
+        I owe you. Not pizza - something real. Dinner. Next week. # speaker: Ollie
         ~ rom_ollie = 2
     - else:
         # show: ollie pleased center
@@ -350,13 +350,13 @@ Could you give me the weekend? Just this one. # speaker: Ollie
 -> ep_1_7
 
 // ------------------------------------------------------------------
-// 1.7 "Rate your colleagues" — personal gain
+// 1.7 "Rate your colleagues" - personal gain
 // ------------------------------------------------------------------
 = ep_1_7
 ~ episode = "1.7"
 # bg: viktor_office
 # show: viktor neutral center
-Performance review season. Viktor calls you in personally — he never does that with juniors.
+Performance review season. Viktor calls you in personally - he never does that with juniors.
 We're building a Live Events team. One of you two analysts will lead it. I want your honest view of Dana. Strictly between us. # speaker: Viktor
 # show: viktor pleased center
 Honest feedback is a leadership trait, {player_name}. I notice who has it. # speaker: Viktor
@@ -387,7 +387,7 @@ Honest feedback is a leadership trait, {player_name}. I notice who has it. # spe
 -> evening_2
 
 // ------------------------------------------------------------------
-// Evening 2 — the night before the decision
+// Evening 2 - the night before the decision
 // ------------------------------------------------------------------
 = evening_2
 # bg: openspace_night
@@ -407,7 +407,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead.
     # bg: cafe_lev
     # show: dana pleased center
     You end up at Lev's café after closing. Lev pretends not to see you and leaves the light on.
-    Whatever happens tomorrow — I don't want this to be weird. # speaker: Dana
+    Whatever happens tomorrow - I don't want this to be weird. # speaker: Dana
     Then let's not make it weird. # speaker: You
     She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas.
     ~ rom_dana = 2
@@ -418,7 +418,11 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead.
     # bg: cafe_lev
     # show: ollie pleased center
     Ollie chose Lev's café anyway. He talks less than usual and listens more.
-    Late, at your door, neither of you says goodnight. The rest of the evening is yours, not the story's.
+    Late, at your door, neither of you says goodnight.
+    Come in for a drink? # speaker: You
+    You open the wine you were saving for a special occasion. Apparently this is one. Two glasses, the playlist he pretends not to like, his hand finding yours on the sofa.
+    He kisses you, slowly this time, like there's nowhere else to be.
+    The door closes. The rest of the night stays behind it.
     ~ rom_ollie = 3
     ~ rel(rel_ollie, 1)
     ~ rest(10)
@@ -438,7 +442,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead.
 -> ep_1_8
 
 // ------------------------------------------------------------------
-// 1.8 "Decide between yourselves" — career
+// 1.8 "Decide between yourselves" - career
 // ------------------------------------------------------------------
 = ep_1_8
 ~ episode = "1.8"
@@ -448,7 +452,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead.
 There's one lead role on the new Live Events team. You're both good. I'd rather you two decide between yourselves. # speaker: Marta
 Marta leaves the room. Dana looks at the door, then at you.
 {k_rated_dana == "undercut": Dana's jaw is tight. Someone has told her about the review. In this office, someone always does.}
-{rom_dana >= 2: You both know this would be easier if last night hadn't happened. And harder if it had to be secret.}
+{rom_dana >= 2: Last night still hangs between you - warm, and a little awkward in a meeting room.}
 * [Propose clear criteria together and ask Marta to make the final call. #icon: work]
     ~ k_dana_promotion_fair = true
     Let's not fight in a closed room. We each write what the team needs, and Marta decides. # speaker: You
@@ -457,7 +461,7 @@ Marta leaves the room. Dana looks at the door, then at you.
     {
     - leadership >= 3 || k_owned_the_bug:
         ~ lead_live_events = "you"
-        Marta picks you. Dana shakes your hand. She means it — mostly.
+        Marta picks you. Dana shakes your hand. She means it - mostly.
         ~ rel(rel_dana, 0)
     - else:
         ~ lead_live_events = "dana"
@@ -466,7 +470,7 @@ Marta leaves the room. Dana looks at the door, then at you.
     }
     ~ rel(rel_marta, 2)
     ~ gain(leadership, 1)
-* [Step back for Dana — she's been here longer and wants it more. #icon: work]
+* [Step back for Dana - she's been here longer and wants it more. #icon: work]
     ~ k_dana_promotion_fair = true
     ~ lead_live_events = "dana"
     Take it. You've earned it, and I'd rather learn the job first. # speaker: You
@@ -488,14 +492,13 @@ Marta leaves the room. Dana looks at the door, then at you.
         ~ rep(team, -5)
     - else:
         # show: dana neutral left
-        Good pitch. I'd have made the same one. Congratulations — I'll be watching. # speaker: Dana
+        Good pitch. I'd have made the same one. Congratulations - I'll be watching. # speaker: Dana
         ~ rel(rel_dana, -1)
     }
     ~ gain(leadership, 1)
 -
-{rom_dana >= 2 && lead_live_events == "you":
-    Later, Dana catches you in the corridor. If I'm in your team now, we need to tell Marta about us. Or stop. # speaker: Dana
-    That conversation waits for Chapter 2. It won't wait forever.
+{rom_dana >= 2:
+    Later, Dana catches you in the corridor and squeezes your hand. Dinner on Friday. Whoever leads, you're paying. # speaker: Dana
 }
 # hide: all
 ~ end_episode()
@@ -512,7 +515,7 @@ The same week, two offers.
 {lead_live_events == "you":
     Live Events is yours. It means people, plans and fewer hours in SQL. # speaker: Marta
 - else:
-    Dana leads Live Events. I want you as her deputy — and in a year, your own team. # speaker: Marta
+    Dana leads Live Events. I want you as her deputy - and in a year, your own team. # speaker: Marta
 }
 Or come to the platform team. We need someone who understands data AND the engine. Less meetings, harder problems. # speaker: Ollie
 {technical >= 4: Ollie looks like he already decided for you.}
@@ -534,7 +537,7 @@ Or come to the platform team. We need someone who understands data AND the engin
     Bring a mug. The servers don't sleep, so neither do we. Kidding. Mostly. # speaker: Ollie
     ~ rel(rel_ollie, 1)
     {rom_ollie >= 2:
-        You just chose to work for the person you're seeing. Someone will have to say that out loud in Chapter 2.
+        He squeezes your shoulder on the way out, a second longer than a colleague would.
     }
 -
 # hide: all
@@ -561,9 +564,9 @@ So. Two months. What did you learn about Kettlefish? # speaker: Lev
     # show: lev pleased center
     You let a fair process decide instead of a fight. People remember who kept the room clean. # speaker: Lev #lev
 }
-{burnout >= 20: You look tired. Burnout doesn't arrive — it accumulates. Take a real weekend. # speaker: Lev #lev}
+{burnout >= 20: You look tired. Burnout doesn't arrive - it accumulates. Take a real weekend. # speaker: Lev #lev}
 # show: lev pleased center
 To the next chapter. # speaker: Lev
-# title: Chapter 2 — coming soon
+# title: Chapter 2 - coming soon
 Thank you for playing the first chapter of Kettlefish.
 -> END

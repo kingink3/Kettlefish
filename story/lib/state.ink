@@ -1,4 +1,4 @@
-// Kettlefish — game state contract (SPEC §4).
+// Kettlefish - game state contract (SPEC §4).
 // The engine reads these variables for the HUD and reports and writes only:
 // player_name, romance_enabled, check_result, check_chance.
 
@@ -9,7 +9,7 @@ VAR check_result = false
 VAR check_chance = 0
 VAR ally_in_scene = false
 
-// --- skills 0–10 ---
+// --- skills 0-10 ---
 VAR analytics = 3
 VAR technical = 2
 VAR organisation = 2
@@ -18,13 +18,13 @@ VAR communication = 2
 VAR empathy = 2
 VAR business = 1
 
-// --- factions 0–100 ---
+// --- factions 0-100 ---
 VAR team = 50
 VAR leadership_rep = 50
 VAR publisher = 50
 VAR players = 50
 
-// --- wellbeing 0–100 ---
+// --- wellbeing 0-100 ---
 VAR energy = 80
 VAR burnout = 0
 VAR motivation = 60
