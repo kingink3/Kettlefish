@@ -1,8 +1,25 @@
-// Chapter 1 - The Analyst. Episodes 1.1-1.8, two evenings, a weekend and the track choice.
+// Chapter 1 - The Analyst, part A: episodes 1.1-1.4, quiz night, the fan meetup weekend.
 
 === chapter1 ===
 ~ chapter = 1
 # title: Chapter 1 - The Analyst
+-> monday_list
+
+= monday_list
+# bg: openspace_day
+Monday, 8:40. The office is almost empty. You open a blank note and remember Lev: write your list before anyone else writes it for you.
+What goes on top?
+* [Learn how the game makes money: payments, bundles, refunds. #icon: study]
+    ~ gain(business, 1)
+    You spend the morning in the payments tables. By ten you know where the money comes from, and where it quietly leaks out.
+* [Meet everyone on the team for ten minutes and ask what hurts. #icon: social]
+    ~ rep(team, 3)
+    ~ gain(empathy, 1)
+    Ten conversations, ten different problems. Three of them are the same problem with different names.
+* [Map every dashboard and find the ones nobody trusts. #icon: work]
+    ~ gain(analytics, 1)
+    Out of thirty-one dashboards, nine are broken, six are duplicates and one is called "FINAL_v3_REAL".
+-
 -> ep_1_1
 
 // ------------------------------------------------------------------
@@ -12,30 +29,56 @@
 ~ episode = "1.1"
 # bg: openspace_day
 # show: marta worried center
+Marta stops at your desk without sitting down.
 Day 1 retention dropped two points after the fishing update. Can you take a look? Polish it by lunch. # speaker: Marta
-"Polish it" could mean a chart in Slack. It could mean a deck for Viktor.
+And she's gone. It's 10:05.
+# show: dana neutral left
+It's always cohorts. Split by install date and country, you'll have it in an hour. # speaker: Dana
+# show: ollie neutral right
+Or check the crash logs first. When retention drops on a Tuesday, it's usually my fault, not the players'. # speaker: Ollie
+"Polish it" could mean a chart in Slack. It could mean a deck for Viktor. You have two hours.
 * [Ask Marta who will see it and how deep she needs the answer by lunch. #icon: work]
+    ~ last_pick = "clarify"
     ~ k_clarified_brief = true
+    # hide: all
     # show: marta pleased center
-    Good question. It's for me, to decide if we pause the event. One chart and your best guess. # speaker: Marta
-    You send a clear chart at 12:40 with one paragraph: the drop is new players on Android, and the tutorial crashes for them.
+    You catch her between two meetings.
+    Good question. It's for me, to decide if we pause the fishing event. One chart and your best guess. Don't make it pretty. # speaker: Marta
+    With the scope that small, you have time for Ollie's crash logs. They show it: the tutorial crashes on cheap Android phones.
+    You send one chart at 12:40 and one sentence: "New Android players, tutorial crash, here's the log."
+    Pausing the event won't help, then. Ollie, it's yours. Thanks, {player_name}. # speaker: Marta
     ~ rel(rel_marta, 1)
+    ~ rel(rel_ollie, 1)
     ~ gain(communication, 1)
     ~ spend_energy(5)
 * [Send a rough but honest answer by lunch and say what you haven't checked yet. #icon: work]
-    You send a quick chart and three lines: what you know, what you don't, what you'd check next.
+    ~ last_pick = "rough"
+    # hide: all
+    You run Dana's cohort split and send it at noon with three lines: what you know, what you don't, what you'd check next.
     # show: marta neutral center
-    Fine. Next time ask me what I need it for. I would have told you to skip the cohort split. # speaker: Marta
+    Fine. The crash idea is good, check it. And next time ask me what I need it for. I would have told you to skip the cohort split. # speaker: Marta
     ~ gain(analytics, 1)
     ~ spend_energy(10)
 * [Skip lunch and build a full deck on every cohort and every platform. #cost: energy 20]
+    ~ last_pick = "overdeliver"
     ~ spend_energy(20)
-    You deliver twenty-two slides at 13:55.
+    # hide: all
+    You skip lunch. You deliver twenty-two slides at 13:55. Slide nineteen shows the Android crash.
     # show: marta worried center
-    I needed one chart at twelve. I paused the event without you. # speaker: Marta
+    I needed one chart at twelve. I paused the event without you, and the event wasn't the problem. # speaker: Marta
+    Slide nineteen. Next time, put slide nineteen first. # speaker: Marta
     ~ rel(rel_marta, -1)
     ~ gain(analytics, 1)
 -
+# hide: all
+{
+- last_pick == "clarify":
+    A message from Lev in the evening: "Marta gave you no brief and you made one. That's the job." # speaker: Lev #lev
+- last_pick == "rough":
+    A message from Lev: "Honest and on time beats perfect and late. Next time also ask what it's for - you'd have saved an hour." # speaker: Lev #lev
+- else:
+    A message from Lev: "The best slide you made today was number nineteen. The other twenty-one were for you, not for her." # speaker: Lev #lev
+}
 ~ end_episode()
 -> ep_1_2
 
@@ -46,36 +89,53 @@ Day 1 retention dropped two points after the fishing update. Can you take a look
 ~ episode = "1.2"
 # bg: marta_office
 # show: marta neutral center
-Viktor wants a churn dashboard for the publisher review. When can you have it? # speaker: Marta
-You have never seen the payments tables. They could be clean. They could be a swamp.
+Marta's office is a glass box with one plant that is either very healthy or very fake.
+Viktor wants a churn dashboard for the publisher review. Who leaves, when, and what they bought before they left. # speaker: Marta
+He'll ask me for a date in an hour. So I'm asking you now. When? # speaker: Marta
+You have never seen the payments tables up close. They could be clean. They could be a swamp.
+{studied_sql: The SQL course from last week whispers: always look at the joins before you promise anything.}
 * [Give a range with your assumptions and promise an update after day one. #icon: work]
+    ~ last_pick = "range"
     ~ k_estimates_honest = true
     Four to eight days. Four if the payments data is clean, eight if it isn't. I'll know tomorrow evening. # speaker: You
     # show: marta pleased center
-    That I can plan around. Tell me tomorrow. # speaker: Marta
-    The data is a swamp. On day two you tell her: eight days. Nobody is surprised.
+    That I can plan around. Tell me tomorrow, even if the news is bad. Especially if it's bad. # speaker: Marta
+    The data is a swamp: refunds stored twice, currencies mixed, a table nobody has touched since launch.
+    On day two you tell her: eight days. She tells Viktor: eight days. Nobody is surprised, nobody shouts.
     ~ rel(rel_marta, 1)
     ~ rep(leadership_rep, 3)
     ~ gain(organisation, 1)
-* [Say Friday. A confident date looks professional on your second week. #icon: work]
+* [Say Friday. A confident date looks professional in your second week. #icon: work]
+    ~ last_pick = "optimistic"
     Friday. # speaker: You
     # show: marta pleased center
     Great. I'll tell Viktor. # speaker: Marta
-    The data is a swamp. On Thursday night you are still in it.
+    The data is a swamp. On Wednesday you find refunds stored twice. On Thursday night you are still in it, eating crackers over the keyboard.
     ~ spend_energy(20)
     ~ strain(3)
     # show: marta angry center
-    On Friday Marta has to tell Viktor the date has moved. She does not enjoy it.
+    On Friday Marta has to tell Viktor the date has moved. She does not enjoy it, and she makes sure you know.
+    I can defend a late date. I can't defend a surprise. # speaker: Marta
     ~ rel(rel_marta, -1)
     ~ rep(leadership_rep, -5)
 * [Refuse to name any date until you have looked at the data. #icon: work]
+    ~ last_pick = "refuse"
     I can't estimate what I haven't seen. # speaker: You
     # show: marta worried center
-    Viktor won't accept "I don't know". Give me something to work with. # speaker: Marta
-    You never give her a number. She gives Viktor one herself - and it's wrong.
+    Viktor won't accept "I don't know". Nobody above me will. Give me something to work with. # speaker: Marta
+    You don't. She gives Viktor a number herself - "next week" - and it's wrong, and it's her name on it.
     ~ rel(rel_marta, -1)
     ~ gain(analytics, 1)
 -
+# hide: all
+{
+- last_pick == "range":
+    Lev: "A range with assumptions is not weakness. It's a map of what you don't know yet." # speaker: Lev #lev
+- last_pick == "optimistic":
+    Lev: "You didn't give a date. You gave a wish, and Marta paid for it. Give ranges, update early." # speaker: Lev #lev
+- else:
+    Lev: "'I don't know' is honest, but it leaves your boss alone with the question. Give a range and say what would change it." # speaker: Lev #lev
+}
 ~ end_episode()
 -> ep_1_3
 
@@ -86,40 +146,66 @@ You have never seen the payments tables. They could be clean. They could be a sw
 ~ episode = "1.3"
 # bg: openspace_day
 # show: dana neutral left
-Dana Petrenko - the other analyst, hired three months before you - leans over your monitor.
-Look. Revenue in the board report is double-counting refunds. Someone should send it to Viktor before Monday. # speaker: Dana
+Dana leans over your monitor. She smells of cold air and coffee.
+Look. Revenue in the board report is double-counting refunds. The same bug you found in the churn tables. # speaker: Dana
+Someone should send it to Viktor before the board meeting on Monday. # speaker: Dana
 # show: marta worried right
 Marta reads the thread in the team channel, types "good catch", and goes into a meeting.
-Twelve people saw it. Nobody owns it.
+By lunch the thread has twelve emoji and zero owners.
+Ollie stops on his way to the kitchen.
+# show: ollie neutral right
+Viktor shoots messengers. Make sure you're not the messenger, or make sure you're right. # speaker: Ollie
 * [Write to Viktor yourself, with the numbers, and credit Dana for the catch. #icon: work]
+    ~ last_pick = "own"
     ~ k_owned_the_bug = true
+    ~ viktor_first = "owned"
+    # hide: all
     # bg: viktor_office
     # show: viktor angry center
+    Viktor Hale's office has a signed poster of a game that sold twenty million copies, and a window that doesn't open.
     Double-counting? In the board report? Who built this? # speaker: Viktor
-    Dana found it this morning. The fix is ready; the corrected number is 6% lower. # speaker: You
+    Dana found it this morning. The fix is ready; the corrected number is six percent lower. # speaker: You
     # show: viktor neutral center
-    …Fine. Send me the corrected slide in an hour. # speaker: Viktor
+    Six percent. On Monday I'd have said a number that was six percent wrong to people who own us. # speaker: Viktor
+    ...Fine. Send me the corrected slide in an hour. And the name of whoever built the report. # speaker: Viktor
+    You send the slide. You don't send the name.
     ~ rel(rel_viktor, 1)
     ~ rep(leadership_rep, 3)
     ~ rel(rel_dana, 1)
     ~ gain(leadership, 1)
 * [Encourage Dana to send it herself - she found it, it's her win. #icon: work]
-    You found it. It should come from you. I'll help with the numbers. # speaker: You
+    ~ last_pick = "dana"
+    ~ viktor_first = "dana"
+    You found it. It should come from you. I'll check the numbers with you. # speaker: You
     # show: dana worried left
     Viktor eats analysts for breakfast. # speaker: Dana
-    Then he'll eat both of us. Together it's more filling. # speaker: You
+    Then he'll eat both of us. Together we're more filling. # speaker: You
     # show: dana pleased left
-    She sends it. Viktor answers with one word: "Thanks."
+    She laughs for the first time since you met her. You go through the numbers twice. She sends it.
+    Viktor answers with one word: "Thanks." From Viktor, Ollie says, that's a medal.
     ~ rel(rel_dana, 2)
     ~ gain(empathy, 1)
 * [Leave it to Marta. She saw the thread, it's her call. #icon: rest]
+    ~ last_pick = "leave"
+    ~ viktor_first = "angry"
+    # hide: all
     On Monday the board sees the wrong number. On Tuesday Viktor sees the thread.
     # bg: viktor_office
     # show: viktor angry center
-    Twelve people knew. Twelve! Nobody thought to tell me? # speaker: Viktor
+    Twelve people knew. Twelve! And nobody thought to tell me? # speaker: Viktor
+    His eyes stop on you, the newest face in the room, and stay there a second too long.
     ~ rep(leadership_rep, -5)
     ~ rel(rel_viktor, -1)
 -
+# hide: all
+{
+- last_pick == "own":
+    Lev: "When everyone owns a problem, nobody does. You took it, and you gave the credit away. Remember how cheap that was." # speaker: Lev #lev
+- last_pick == "dana":
+    Lev: "You helped someone be brave instead of being brave for them. That's leadership, just slower." # speaker: Lev #lev
+- else:
+    Lev: "It wasn't your job. It also wasn't anyone's. That's exactly the kind of job that's yours." # speaker: Lev #lev
+}
 ~ end_episode()
 -> evening_1
 
@@ -128,10 +214,11 @@ Twelve people saw it. Nobody owns it.
 // ------------------------------------------------------------------
 = evening_1
 # bg: openspace_night
-Thursday. The office empties out by seven.
+Thursday. The office empties out by seven. Only the servers and Ollie are still awake.
 # show: ollie pleased right
-Ollie Brandt - the network engineer everyone is a bit afraid of - stops by your desk with his headphones on his neck.
-Quiz night at Lev's café. Dana's coming, half of live ops is coming. You in? # speaker: Ollie
+Ollie stops by your desk with his headphones around his neck.
+Quiz night at Lev's café. Dana's coming, half of live ops is coming, even Teo, so the music round is lost already. You in? # speaker: Ollie
+# hide: all
 What do you do with your evening?
 # evening
 * [Take the SQL course you bookmarked last week. #icon: study #cost: energy 15]
@@ -139,15 +226,13 @@ What do you do with your evening?
     ~ spend_energy(15)
     ~ gain(analytics, 1)
     ~ gain(technical, 1)
-    # hide: all
     # bg: home_blackout
-    Window functions, then a scheduled power cut. You finish the last lesson by candlelight on your phone.
+    Window functions, then a scheduled power cut. You finish the last lesson by candlelight on your phone, and for the first time the swamp in the payments tables looks like a map.
 * [Go home and rest. It's been a long week. #icon: rest]
     ~ rest(25)
     ~ recover(5)
-    # hide: all
     # bg: home_blackout
-    The lights go out at nine for the scheduled outage. You sleep ten hours and wake up human.
+    The lights go out at nine for the scheduled outage. You light a candle, make tea on the gas stove and sleep ten hours. You wake up human.
 * [Go to quiz night with the team. #icon: social #cost: energy 10]
     ~ went_to_quiz = true
     ~ spend_energy(10)
@@ -160,40 +245,68 @@ What do you do with your evening?
 = quiz_night
 # bg: cafe_lev
 # show: lev pleased center
-On Thursdays Lev pushes the tables together and turns his café into a pub.
-# show: dana pleased left
-# show: ollie pleased right
-Your team loses the history round, wins the video-games round, and argues about the music round until closing.
-At the end Lev drags out a karaoke machine older than Driftline's servers.
+On Thursdays Lev pushes the tables together, puts beer next to the croissants and calls his café a pub.
+Your team is called "Off By One". Dana chose the name. Nobody argued.
 # hide: lev
-Who do you sing with?
+# show: dana pleased left
+# show: teo pleased right
+You lose the history round. You win the video games round with a perfect score, because Dana knows release years like other people know birthdays.
+In the music round Teo stands on a chair and sings the answers instead of writing them down. You lose the music round.
+# hide: teo
+# show: ollie pleased right
+At the edge of the table sits a young guy in a mustard sweatshirt you saw in QA. He hasn't said a word all night.
+That's Sam. Two weeks in QA. Terrified of everything, finds bugs nobody else finds. # speaker: Ollie
+~ met_sam = true
+At the end Lev drags out a karaoke machine older than Driftline's servers.
+# hide: all
+Who do you spend the last hour with?
 * [Sing a duet with Dana. #icon: social]
     ~ karaoke_with = "dana"
     ~ rel(rel_dana, 1)
-    # show: dana pleased left
-    You both know every word of a terrible pop song from 2009. That feels like a secret.
+    # show: dana pleased center
+    You both know every word of a terrible pop song from 2009. That feels like a secret you now share.
     {romance_enabled:
-        Outside, she lingers before calling a taxi.
+        Outside, she lingers before calling a taxi, hands deep in her coat pockets.
         You're not as boring as your dashboards, {player_name}. # speaker: Dana
+        Is that a compliment? # speaker: You
+        It's a data point. # speaker: Dana
         ~ rom_dana = 1
     }
 * [Sing a duet with Ollie. #icon: social]
     ~ karaoke_with = "ollie"
     ~ rel(rel_ollie, 1)
-    # show: ollie pleased right
-    Ollie can't sing at all and does it with total conviction. You laugh so hard you miss your line.
+    # show: ollie pleased center
+    Ollie can't sing at all and does it with total conviction. You laugh so hard you miss your line twice.
     {romance_enabled:
         He walks you to the metro, talking about netcode like it's poetry. At the station he stops, as if he forgot what he wanted to say.
         See you tomorrow. Don't be late. I'll notice. # speaker: Ollie
         ~ rom_ollie = 1
     }
+* [Let Teo drag you into his show tune. #icon: social]
+    ~ karaoke_with = "teo"
+    ~ rel(rel_teo, 1)
+    # show: teo pleased center
+    Teo picks a musical number with a dance break. You end up doing the dance break. Someone films it. By morning it has four hundred views in the studio chat.
+    {romance_enabled:
+        Outside he buttons your coat for you, very seriously, like it's part of the act.
+        You were the best part of the show. Don't let it go to your head. Let it go somewhere else. # speaker: Teo
+        ~ rom_teo = 1
+    }
+* [Sit with Sam so he isn't alone at the edge of the table. #icon: social]
+    ~ karaoke_with = "sam"
+    ~ rel(rel_sam, 2)
+    ~ gain(empathy, 1)
+    # show: sam worried center
+    Sam talks, slowly at first. He found a bug that duplicates items, reported it, and nobody answered. He thinks he did something wrong.
+    You didn't. Send it to me tomorrow. If it's what you think, it matters. # speaker: You
+    # show: sam pleased center
+    He smiles for the first time all night.
 * [Stay at the table and talk shop with Lev. #icon: social]
     ~ karaoke_with = "lev"
     ~ rel(rel_lev, 1)
     ~ gain(business, 1)
-    # hide: all
     # show: lev pleased center
-    Lev tells you how his studio almost died because the publisher moved a milestone. You take notes on a napkin.
+    Lev tells you how his studio almost died in 1998 because the publisher moved a milestone by three months. You take notes on a napkin. He pretends not to notice.
 -
 # hide: all
 -> ep_1_4
@@ -203,34 +316,48 @@ Who do you sing with?
 // ------------------------------------------------------------------
 = ep_1_4
 ~ episode = "1.4"
+# bg: openspace_day
+# show: teo worried right
+Friday morning. Teo is waiting at your desk with two coffees, which is never a good sign.
+Tiny favour. You're joining the publisher call at eleven. Helen likes numbers, and you have numbers. # speaker: Teo
+Also, tiny detail: I might have told Helen the seasonal leaderboard is already in the test build. # speaker: Teo
+Is it? # speaker: You
+It's in a design doc. Which is a kind of build, if you think about it. # speaker: Teo
+# hide: teo
 # bg: publisher_office
 # show: helen neutral center
-A video call with Halvard Interactive. Helen Varga, their producer, sits behind a desk that looks like a runway.
-Teo told us the seasonal leaderboard is already live in the test build. I'd like to see its engagement numbers on Friday. # speaker: Helen
 # show: teo worried right
+The call. Helen Varga from Halvard Interactive sits behind a desk that looks like a runway. She has a notebook and a fountain pen, and she uses both.
+Teo told us the seasonal leaderboard is live in the test build. I'd like to see its engagement numbers on Friday. # speaker: Helen
 Teo looks at you. The leaderboard is a design doc and a hope.
 * [Tell Helen it's not live yet, and offer the data you do have. #icon: work]
+    ~ last_pick = "truth"
     ~ k_told_helen_truth = true
-    The leaderboard isn't in the build yet - it's planned for the next season. I can show how players use the current events on Friday. # speaker: You
-    # show: helen neutral center
+    The leaderboard isn't in the build yet - it's planned for the next season. On Friday I can show how players use the current events, which is the best proxy we have. # speaker: You
+    # show: helen pleased center
     I see. Thank you for being precise. I'll adjust my notes. # speaker: Helen
+    She writes something with the fountain pen. It takes a while.
     # show: teo angry right
-    After the call Teo doesn't look at you for the rest of the day.
+    After the call Teo doesn't look at you for the rest of the day. On Monday he brings you a coffee anyway. He doesn't say why.
     ~ rel(rel_helen, 1)
     ~ rep(publisher, 5)
     ~ rel(rel_teo, -1)
 * [Mute the call, talk to Teo, and let him correct it himself. #icon: work]
-    You mute and type to Teo: "You have to fix this. I'll back you."
+    ~ last_pick = "teo"
+    You mute and type to Teo: "You have to fix this. Now. I'll back you."
     # show: teo worried right
-    He unmutes. Small correction from my side - the leaderboard is in design, not in the build. My mistake. # speaker: Teo
+    He swallows and unmutes. Small correction from my side - the leaderboard is in design, not in the build. My mistake. # speaker: Teo
     # show: helen neutral center
-    Noted. Please keep the roadmap and the reality in the same document. # speaker: Helen
-    ~ rel(rel_teo, 1)
+    Noted. Please keep the roadmap and the reality in the same document, Mr Marin. # speaker: Helen
+    # show: teo pleased right
+    After the call Teo exhales like he's been underwater. Thanks. That was the most terrifying ten seconds of my year. # speaker: Teo
+    ~ rel(rel_teo, 2)
     ~ rep(publisher, 2)
     ~ gain(communication, 1)
 * [Say you'll "pull the numbers" and sort it out with Teo later. #icon: work]
+    ~ last_pick = "cover"
     I'll pull the numbers for Friday. # speaker: You
-    On Friday there are no numbers to pull. Helen asks twice. Teo blames "a tracking issue".
+    On Friday there are no numbers to pull. Helen asks twice. Teo blames "a tracking issue". You sit next to him and say nothing.
     # show: helen angry center
     Twice in one month. I'll mention this at the milestone review. # speaker: Helen
     ~ rep(publisher, -8)
@@ -238,335 +365,68 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     ~ motivate(-10)
 -
 # hide: all
-~ end_episode()
--> ep_1_5
-
-// ------------------------------------------------------------------
-// 1.5 "Fix the numbers" - truth upward
-// ------------------------------------------------------------------
-= ep_1_5
-~ episode = "1.5"
-# bg: openspace_day
-# show: teo neutral right
-The anniversary campaign brought thirty thousand new players. It also brought a wave of refunds from a broken bundle.
-Viktor is presenting the campaign to the board. Can you make the chart without the refund spike? It's a one-off, it's noise. # speaker: Teo
-* [Show the full numbers and add one line explaining the refund spike. #icon: work]
-    ~ k_teo_numbers = "full"
-    # show: teo angry right
-    You're going to make the campaign look like a failure. # speaker: Teo
-    It made thirty thousand players. The bundle cost us some. Both are true. # speaker: You
-    Viktor uses your slide. The board asks about the bundle, and Viktor has an answer ready.
-    ~ rep(leadership_rep, 3)
-    ~ rel(rel_teo, -1)
-    ~ gain(business, 1)
-* [Remove the refunds but put the full number in a footnote. #icon: work]
-    ~ k_teo_numbers = "footnote"
-    # show: teo pleased right
-    Perfect, nobody reads footnotes. # speaker: Teo
-    Someone on the board reads footnotes.
-    ~ rel(rel_teo, 1)
-    ~ rep(leadership_rep, -2)
-* [Rebuild the chart so refunds sit with the broken bundle, not the campaign. #req: analytics>=4 #icon: work]
-    ~ k_teo_numbers = "rebuilt"
-    You split the campaign and the bundle into two clean lines. The campaign looks good. The bundle looks like what it was.
-    # show: teo pleased right
-    That's… actually fair to everyone. How did you do that? # speaker: Teo
-    ~ rel(rel_teo, 1)
-    ~ rep(leadership_rep, 5)
-    ~ gain(analytics, 1)
-* [Refuse, and tell Marta that Teo asked you to hide refunds. #icon: work]
-    ~ k_teo_numbers = "escalated"
-    # show: marta worried left
-    Marta sighs. I'll talk to him. Next time talk to him first - he's not a villain, he's scared of Viktor. # speaker: Marta
-    ~ rel(rel_teo, -2)
-    ~ rel(rel_marta, 1)
--
-# hide: all
-~ end_episode()
--> weekend_ollie
-
-// ------------------------------------------------------------------
-// 1.6 "Just this weekend" - rescue a peer's project (weekend)
-// ------------------------------------------------------------------
-= weekend_ollie
-~ episode = "1.6"
-# bg: openspace_night
-# show: ollie worried center
-Friday, 19:40. Ollie hasn't left his desk since lunch.
-The latency pipeline died. Monday morning I present netcode numbers to Viktor, and I have no numbers. # speaker: Ollie
-{rom_ollie == 1: He doesn't ask. He just looks at you, then at the empty chair next to him.}
-Could you give me the weekend? Just this one. # speaker: Ollie
-* [Help on Saturday, and say clearly that Sunday is yours. #icon: work #cost: energy 15]
-    ~ spend_energy(15)
-    ~ rel(rel_ollie, 1)
-    ~ gain(technical, 1)
-    Saturday, then. Sunday I'm offline. # speaker: You
-    # show: ollie pleased center
-    Deal. One day with you beats three days alone with this thing. # speaker: Ollie
-    By Saturday night the pipeline limps along. On Sunday your phone stays face down.
-    ~ recover(5)
-* [Give him the whole weekend. #icon: work #cost: energy 30]
-    ~ k_weekend_for_ollie = true
-    ~ spend_energy(30)
-    ~ strain(8)
-    ~ rel(rel_ollie, 2)
-    ~ gain(technical, 1)
-    Two days of logs, cold pizza and Ollie's terrible playlists. On Sunday at 23:00 the graphs come back to life.
-    {romance_enabled && rom_ollie == 1:
-        # show: ollie pleased center
-        He leans back, rubs his eyes, and for a second rests his head on your shoulder.
-        I owe you. Not pizza - something real. Dinner. Next week. # speaker: Ollie
-        ~ rom_ollie = 2
-    - else:
-        # show: ollie pleased center
-        I owe you. Seriously. # speaker: Ollie
-    }
-* [Find the root cause tonight instead of patching it all weekend. #check: technical 4 #icon: work]
-    ~ check_used = true
-    ~ spend_energy(10)
-    {check_result:
-        You find it at 22:15: a timezone bug in one join. One line. The pipeline is green by midnight.
-        # show: ollie pleased center
-        One line. I spent six hours on it. Who ARE you? # speaker: Ollie
-        ~ rel(rel_ollie, 2)
-        ~ gain(technical, 1)
-        ~ rest(10)
-    - else:
-        You chase a theory until 3 a.m. and it's wrong. Saturday you're useless; Ollie fixes it alone on Sunday.
-        # show: ollie worried center
-        Thanks for trying. Next time maybe don't bet the night on a hunch. # speaker: Ollie
-        ~ spend_energy(15)
-        ~ strain(5)
-    }
-* [Say no, and suggest he tells Viktor the numbers will be late. #icon: rest]
-    ~ rest(10)
-    # show: ollie angry center
-    Viktor doesn't do "late". Forget it, I'll manage. # speaker: Ollie
-    ~ rel(rel_ollie, -1)
-    ~ gain(organisation, 1)
--
-# hide: all
-~ end_episode()
--> ep_1_7
-
-// ------------------------------------------------------------------
-// 1.7 "Rate your colleagues" - personal gain
-// ------------------------------------------------------------------
-= ep_1_7
-~ episode = "1.7"
-# bg: viktor_office
-# show: viktor neutral center
-Performance review season. Viktor calls you in personally - he never does that with juniors.
-We're building a Live Events team. One of you two analysts will lead it. I want your honest view of Dana. Strictly between us. # speaker: Viktor
-# show: viktor pleased center
-Honest feedback is a leadership trait, {player_name}. I notice who has it. # speaker: Viktor
-* [Give a fair, specific picture: her strengths and where she struggles. #icon: work]
-    ~ k_rated_dana = "fair"
-    Dana finds problems nobody else sees. She's less patient when she has to explain them. # speaker: You
-    # show: viktor neutral center
-    Balanced. Fine. # speaker: Viktor
-    ~ gain(leadership, 1)
-    ~ rep(leadership_rep, 2)
-* [Only praise her. Peers shouldn't rate each other for the boss. #icon: work]
-    ~ k_rated_dana = "praised"
-    She's excellent. I'd rather not rank colleagues behind their backs. # speaker: You
-    # show: viktor angry center
-    I didn't ask for loyalty, I asked for data. # speaker: Viktor
-    ~ rep(leadership_rep, -3)
-    ~ rel(rel_dana, 1)
-* [Hint that Dana struggles with people. It's true enough, and it helps you. #icon: work]
-    ~ k_rated_dana = "undercut"
-    She's sharp. Maybe not ready to lead people yet. # speaker: You
-    # show: viktor pleased center
-    Useful. Thank you. # speaker: Viktor
-    ~ rep(leadership_rep, 3)
-    ~ motivate(-5)
--
-# hide: all
-~ end_episode()
--> evening_2
-
-// ------------------------------------------------------------------
-// Evening 2 - the night before the decision
-// ------------------------------------------------------------------
-= evening_2
-# bg: openspace_night
-Tomorrow Marta will talk to you and Dana about the Live Events lead.
 {
-- karaoke_with == "dana" && romance_enabled && rom_dana == 1:
-    A message from Dana: "Walk after work? Not about tomorrow. Promise."
-- karaoke_with == "ollie" && romance_enabled && rom_ollie >= 1:
-    A message from Ollie: "Dinner I owe you. Tonight? You choose the place, I choose nothing."
-- went_to_quiz:
-    The team chat is planning another quiz night. Someone made a poll.
+- last_pick == "truth":
+    Lev: "A publisher forgives a late feature. It doesn't forgive a feature that turns out to be a story." # speaker: Lev #lev
+- last_pick == "teo":
+    Lev: "You let him fix his own mistake in public. He'll remember that you didn't do it for him." # speaker: Lev #lev
+- else:
+    Lev: "You didn't lie. You just stood next to one. Helen can't tell the difference, and she shouldn't have to." # speaker: Lev #lev
+}
+~ end_episode()
+-> weekend_meetup
+
+// ------------------------------------------------------------------
+// Weekend - the fan meetup
+// ------------------------------------------------------------------
+= weekend_meetup
+# bg: openspace_night
+Saturday. Your phone buzzes twice.
+{rel_teo >= 0:
+    Teo: "Driftline fan meetup at the expo hall today! Real players, real complaints, free stickers. Come see who we build this for."
+- else:
+    The community channel: "Driftline fan meetup at the expo hall today, all staff welcome."
+}
+{met_sam:
+    Sam: "Sorry to write on a Saturday. The duplication bug - I reproduced it. 100% of the time. What do I do?"
 }
 # evening
-* {romance_enabled && rom_dana == 1} [Walk along the river with Dana. #icon: romance #romance #cost: energy 5]
-    ~ spend_energy(5)
-    ~ motivate(10)
-    # bg: cafe_lev
-    # show: dana pleased center
-    You end up at Lev's café after closing. Lev pretends not to see you and leaves the light on.
-    Whatever happens tomorrow - I don't want this to be weird. # speaker: Dana
-    Then let's not make it weird. # speaker: You
-    She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas.
-    ~ rom_dana = 2
-    ~ rel(rel_dana, 1)
-* {romance_enabled && rom_ollie >= 1} [Dinner with Ollie. #icon: romance #romance #cost: energy 5]
-    ~ spend_energy(5)
-    ~ motivate(10)
-    # bg: cafe_lev
-    # show: ollie pleased center
-    Ollie chose Lev's café anyway. He talks less than usual and listens more.
-    Late, at your door, neither of you says goodnight.
-    Come in for a drink? # speaker: You
-    You open the wine you were saving for a special occasion. Apparently this is one. Two glasses, the playlist he pretends not to like, his hand finding yours on the sofa.
-    He kisses you, slowly this time, like there's nowhere else to be.
-    The door closes. The rest of the night stays behind it.
-    ~ rom_ollie = 3
-    ~ rel(rel_ollie, 1)
-    ~ rest(10)
-* [Prepare for tomorrow: list what you've done and what you'd do as lead. #icon: study #cost: energy 10]
+* [Go to the fan meetup and talk to real players. #icon: social #cost: energy 10]
+    ~ went_to_meetup = true
     ~ spend_energy(10)
-    ~ gain(organisation, 1)
-    ~ gain(leadership, 1)
-    # bg: home_blackout
-    One page. Three wins, two mistakes, one plan. You read it out loud to the fridge.
-* [Rest. Whatever happens, happens. #icon: rest]
+    ~ motivate(10)
+    ~ rep(players, 5)
+    ~ gain(business, 1)
+    # bg: expo_booth
+    # show: teo pleased center
+    A hall full of people in homemade captain hats. A boy of twelve explains to you, very patiently, why the bait prices are a crime.
+    A woman who plays every night after her shift shows you her boat. She named it after her late dog.
+    For the first time the numbers in your dashboards have faces.
+    {romance_enabled && rom_teo == 1:
+        Teo finds you by the sticker table at closing time.
+        See? This is why I promise too much. They deserve too much. # speaker: Teo
+        He walks you out and doesn't let go of your hand right away.
+        ~ rom_teo = 2
+    - else:
+        This is why I promise too much. They deserve too much. # speaker: Teo
+    }
+* {met_sam} [Help Sam write up the duplication bug properly. #icon: work #cost: energy 10]
+    ~ helped_sam = true
+    ~ spend_energy(10)
+    ~ rel(rel_sam, 2)
+    ~ gain(technical, 1)
+    # bg: cafe_lev
+    # show: sam worried center
+    You meet Sam at Lev's café. He has eleven pages of notes and is ashamed of all of them.
+    Together you turn them into one page: steps, frequency, impact. A player can duplicate any rare item by disconnecting at the right second.
+    # show: sam pleased center
+    That's... a lot more serious than I thought. # speaker: Sam
+    You send it to Ollie and Marta with Sam's name on top. On Monday it is the top priority of the platform team.
+* [Do nothing at all. Sleep, walk, cook, no laptop. #icon: rest]
     ~ rest(25)
     ~ recover(8)
     # bg: home_blackout
-    You cook something real for the first time in two weeks and sleep before midnight.
+    You walk along the river, buy too many tomatoes at the market and cook something with all of them. The laptop stays closed.
 -
 # hide: all
--> ep_1_8
-
-// ------------------------------------------------------------------
-// 1.8 "Decide between yourselves" - career
-// ------------------------------------------------------------------
-= ep_1_8
-~ episode = "1.8"
-# bg: marta_office
-# show: marta neutral center
-# show: dana worried left
-There's one lead role on the new Live Events team. You're both good. I'd rather you two decide between yourselves. # speaker: Marta
-Marta leaves the room. Dana looks at the door, then at you.
-{k_rated_dana == "undercut": Dana's jaw is tight. Someone has told her about the review. In this office, someone always does.}
-{rom_dana >= 2: Last night still hangs between you - warm, and a little awkward in a meeting room.}
-* [Propose clear criteria together and ask Marta to make the final call. #icon: work]
-    ~ k_dana_promotion_fair = true
-    Let's not fight in a closed room. We each write what the team needs, and Marta decides. # speaker: You
-    # show: dana neutral left
-    …Fine. That's fair. # speaker: Dana
-    {
-    - leadership >= 3 || k_owned_the_bug:
-        ~ lead_live_events = "you"
-        Marta picks you. Dana shakes your hand. She means it - mostly.
-        ~ rel(rel_dana, 0)
-    - else:
-        ~ lead_live_events = "dana"
-        Marta picks Dana. It stings, but the process was clean, and you were part of it.
-        ~ rel(rel_dana, 1)
-    }
-    ~ rel(rel_marta, 2)
-    ~ gain(leadership, 1)
-* [Step back for Dana - she's been here longer and wants it more. #icon: work]
-    ~ k_dana_promotion_fair = true
-    ~ lead_live_events = "dana"
-    Take it. You've earned it, and I'd rather learn the job first. # speaker: You
-    # show: dana pleased left
-    You're sure? # speaker: Dana
-    I'm sure. Just don't make me regret it. # speaker: You
-    ~ rel(rel_dana, 2)
-    ~ gain(empathy, 1)
-    ~ motivate(-5)
-* [Make your case for yourself, with your wins on the table. #icon: work]
-    ~ lead_live_events = "you"
-    I want it. Here's what I've done in two months and what I'd do with the team. # speaker: You
-    {
-    - k_rated_dana == "undercut":
-        # show: dana angry left
-        And what you told Viktor about me. That was part of your case too, right? # speaker: Dana
-        You get the role. You lose something harder to get back.
-        ~ rel(rel_dana, -3)
-        ~ rep(team, -5)
-    - else:
-        # show: dana neutral left
-        Good pitch. I'd have made the same one. Congratulations - I'll be watching. # speaker: Dana
-        ~ rel(rel_dana, -1)
-    }
-    ~ gain(leadership, 1)
--
-{rom_dana >= 2:
-    Later, Dana catches you in the corridor and squeezes your hand. Dinner on Friday. Whoever leads, you're paying. # speaker: Dana
-}
-# hide: all
-~ end_episode()
--> track_choice
-
-// ------------------------------------------------------------------
-// Track choice
-// ------------------------------------------------------------------
-= track_choice
-# bg: openspace_day
-# show: marta neutral left
-# show: ollie neutral right
-The same week, two offers.
-{lead_live_events == "you":
-    Live Events is yours. It means people, plans and fewer hours in SQL. # speaker: Marta
-- else:
-    Dana leads Live Events. I want you as her deputy - and in a year, your own team. # speaker: Marta
-}
-Or come to the platform team. We need someone who understands data AND the engine. Less meetings, harder problems. # speaker: Ollie
-{technical >= 4: Ollie looks like he already decided for you.}
-{leadership >= 3: Marta looks like she already decided for you.}
-* [Management: lead people, plans and decisions. #icon: work]
-    ~ track = "management"
-    {lead_live_events == "you":
-        ~ role = "Team Lead, Live Events"
-    - else:
-        ~ role = "Deputy Lead, Live Events"
-    }
-    # show: marta pleased left
-    Good. Your first problem starts Monday. It's called "people". # speaker: Marta
-    ~ rel(rel_marta, 1)
-* [Engineering: go deep into data and the game's tech. #icon: study]
-    ~ track = "engineering"
-    ~ role = "Data Engineer, Platform"
-    # show: ollie pleased right
-    Bring a mug. The servers don't sleep, so neither do we. Kidding. Mostly. # speaker: Ollie
-    ~ rel(rel_ollie, 1)
-    {rom_ollie >= 2:
-        He squeezes your shoulder on the way out, a second longer than a colleague would.
-    }
--
-# hide: all
--> chapter1_end
-
-= chapter1_end
-# chapter_end: 1
-# bg: cafe_lev
-# show: lev neutral center
-So. Two months. What did you learn about Kettlefish? # speaker: Lev
-{
-- k_clarified_brief && k_estimates_honest:
-    You ask what a task is for and you give ranges, not wishes. That's rarer than talent. # speaker: Lev #lev
-- k_estimates_honest:
-    Your estimates are honest. Now learn to ask what the work is for before you start it. # speaker: Lev #lev
-- else:
-    You work hard. Next chapter, try working on the right thing first. # speaker: Lev #lev
-}
-{
-- k_rated_dana == "undercut":
-    # show: lev worried center
-    And Dana. You won a point with Viktor and paid with trust. Viktor forgets; Dana won't. # speaker: Lev #lev
-- k_dana_promotion_fair:
-    # show: lev pleased center
-    You let a fair process decide instead of a fight. People remember who kept the room clean. # speaker: Lev #lev
-}
-{burnout >= 20: You look tired. Burnout doesn't arrive - it accumulates. Take a real weekend. # speaker: Lev #lev}
-# show: lev pleased center
-To the next chapter. # speaker: Lev
-# title: Chapter 2 - coming soon
-Thank you for playing the first chapter of Kettlefish.
--> END
+-> chapter1_part2

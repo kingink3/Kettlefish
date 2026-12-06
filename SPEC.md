@@ -1,4 +1,4 @@
-# Kettlefish — visual novel engine v1 (spec)
+# Kettlefish - visual novel engine v1 (spec)
 
 Project: `project-20261205-judgement-novel` · Repo: `kingink3/Kettlefish` · Status: v1 spec, 2026-12-06
 Game language: **English**. Story bible and cases: claude.ai Project «Lab» (`ideas/2026-11-27-pm-judgment-*.md`).
@@ -9,7 +9,7 @@ Game language: **English**. Story bible and cases: claude.ai Project «Lab» (`i
 
 A browser visual novel (also opened as a Telegram Mini App) about a career in the game studio **Kettlefish**. The player starts as a junior data analyst on the live-ops team and grows into a **management** or an **engineering** career. Choices change skills, standing with factions, wellbeing (energy, burnout, motivation) and relationships, including optional romance. After each episode the mentor **Lev** reviews the decision.
 
-v1 = the engine plus one demo scene. The first content for testers — **Prologue + Chapter 1** (~30–40 min, ending in the track choice) — is written separately in Ink by Claude and dropped into `story/`.
+v1 = the engine plus one demo scene. The first content for testers - **Prologue + Chapter 1** (~30-40 min, ending in the track choice) - is written separately in Ink by Claude and dropped into `story/`.
 
 ## 2. Owner decisions (2026-11-27 … 2026-12-06)
 
@@ -18,14 +18,14 @@ v1 = the engine plus one demo scene. The first content for testers — **Prologu
 - Wellbeing: **energy + burnout + motivation** (§4.3).
 - Social life matters: evening/weekend choices (study vs rest vs pub/karaoke with someone) unlock later events inside the chapter.
 - **Romance** is optional and adult. Relationships inside a team or across the hierarchy are **not** a problem in this world (owner decision 2026-12-06): no disclosure or conflict-of-interest dilemmas. Intimate scenes stop at the door: a drink inside is fine, then the scene ends; the build-up may be tasteful and lightly suggestive; nothing explicit.
-- **Text style:** use only the short hyphen `-` in all game text, never the long dash `—` or `–` (owner decision 2026-12-06).
-- No paid choices; a reasonable baseline option is always available; failure is soft (you can be fired — the story continues elsewhere).
+- **Text style:** use only the short hyphen `-` in all game text, never the long dash `-` or `-` (owner decision 2026-12-06).
+- No paid choices; a reasonable baseline option is always available; failure is soft (you can be fired - the story continues elsewhere).
 - Platform: static web app (GitHub Pages) + Telegram Mini App from the same build. No backend in v1.
 - Art: Style A painterly portraits, 9 characters × 4 expressions, 15 backgrounds (already in Lab `assets/judgement-novel/`; copied to this repo as WebP).
 
 ## 3. Out of scope for v1
 
-Accounts, backend, payments, sound/voice (a simple optional background loop is fine later), Ukrainian localisation, the AI judge for free-text answers, chapters 2–5 content.
+Accounts, backend, payments, sound/voice (a simple optional background loop is fine later), Ukrainian localisation, the AI judge for free-text answers, chapters 2-5 content.
 
 ---
 
@@ -33,16 +33,16 @@ Accounts, backend, payments, sound/voice (a simple optional background loop is f
 
 All state lives in **Ink variables** (single source of truth, saved with the Ink state). The engine reads them for the HUD and the reports, and only writes the variables listed in §5.4. Meters are defined in `src/config/meters.ts` (id, label, min, max, icon, group) so the HUD is data-driven.
 
-### 4.1 Skills (0–10)
+### 4.1 Skills (0-10)
 `analytics`, `technical`, `organisation`, `leadership`, `communication`, `empathy`, `business`.
 
-### 4.2 Factions (0–100, start 50)
+### 4.2 Factions (0-100, start 50)
 `team`, `leadership_rep`, `publisher`, `players`. Extremes are risky both ways (story decides).
 
-### 4.3 Wellbeing (0–100)
-- `energy` — spent by hard decisions and overtime, restored by rest, evenings, weekends.
-- `burnout` — accumulates: +5 each time an episode ends with `energy < 20`, plus story effects (crunch, on-call). Reduced only by real rest (vacation, weekend off, therapy-like conversations). At ≥ 50 the HUD warns; at ≥ 80 the story may trigger a burnout event (the Ink decides).
-- `motivation` — grows with meaning, recognition, learning and good relationships; falls with unfairness, pointless work, being ignored. Low motivation (< 30) halves skill gains (Ink function `gain(skill, n)` reads it); high (> 70) adds +1 on learning.
+### 4.3 Wellbeing (0-100)
+- `energy` - spent by hard decisions and overtime, restored by rest, evenings, weekends.
+- `burnout` - accumulates: +5 each time an episode ends with `energy < 20`, plus story effects (crunch, on-call). Reduced only by real rest (vacation, weekend off, therapy-like conversations). At ≥ 50 the HUD warns; at ≥ 80 the story may trigger a burnout event (the Ink decides).
+- `motivation` - grows with meaning, recognition, learning and good relationships; falls with unfairness, pointless work, being ignored. Low motivation (< 30) halves skill gains (Ink function `gain(skill, n)` reads it); high (> 70) adds +1 on learning.
 - Ink helper functions in `story/lib/state.ink`: `gain(skill, n)`, `spend_energy(n)`, `rest(n)`, `clamp`, `rep(faction, n)`, `rel(char, n)`.
 
 ### 4.4 Career track
@@ -50,8 +50,8 @@ All state lives in **Ink variables** (single source of truth, saved with the Ink
 
 ### 4.5 Relationships and romance
 For each of `marta, dana, helen, rina, viktor, ollie, sam, teo, lev`:
-- `rel_<id>` — affinity −5…+5;
-- `rom_<id>` — romance stage `0 none, 1 spark, 2 dating, 3 partners, -1 ended` (only for characters the story allows; Lev and Helen are not romanceable in Season 1);
+- `rel_<id>` - affinity −5…+5;
+- `rom_<id>` - romance stage `0 none, 1 spark, 2 dating, 3 partners, -1 ended` (only for characters the story allows; Lev and Helen are not romanceable in Season 1);
 - flags in Ink (e.g. `karaoke_with_ollie`, `dating_known_at_work`).
 Rules the content must follow (the engine only displays): all characters are adults; dating a teammate, your report or your boss causes no dilemma by itself; intimate scenes stop at the door (a drink inside is fine). A **Settings → Romance** toggle (default ON) sets Ink variable `romance_enabled`; when OFF, romance options are hidden by the story (`{romance_enabled: …}`), friendships stay.
 
@@ -66,14 +66,14 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 | Tag | Meaning |
 |---|---|
 | `# bg: openspace_day` | Set background (file `assets/backgrounds/bg_<id>.webp`) with a crossfade |
-| `# show: marta pleased left` | Show/replace a character portrait (`assets/characters/<char>_<emotion>.webp`), position `left` / `center` / `right` — see §6.3 on portrait cards |
+| `# show: marta pleased left` | Show/replace a character portrait (`assets/characters/<char>_<emotion>.webp`), position `left` / `center` / `right` - see §6.3 on portrait cards |
 | `# hide: marta` / `# hide: all` | Remove sprite(s) |
 | `# speaker: Marta` | Speaker name for the line (omit = narration; `You` for the player) |
 | `# lev` | This block is Lev’s review: render in the review panel (parchment card) until the next untagged-for-lev line |
 | `# chapter_end: 1` | Show the chapter report (§6.4), then continue |
-| `# title: Chapter 1 — The Analyst` | Full-screen title card |
+| `# title: Chapter 1 - The Analyst` | Full-screen title card |
 | `# toast: +1 Analytics` | Small floating notice (engine also auto-toasts meter changes) |
-| `# evening` | The next choice set is an evening/weekend activity menu — render as activity cards with icons |
+| `# evening` | The next choice set is an evening/weekend activity menu - render as activity cards with icons |
 | `# event: <name>` | Analytics marker (§7) |
 
 ### 5.2 Choice tags (inkjs choice tags)
@@ -86,7 +86,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 | `# romance` | Hidden when `romance_enabled` is false (the story should also guard it) |
 
 ### 5.3 Checks (push your luck)
-Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is true; clamped to 10–90%. One check per episode (Ink guards it). Before continuing, the engine writes `check_result` (true/false) and `check_chance` into Ink, then chooses the option; the Ink branch reads `check_result`. Show the roll result for ~1 s. Seeded RNG per save so reloading does not re-roll.
+Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is true; clamped to 10-90%. One check per episode (Ink guards it). Before continuing, the engine writes `check_result` (true/false) and `check_chance` into Ink, then chooses the option; the Ink branch reads `check_result`. Show the roll result for ~1 s. Seeded RNG per save so reloading does not re-roll.
 
 ### 5.4 Variables the engine writes
 `player_name` (asked at start), `romance_enabled`, `check_result`, `check_chance`. Nothing else.
@@ -98,14 +98,14 @@ Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is 
 
 ## 6. Screens
 
-1. **Title** — key art `keyart_driftline`, New game / Continue / Settings / About & credits.
+1. **Title** - key art `keyart_driftline`, New game / Continue / Settings / About & credits.
 2. **Name entry** (first launch) + a one-line content notice: “Includes optional romance (non-explicit). You can turn it off in Settings.”
-3. **Scene** — background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”, costs shown), evening cards for `# evening`. Top HUD: role, chapter/episode, energy + burnout + motivation mini-bars; tap opens the **Status sheet**.
-4. **Status sheet** — skills, factions, wellbeing, track/role, relationships (affinity hearts/handshake icons; romance stage shown only if > 0 and romance enabled).
-5. **Chapter report** (`# chapter_end`) — “Quarterly report”: changes in skills, factions, wellbeing and relationships since the chapter started, key decisions taken (flags whose name starts with `k_`), then continue.
-6. **Lev review panel** — distinct visual treatment (Lev portrait + parchment card).
-7. **Settings** — text speed, auto-advance, romance toggle, reset save (confirm), font size (normal/large).
-8. **Save/load** — autosave after every choice; 3 manual slots; Continue loads autosave.
+3. **Scene** - background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”, costs shown), evening cards for `# evening`. Top HUD: role, chapter/episode, energy + burnout + motivation mini-bars; tap opens the **Status sheet**.
+4. **Status sheet** - skills, factions, wellbeing, track/role, relationships (affinity hearts/handshake icons; romance stage shown only if > 0 and romance enabled).
+5. **Chapter report** (`# chapter_end`) - “Quarterly report”: changes in skills, factions, wellbeing and relationships since the chapter started, key decisions taken (flags whose name starts with `k_`), then continue.
+6. **Lev review panel** - distinct visual treatment (Lev portrait + parchment card).
+7. **Settings** - text speed, auto-advance, romance toggle, reset save (confirm), font size (normal/large).
+8. **Save/load** - autosave after every choice; 3 manual slots; Continue loads autosave.
 
 Mobile-first (390×844 portrait is the main target; on wide screens the stage is centred 16:9 with sprites larger). Telegram: respect safe areas and `Telegram.WebApp` theme only for the frame, not the art.
 
@@ -134,7 +134,7 @@ Matches the Style A art: warm, grounded, modern office; muted palette (warm grey
 
 ## 11. Demo story (part of the engine task)
 
-`story/demo.ink`, 3–5 minutes, exercising every tag: Marta at `openspace_day` asks for a report → a choice with `req`, one with `check`, one with `cost` → an `# evening` menu (study / rest / karaoke with Ollie with `# romance` follow-up line) → next morning event that only appears if you went to karaoke → Lev review → `# chapter_end: 0`. Placeholder dialogue is fine; it will be replaced by the real Prologue.
+`story/demo.ink`, 3-5 minutes, exercising every tag: Marta at `openspace_day` asks for a report → a choice with `req`, one with `check`, one with `cost` → an `# evening` menu (study / rest / karaoke with Ollie with `# romance` follow-up line) → next morning event that only appears if you went to karaoke → Lev review → `# chapter_end: 0`. Placeholder dialogue is fine; it will be replaced by the real Prologue.
 
 ## 12. Acceptance criteria (engine task)
 

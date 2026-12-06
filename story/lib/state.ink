@@ -69,6 +69,11 @@ VAR went_to_quiz = false
 VAR karaoke_with = "none"
 VAR studied_sql = false
 VAR check_used = false
+VAR last_pick = ""
+VAR met_sam = false
+VAR went_to_meetup = false
+VAR helped_sam = false
+VAR viktor_first = "none"
 
 // ------------------------------------------------------------------
 // Helpers
