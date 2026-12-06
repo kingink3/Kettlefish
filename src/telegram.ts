@@ -1,6 +1,7 @@
 type WebApp = {
   ready(): void;
   expand(): void;
+  initDataUnsafe?: { user?: { language_code?: string } };
   themeParams?: { bg_color?: string };
   onEvent?(name: 'themeChanged', callback: () => void): void;
   BackButton?: {
@@ -19,7 +20,7 @@ declare global {
 
 const sdk = 'https://telegram.org/js/telegram-web-app.js';
 
-export function loadTelegram(canGoBack: () => boolean, goBack: () => void) {
+export function loadTelegram(canGoBack: () => boolean, goBack: () => void, onLanguage: (language: string) => void) {
   const launch = new URLSearchParams(window.location.hash.slice(1));
   if (!window.TelegramWebviewProxy && !launch.has('tgWebAppData')) return () => {};
 
@@ -42,6 +43,8 @@ export function loadTelegram(canGoBack: () => boolean, goBack: () => void) {
     app.onEvent?.('themeChanged', syncTheme);
     syncTheme();
     syncBackButton();
+    const language = app.initDataUnsafe?.user?.language_code;
+    if (typeof language === 'string') onLanguage(language);
     app.ready();
     app.expand();
   }

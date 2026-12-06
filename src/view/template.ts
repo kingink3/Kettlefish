@@ -19,10 +19,16 @@ export const template = `
   </section>
 
   <section id="name" class="name-screen" hidden aria-labelledby="name-title">
-    <form id="name-form">
+    <form id="name-form" novalidate>
       <h1 id="name-title" data-i18n="firstDay"></h1>
       <label for="player-name" data-i18n="namePrompt"></label>
       <input id="player-name" name="player-name" maxlength="32" autocomplete="nickname" required>
+      <label id="name-gender-field" class="setting" hidden><span data-i18n="gender"></span>
+        <select id="name-gender">
+          <option value="masculine" data-i18n="masculine"></option>
+          <option value="feminine" data-i18n="feminine"></option>
+        </select>
+      </label>
       <p data-i18n="romanceNotice"></p>
       <button type="submit" class="primary" data-i18n="begin"></button>
       <button type="button" data-home data-i18n="home"></button>
@@ -108,6 +114,18 @@ export const template = `
   <dialog id="settings" aria-labelledby="settings-title">
     <h2 id="settings-title" data-i18n="settings"></h2>
     <div class="settings-fields">
+      <label class="setting"><span data-i18n="language"></span>
+        <select id="language">
+          <option value="en" data-i18n="english"></option>
+          <option value="uk" data-i18n="ukrainian"></option>
+        </select>
+      </label>
+      <label class="setting"><span data-i18n="gender"></span>
+        <select id="settings-gender">
+          <option value="masculine" data-i18n="masculine"></option>
+          <option value="feminine" data-i18n="feminine"></option>
+        </select>
+      </label>
       <label class="setting"><span data-i18n="textSpeed"></span>
         <select id="text-speed">
           <option value="slow" data-i18n="slow"></option>
@@ -125,6 +143,7 @@ export const template = `
       <label class="toggle"><input id="auto-advance" type="checkbox"> <span data-i18n="autoAdvance"></span></label>
       <label class="toggle"><input id="romance" type="checkbox"> <span data-i18n="enableRomance"></span></label>
     </div>
+    <p id="settings-error" role="alert" hidden></p>
     <div class="settings-actions">
       <button id="export-play-log" type="button" data-i18n="exportLog"></button>
       <button id="reset-save" type="button" class="danger" data-i18n="resetSave"></button>

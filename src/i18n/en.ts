@@ -27,7 +27,7 @@ export const en = {
   language: "Language",
   english: "English",
   ukrainian: "Українська",
-  gender: "Address me in the",
+  gender: "Grammatical gender",
   masculine: "Masculine",
   feminine: "Feminine",
   textSpeed: "Text speed",
