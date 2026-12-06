@@ -138,6 +138,8 @@ function render(instant = false) {
   element('roll').hidden = true;
   showNotices(frame.notices);
 
+  element('dialogue-scroll').scrollTop = 0;
+  element('choices').parentElement!.scrollTop = 0;
   element('choices').hidden = true;
   element('finish').hidden = true;
   advance().disabled = false;

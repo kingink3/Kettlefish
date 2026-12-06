@@ -83,9 +83,9 @@
   .lev-review .dialogue-advance { color: var(--parchment-ink); }
   .lev-review .dialogue-advance:focus-visible { outline-color: var(--parchment-ink); }
   .lev-review .advance-hint { color: var(--plum); }
-  .lev-review-header { display: flex; gap: .7rem; align-items: center; color: var(--plum); }
+  .lev-review-header { display: flex; flex: none; gap: .7rem; align-items: center; color: var(--plum); }
   .lev-review-header h2 { font-size: 1.22rem; }
-  .lev-review-header img { flex: none; object-fit: cover; object-position: top; border: 1px solid #8a6b49; border-radius: .4rem; }
+  .lev-review-header img { flex: none; width: 1.55rem; height: 1.8rem; object-fit: cover; object-position: top; border: 1px solid #8a6b49; border-radius: .4rem; }
   .choice-content { display: grid; gap: .12rem; min-width: 0; }
   .choices.evening button {
     grid-template-columns: auto minmax(0, 1fr);

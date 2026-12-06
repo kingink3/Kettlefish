@@ -53,11 +53,15 @@ export const template = `
         <h2>Lev’s review</h2>
       </div>
       <div id="speaker" class="speaker" hidden></div>
-      <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
-        <span id="dialogue-text" aria-hidden="true"></span>
-        <span id="advance-hint" class="advance-hint" aria-hidden="true">↓</span>
-      </button>
+      <div id="dialogue-scroll" class="dialogue-scroll" tabindex="0" role="group" aria-label="Dialogue text">
+        <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
+          <span id="dialogue-text" aria-hidden="true"></span>
+        </button>
+      </div>
+      <span id="advance-hint" class="advance-hint" aria-hidden="true">↓</span>
       <p id="dialogue-accessible" class="sr-only" aria-live="polite"></p>
+    </div>
+    <div class="scene-actions">
       <div id="choices" class="choices" aria-label="Choices" hidden></div>
       <button id="finish" type="button" data-home hidden>Back to title</button>
     </div>

@@ -135,7 +135,14 @@
 }
 
 @layer scene {
-  .stage { display: grid; grid-template-rows: auto minmax(200px, 1fr) auto; }
+  .stage {
+    --hud-height: 9rem;
+    --dialogue-height: 9.8rem;
+    --stage-height: max(calc(100dvh - var(--safe-top) - var(--safe-bottom)), calc(var(--hud-height) + var(--dialogue-height) + 10rem));
+    height: var(--stage-height);
+    display: grid;
+    grid-template: auto auto var(--dialogue-height) minmax(0, 1fr) / minmax(0, 1fr);
+  }
   .hud {
     z-index: 2;
     display: grid;
@@ -164,7 +171,10 @@
 
   .scenery {
     position: relative;
-    min-height: 0;
+    align-self: start;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: calc(var(--stage-height) - var(--hud-height) - var(--dialogue-height) - 5rem);
     overflow: hidden;
     background: radial-gradient(ellipse at 50% 65%, #645742, #373229 73%);
   }
@@ -207,13 +217,21 @@
   .dialogue {
     position: relative;
     z-index: 1;
-    padding: .7rem .85rem .9rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding: .45rem 1.45rem .45rem .85rem;
     background: #2e2922fa;
     border-block-start: 1px solid #9a8a72;
   }
   .speaker {
-    display: inline-block;
+    align-self: flex-start;
+    flex: none;
     min-width: 4.1rem;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
     padding: .14rem .55rem;
     border: 1px solid #a68c71;
     border-radius: .35rem;
@@ -222,12 +240,17 @@
     font-size: .83rem;
     font-weight: 700;
   }
+  .dialogue-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+  }
   .dialogue-advance {
-    display: block;
-    position: relative;
-    min-height: 4.4rem;
+    display: grid;
+    align-content: start;
+    min-height: 100%;
     width: 100%;
-    padding: .3rem 1.25rem .25rem 0;
+    padding: .2rem .25rem .15rem 0;
     color: var(--ink);
     background: transparent;
     border: 0;
@@ -237,8 +260,18 @@
     overflow-wrap: anywhere;
   }
   .dialogue-advance:disabled, .dialogue-advance:enabled:hover { color: var(--ink); background: transparent; }
-  .advance-hint { position: absolute; right: .1rem; bottom: .15rem; color: #decbae; }
-  .choices { display: grid; gap: .45rem; margin-top: .35rem; }
+  .dialogue-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  .dialogue-advance:focus-visible, .scene-actions button:focus-visible { outline-offset: -3px; }
+  .advance-hint { position: absolute; right: .45rem; bottom: .3rem; color: #decbae; }
+  .scene-actions {
+    z-index: 1;
+    align-self: start;
+    max-height: 100%;
+    overflow: auto;
+    padding: .35rem .85rem .45rem;
+    overflow-wrap: anywhere;
+  }
+  .choices { display: grid; gap: .45rem; }
   .choices button { display: grid; align-content: center; gap: .1rem; text-align: left; }
   .choices button:disabled { background: #322d26; border-style: dashed; }
   .choices small { color: #eee1c9; font-size: .77rem; }
@@ -253,7 +286,7 @@
     background: radial-gradient(ellipse at 50% 55%, #443729, #22201a 75%);
   }
   .title-card p { font: 1.15rem/1.48 Georgia, serif; margin: .65rem 0 1.25rem; }
-  .stage.show-title :is(.hud, .scenery, .dialogue) { visibility: hidden; }
+  .stage.show-title :is(.hud, .scenery, .dialogue, .scene-actions) { visibility: hidden; }
   .toasts {
     position: absolute;
     z-index: 5;
@@ -274,18 +307,20 @@
     .stage {
       width: min(100%, 90rem, calc((100dvh - 1rem) * 16 / 9));
       min-height: 0;
+      height: auto;
       aspect-ratio: 16 / 9;
-      grid-template-rows: auto 1fr auto;
+      grid-template-rows: auto minmax(0, 1fr) var(--dialogue-height) 1rem;
       border: 1px solid #827361;
       border-radius: 1rem;
       overflow: hidden;
     }
-    .scenery { position: absolute; inset: 0; z-index: -1; }
-    .cast { inset: 4rem 7% 18%; }
+    .scenery { position: absolute; inset: 0; z-index: -1; height: 100%; max-height: none; }
+    .cast { inset: 4rem 7% calc(var(--dialogue-height) + 1.5rem); }
     .portrait { width: min(75%, 14rem, 33dvh); }
     .hud { grid-template-columns: 1fr minmax(250px, 37%) auto; gap: 1rem; padding: .7rem 1rem; }
     .wellbeing { grid-area: auto; }
-    .dialogue { grid-row: 3; margin: 0 6% 1rem; padding: .75rem 1rem; border: 1px solid #9a8a72; border-radius: .8rem; }
+    .dialogue { grid-area: 3 / 1; margin-inline: 6%; border: 1px solid #9a8a72; border-radius: .8rem; }
+    .scene-actions { grid-area: 2 / 1; align-self: end; margin-inline: 6%; padding-inline: 0; }
     .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .choices button:only-child { grid-column: 1 / -1; }
     .toasts { top: 4.4rem; }
