@@ -1,4 +1,6 @@
 import { meters } from '../config/meters.ts';
+import { english, type Translate } from '../i18n/index.ts';
+import { meterLabel } from '../i18n/labels.ts';
 import type { ReadVariable } from './tags.ts';
 
 export function clamp(value: number, min: number, max: number) {
@@ -23,10 +25,10 @@ export function readMeters(read: ReadVariable) {
   return values;
 }
 
-export function meterToasts(before: Record<string, number>, after: Record<string, number>, romance: boolean) {
-  return meters.flatMap(({ id, label, group }) => {
+export function meterToasts(before: Record<string, number>, after: Record<string, number>, romance: boolean, tr: Translate = english) {
+  return meters.flatMap(({ id, group }) => {
     if (group === 'Romance' && !romance) return [];
     const delta = after[id] - before[id];
-    return delta ? [(delta > 0 ? '+' : '−') + Math.abs(delta) + ' ' + label] : [];
+    return delta ? [tr('meterToast', { delta: delta > 0 ? '+' + delta : delta, label: meterLabel(id, tr) })] : [];
   });
 }

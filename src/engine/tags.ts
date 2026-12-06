@@ -1,4 +1,6 @@
-import { labelFor, meterById } from '../config/meters.ts';
+import { english, type Translate } from '../i18n/index.ts';
+import { meterLabel, roleLabel } from '../i18n/labels.ts';
+import { meterById } from '../config/meters.ts';
 
 export const positions = ['left', 'center', 'right'] as const;
 export type Position = typeof positions[number];
@@ -116,9 +118,12 @@ export function meetsRequirement({ id, operator, value }: Requirement, read: Rea
   }
 }
 
-export function requirementLabel({ id, operator, value }: Requirement) {
+export function requirementLabel({ id, operator, value }: Requirement, tr: Translate = english) {
   const sign = ({ '>=': '', '<=': '≤ ', '>': '> ', '<': '< ', '==': '= ', '=': '= ', '!=': '≠ ' })[operator];
-  return labelFor(id) + ' ' + sign + value;
+  return tr('requirement', {
+    label: meterLabel(id, tr), sign,
+    value: typeof value === 'boolean' ? tr(value ? 'yes' : 'no') : typeof value === 'string' ? roleLabel(value, tr) : value,
+  });
 }
 
 export function parseChoiceTags(tags: readonly string[] = []): ChoiceTags {

@@ -1,35 +1,37 @@
 import { keyArt } from '../config/scene.ts';
 
+import { t, type StaticKey } from '../i18n/index.ts';
+
 export const template = `
 <main>
   <section id="title" class="title-screen" aria-labelledby="game-title">
     <img class="cover-art" src="${import.meta.env.BASE_URL}${keyArt}" alt="">
     <div class="title-menu">
-      <h1 id="game-title">Kettlefish</h1>
-      <button id="new-game" class="primary">New game</button>
-      <button id="continue-game" disabled>Continue</button>
+      <h1 id="game-title" data-i18n="gameTitle"></h1>
+      <button id="new-game" class="primary" data-i18n="newGame"></button>
+      <button id="continue-game" disabled data-i18n="continue"></button>
       <div class="title-links">
-        <button data-dialog="saves">Saves</button>
-        <button data-dialog="settings">Settings</button>
-        <button data-dialog="about">About &amp; credits</button>
+        <button data-dialog="saves" data-i18n="saves"></button>
+        <button data-dialog="settings" data-i18n="settings"></button>
+        <button data-dialog="about" data-i18n="credits"></button>
       </div>
     </div>
   </section>
 
   <section id="name" class="name-screen" hidden aria-labelledby="name-title">
     <form id="name-form">
-      <h1 id="name-title">Your first day</h1>
-      <label for="player-name">What should the team call you?</label>
+      <h1 id="name-title" data-i18n="firstDay"></h1>
+      <label for="player-name" data-i18n="namePrompt"></label>
       <input id="player-name" name="player-name" maxlength="32" autocomplete="nickname" required>
-      <p>Includes optional romance (non-explicit). You can turn it off in Settings.</p>
-      <button type="submit" class="primary">Begin</button>
-      <button type="button" data-home>Back to title</button>
+      <p data-i18n="romanceNotice"></p>
+      <button type="submit" class="primary" data-i18n="begin"></button>
+      <button type="button" data-home data-i18n="home"></button>
     </form>
   </section>
 
-  <section id="scene" class="stage" hidden aria-label="Story scene">
+  <section id="scene" class="stage" hidden data-i18n-aria="scene">
     <header class="hud">
-      <button id="status-trigger" type="button" class="status-trigger" data-dialog="status-sheet" aria-label="Open status sheet">
+      <button id="status-trigger" type="button" class="status-trigger" data-dialog="status-sheet" data-i18n-aria="openStatus">
         <span class="career">
           <strong id="role"></strong>
           <span id="chapter"></span>
@@ -37,14 +39,14 @@ export const template = `
         <span id="wellbeing" class="wellbeing"></span>
       </button>
       <button id="menu-trigger" class="menu-trigger" type="button" data-dialog="scene-menu"
-        aria-label="Menu" aria-haspopup="dialog" aria-controls="scene-menu" aria-expanded="false">☰</button>
+        data-i18n-aria="menu" aria-haspopup="dialog" aria-controls="scene-menu" aria-expanded="false">☰</button>
     </header>
-    <dialog id="scene-menu" aria-label="Menu">
+    <dialog id="scene-menu" data-i18n-aria="menu">
       <div class="scene-menu-actions">
-        <button type="button" data-dialog="status-sheet">Status</button>
-        <button type="button" data-dialog="saves">Saves</button>
-        <button type="button" data-dialog="settings">Settings</button>
-        <button type="button" data-home>Back to title</button>
+        <button type="button" data-dialog="status-sheet" data-i18n="status"></button>
+        <button type="button" data-dialog="saves" data-i18n="saves"></button>
+        <button type="button" data-dialog="settings" data-i18n="settings"></button>
+        <button type="button" data-home data-i18n="home"></button>
       </div>
     </dialog>
 
@@ -53,14 +55,14 @@ export const template = `
       <div class="cast" id="cast"></div>
     </div>
 
-    <div class="dialogue" id="dialogue" role="region" aria-label="Dialogue">
+    <div class="dialogue" id="dialogue" role="region" data-i18n-aria="dialogue">
       <div class="lev-review-header" id="lev-review-header" hidden>
         <img id="lev-review-portrait" alt="" width="54" height="64">
-        <h2>Lev’s review</h2>
+        <h2 data-i18n="levReview"></h2>
       </div>
       <div id="speaker" class="speaker" hidden></div>
-      <div id="dialogue-scroll" class="dialogue-scroll" tabindex="0" role="group" aria-label="Dialogue text">
-        <button id="dialogue-advance" class="dialogue-advance" type="button" aria-label="Advance dialogue">
+      <div id="dialogue-scroll" class="dialogue-scroll" tabindex="0" role="group" data-i18n-aria="dialogueText">
+        <button id="dialogue-advance" class="dialogue-advance" type="button" data-i18n-aria="advanceDialogue">
           <span id="dialogue-text" aria-hidden="true"></span>
         </button>
       </div>
@@ -68,15 +70,15 @@ export const template = `
       <p id="dialogue-accessible" class="sr-only" aria-live="polite"></p>
     </div>
     <div class="scene-actions">
-      <div id="choices" class="choices" aria-label="Choices" hidden></div>
-      <button id="finish" type="button" data-home hidden>Back to title</button>
+      <div id="choices" class="choices" data-i18n-aria="choices" hidden></div>
+      <button id="finish" type="button" data-home hidden data-i18n="home"></button>
     </div>
 
     <div id="title-card" class="title-card" hidden>
       <div>
         <h2 id="card-heading"></h2>
         <p id="card-text"></p>
-        <button id="card-advance" class="primary">Continue</button>
+        <button id="card-advance" class="primary" data-i18n="continue"></button>
       </div>
     </div>
     <div id="roll" class="roll" role="status" hidden></div>
@@ -85,72 +87,81 @@ export const template = `
 
   <dialog id="status-sheet" class="system-dialog" aria-labelledby="status-title">
     <header>
-      <h2 id="status-title" tabindex="-1" autofocus>Status sheet</h2>
+      <h2 id="status-title" tabindex="-1" autofocus data-i18n="statusSheet"></h2>
       <p id="status-role" class="status-role"></p>
       <p id="status-track"></p>
     </header>
     <div id="status-groups" class="system-grid"></div>
-    <form method="dialog"><button class="primary">Close</button></form>
+    <form method="dialog"><button class="primary" data-i18n="close"></button></form>
   </dialog>
 
   <dialog id="chapter-report" class="system-dialog" aria-labelledby="report-title">
     <header>
       <p id="report-chapter"></p>
-      <h2 id="report-title" tabindex="-1" autofocus>Quarterly report</h2>
+      <h2 id="report-title" tabindex="-1" autofocus data-i18n="quarterlyReport"></h2>
     </header>
-    <p id="report-history" hidden>This save predates chapter tracking. Only current decisions are available.</p>
+    <p id="report-history" hidden data-i18n="reportHistory"></p>
     <div id="report-groups" class="system-grid"></div>
-    <form method="dialog"><button class="primary">Continue</button></form>
+    <form method="dialog"><button class="primary" data-i18n="continue"></button></form>
   </dialog>
 
   <dialog id="settings" aria-labelledby="settings-title">
-    <h2 id="settings-title">Settings</h2>
+    <h2 id="settings-title" data-i18n="settings"></h2>
     <div class="settings-fields">
-      <label class="setting">Text speed
+      <label class="setting"><span data-i18n="textSpeed"></span>
         <select id="text-speed">
-          <option value="slow">Slow</option>
-          <option value="normal">Normal</option>
-          <option value="fast">Fast</option>
-          <option value="instant">Instant</option>
+          <option value="slow" data-i18n="slow"></option>
+          <option value="normal" data-i18n="normalSpeed"></option>
+          <option value="fast" data-i18n="fast"></option>
+          <option value="instant" data-i18n="instant"></option>
         </select>
       </label>
-      <label class="setting">Font size
+      <label class="setting"><span data-i18n="fontSize"></span>
         <select id="font-size">
-          <option value="normal">Normal</option>
-          <option value="large">Large</option>
+          <option value="normal" data-i18n="normalSize"></option>
+          <option value="large" data-i18n="large"></option>
         </select>
       </label>
-      <label class="toggle"><input id="auto-advance" type="checkbox"> Auto-advance dialogue</label>
-      <label class="toggle"><input id="romance" type="checkbox"> Enable optional romance</label>
+      <label class="toggle"><input id="auto-advance" type="checkbox"> <span data-i18n="autoAdvance"></span></label>
+      <label class="toggle"><input id="romance" type="checkbox"> <span data-i18n="enableRomance"></span></label>
     </div>
     <div class="settings-actions">
-      <button id="export-play-log" type="button">Export play log</button>
-      <button id="reset-save" type="button" class="danger">Reset save</button>
+      <button id="export-play-log" type="button" data-i18n="exportLog"></button>
+      <button id="reset-save" type="button" class="danger" data-i18n="resetSave"></button>
     </div>
-    <form method="dialog"><button class="primary">Close</button></form>
+    <form method="dialog"><button class="primary" data-i18n="close"></button></form>
   </dialog>
 
   <dialog id="reset-confirm" aria-labelledby="reset-title" aria-describedby="reset-description">
-    <h2 id="reset-title">Reset saves?</h2>
-    <p id="reset-description">This deletes your autosave and all three manual slots.</p>
+    <h2 id="reset-title" data-i18n="resetTitle"></h2>
+    <p id="reset-description" data-i18n="resetDescription"></p>
     <form method="dialog">
-      <button autofocus>Cancel</button>
-      <button id="confirm-reset" type="button" class="danger">Delete saves</button>
+      <button autofocus data-i18n="cancel"></button>
+      <button id="confirm-reset" type="button" class="danger" data-i18n="deleteSaves"></button>
     </form>
     <p id="reset-error" role="alert" hidden></p>
   </dialog>
 
   <dialog id="saves" aria-labelledby="saves-title">
-    <h2 id="saves-title">Saves</h2>
+    <h2 id="saves-title" data-i18n="saves"></h2>
     <div id="slots"></div>
-    <form method="dialog"><button>Close</button><button type="button" data-home>Back to title</button></form>
+    <form method="dialog"><button data-i18n="close"></button><button type="button" data-home data-i18n="home"></button></form>
   </dialog>
 
   <dialog id="about" aria-labelledby="about-title">
-    <h2 id="about-title">About Kettlefish</h2>
-    <p>A visual novel about growing a career in a game studio.</p>
-    <p>Story engine powered by Ink and inkjs.</p>
-    <form method="dialog"><button>Close</button></form>
+    <h2 id="about-title" data-i18n="aboutTitle"></h2>
+    <p data-i18n="aboutDescription"></p>
+    <p data-i18n="aboutEngine"></p>
+    <form method="dialog"><button data-i18n="close"></button></form>
   </dialog>
   <p id="message" class="message" role="alert" hidden></p>
 </main>`;
+
+export function drawStaticText() {
+  for (const node of document.querySelectorAll<HTMLElement>('[data-i18n]')) {
+    node.textContent = t(node.dataset.i18n as StaticKey);
+  }
+  for (const node of document.querySelectorAll<HTMLElement>('[data-i18n-aria]')) {
+    node.setAttribute('aria-label', t(node.dataset.i18nAria as StaticKey));
+  }
+}

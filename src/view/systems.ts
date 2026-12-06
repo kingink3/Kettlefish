@@ -1,4 +1,6 @@
-import { labelFor, meters } from '../config/meters.ts';
+import { t } from '../i18n/index.ts';
+import { decisionLabel, meterLabel, roleLabel } from '../i18n/labels.ts';
+import { meters } from '../config/meters.ts';
 import { decisionsSince } from '../engine/chapter.ts';
 import type { Game } from '../engine/game.ts';
 import { clamp } from '../engine/rules.ts';
@@ -6,18 +8,8 @@ import { portraitPath } from '../engine/tags.ts';
 import { element } from './scene.ts';
 
 const groups = ['Skills', 'Factions', 'Wellbeing', 'Relationships'] as const;
-const romanceStages = ['', 'Spark', 'Dating', 'Partners'];
-const trackNames: Record<string, string> = { none: 'Undecided', management: 'Management', engineering: 'Engineering' };
-const decisionLabels: Record<string, string> = {
-  k_clarified_brief: 'Clarified the brief',
-  k_estimates_honest: 'Gave honest estimates',
-  k_owned_the_bug: 'Took responsibility for the bug',
-  k_told_helen_truth: 'Gave Helen the full picture',
-  k_teo_numbers: 'Teo’s numbers',
-  k_weekend_for_ollie: 'Made time for Ollie over the weekend',
-  k_rated_dana: 'Dana’s performance review',
-  k_dana_promotion_fair: 'Handled Dana’s promotion fairly',
-};
+const romanceStages = [null, 'spark', 'dating', 'partners'] as const;
+const trackNames: Record<string, 'trackNone' | 'trackManagement' | 'trackEngineering'> = { none: 'trackNone', management: 'trackManagement', engineering: 'trackEngineering' };
 
 function node<K extends keyof HTMLElementTagNameMap>(tag: K, text = '', className = '') {
   const result = document.createElement(tag);
@@ -50,28 +42,28 @@ function signed(value: number) {
 }
 
 export function drawStatus(game: Game) {
-  element('status-role').textContent = String(game.read('role') ?? '');
-  element('status-track').textContent = (trackNames[String(game.read('track'))] ?? 'Undecided') + ' career track';
+  element('status-role').textContent = roleLabel(String(game.read('role') ?? ''));
+  element('status-track').textContent = t(trackNames[String(game.read('track'))] ?? 'trackNone');
   const values = game.chapterSnapshot().meters;
   const showRomance = game.read('romance_enabled') === true;
   element('status-groups').replaceChildren(...groups.map((name) => {
-    const group = section(name);
+    const group = section(t(name));
     const list = node('dl');
-    for (const { id, label, group: meterGroup, min, max, icon } of meters) {
+    for (const { id, group: meterGroup, min, max, icon } of meters) {
       if (meterGroup !== name || values[id] === undefined) continue;
       const value = clamp(values[id], min, max);
       if (name === 'Relationships') {
         const stage = showRomance ? romanceStages[values[id.replace(/^rel_/, 'rom_')]] : undefined;
-        const relationship = row(label, signed(value), stage ? '♥' : '🤝');
-        if (stage) relationship.querySelector('dd')?.append(node('span', stage, 'romance-stage'));
+        const relationship = row(meterLabel(id, t), signed(value), stage ? '♥' : '🤝');
+        if (stage) relationship.querySelector('dd')?.append(node('span', t(stage), 'romance-stage'));
         list.append(relationship);
         continue;
       }
       const warning = id === 'burnout' && value >= 50;
-      const item = row(label, value + ' / ' + max, icon);
+      const item = row(meterLabel(id, t), value + ' / ' + max, icon);
       if (warning) {
         item.classList.add('warning');
-        item.querySelector('dd')?.prepend('Elevated · ');
+        item.querySelector('dd')?.prepend(t('elevated') + ' · ');
       }
       const bar = node('meter');
       bar.min = min;
@@ -91,27 +83,27 @@ export function drawStatus(game: Game) {
 export function drawChapterReport(game: Game, chapter: string) {
   const start = game.chapterStart;
   const current = game.chapterSnapshot();
-  element('report-chapter').textContent = chapter === '0' ? 'Prologue' : 'Chapter ' + chapter;
+  element('report-chapter').textContent = chapter === '0' ? t('prologue') : t('chapterNumber', { chapter });
   element('report-history').hidden = !!start;
   const sections = groups.map((name) => {
-    const group = section(name);
+    const group = section(t(name));
     const changes = node('dl');
-    for (const { id, label, group: meterGroup } of meters) {
+    for (const { id, group: meterGroup } of meters) {
       if (meterGroup !== name || !start) continue;
       const delta = current.meters[id] - start.meters[id];
-      if (delta) changes.append(row(label, signed(delta)));
+      if (delta) changes.append(row(meterLabel(id, t), signed(delta)));
     }
-    group.append(changes.childElementCount ? changes : node('p', start ? 'No change' : 'History unavailable'));
+    group.append(changes.childElementCount ? changes : node('p', t(start ? 'noChange' : 'historyUnavailable')));
     return group;
   });
 
-  const decisions = section('Key decisions');
+  const decisions = section(t('keyDecisions'));
   const list = node('dl');
   for (const [id, value] of decisionsSince(start, current)) {
-    const label = decisionLabels[id] ?? labelFor(id.slice(2));
-    list.append(row(label, value === true ? 'Recorded' : labelFor(String(value))));
+    const label = decisionLabel(id);
+    list.append(row(label, value === true ? t('recorded') : decisionLabel(String(value))));
   }
-  decisions.append(list.childElementCount ? list : node('p', 'No key decisions recorded'));
+  decisions.append(list.childElementCount ? list : node('p', t('noDecisions')));
   element('report-groups').replaceChildren(...sections, decisions);
 }
 
@@ -119,7 +111,7 @@ export function drawLevReview(game: Game) {
   const active = game.frame.lev;
   element('scene').classList.toggle('lev-review', active);
   element('lev-review-header').hidden = !active;
-  element('dialogue').setAttribute('aria-label', active ? 'Lev’s review' : 'Dialogue');
+  element('dialogue').setAttribute('aria-label', t(active ? 'levReview' : 'dialogue'));
   if (active) {
     const image = element<HTMLImageElement>('lev-review-portrait');
     const lev = Object.values(game.scene.portraits).find((portrait) => portrait.character === 'lev');

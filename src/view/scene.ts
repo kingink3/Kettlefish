@@ -1,4 +1,6 @@
-import { characterNames, labelFor, wellbeing } from '../config/meters.ts';
+import { t } from '../i18n/index.ts';
+import { characterName, meterLabel, roleLabel } from '../i18n/labels.ts';
+import { wellbeing } from '../config/meters.ts';
 import { portraitConfig } from '../config/scene.ts';
 import type { Game } from '../engine/game.ts';
 import { clamp } from '../engine/rules.ts';
@@ -88,7 +90,6 @@ function buildBars() {
     const bar = document.createElement('meter');
     bar.min = meter.min;
     bar.max = meter.max;
-    bar.setAttribute('aria-label', meter.label);
     item.append(icon, bar);
     element('wellbeing').append(item);
     return { ...meter, item, bar };
@@ -129,27 +130,29 @@ export function drawStage(game: Game) {
     }
 
     const { character, emotion } = portrait;
-    const label = characterNames[character] ?? labelFor(character);
+    const label = characterName(character);
     caption.textContent = label;
     card.dataset.character = character;
     card.style.setProperty('--accent', portraitConfig.accents[character] ?? '#a99579');
     card.classList.add('occupied');
-    card.classList.toggle('speaking', speaker === character || speaker === label.toLowerCase());
+    card.classList.toggle('speaking', speaker === character);
     layer.show(portraitPath(character, emotion));
   }
 
-  const role = String(game.read('role') ?? '');
+  const role = roleLabel(String(game.read('role') ?? ''));
   element('role').textContent = role;
   element('role').title = role;
-  const chapter = 'Ch ' + game.read('chapter') + ' · ' + game.read('episode');
+  const chapter = t('hudChapter', { chapter: String(game.read('chapter')), episode: String(game.read('episode')) });
   element('chapter').textContent = chapter;
-  const values = bars.map(({ id, label, min, max, item, bar }) => {
+  const values = bars.map(({ id, min, max, item, bar }) => {
     const value = clamp(Number(game.read(id)), min, max);
     const warning = id === 'burnout' && value >= 50;
     item.classList.toggle('warning', warning);
-    if (warning) bar.setAttribute('aria-valuetext', value + ' of ' + max + ', elevated');
+    const label = meterLabel(id, t);
+    bar.setAttribute('aria-label', label);
+    if (warning) bar.setAttribute('aria-valuetext', t('elevatedMeter', { value, max }));
     else bar.removeAttribute('aria-valuetext');
-    item.title = label + ' ' + value + ' / ' + max + (warning ? ' (elevated)' : '');
+    item.title = t('meterValue', { label, value, max }) + (warning ? ' (' + t('elevated') + ')' : '');
     bar.value = value;
     return item.title;
   });
@@ -161,7 +164,7 @@ const activityIcons: Record<string, string> = { study: '▤', rest: '☾', socia
 export function drawChoices(game: Game, choose: (index: number) => void) {
   const container = element('choices');
   container.classList.toggle('evening', game.frame.evening);
-  container.setAttribute('aria-label', game.frame.evening ? 'Evening activities' : 'Choices');
+  container.setAttribute('aria-label', t(game.frame.evening ? 'evening' : 'choices'));
   const buttons = game.choices().map((option) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -180,8 +183,8 @@ export function drawChoices(game: Game, choose: (index: number) => void) {
     }
     button.append(content);
     const details = [
-      ...option.requirements.map(requirementLabel),
-      option.chance === undefined ? '' : 'Chance ' + option.chance + '%',
+      ...option.requirements.map((requirement) => requirementLabel(requirement, t)),
+      option.chance === undefined ? '' : t('chance', { chance: option.chance }),
       option.cost ? labelFor(option.cost.id) + ' −' + option.cost.amount : '',
     ].filter(Boolean);
     if (details.length) {

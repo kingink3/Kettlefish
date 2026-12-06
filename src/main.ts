@@ -6,7 +6,9 @@ import { defaultSettings, readSettings, textSpeedDelay, writeSettings, type Font
 import { loadTelegram } from './telegram.ts';
 import { drawChoices, drawStage, element, initScene, preload } from './view/scene.ts';
 import { drawChapterReport, drawLevReview, drawStatus } from './view/systems.ts';
-import { template } from './view/template.ts';
+import { drawStaticText, template } from './view/template.ts';
+import { t } from './i18n/index.ts';
+import { characterName } from './i18n/labels.ts';
 import './style.css';
 import './view/systems.css';
 
@@ -51,7 +53,7 @@ function save(slot: Slot) {
   try {
     writeSave(storage, slot, game.save(storyId));
   } catch {
-    message('Could not save this game. Device storage may be unavailable.');
+    message(t('saveError'));
   }
 }
 
@@ -67,7 +69,7 @@ function restore(snapshot: Save | null) {
     save('auto');
     render(true);
   } catch {
-    message('This save could not be loaded.');
+    message(t('loadError'));
   }
 }
 
@@ -114,7 +116,7 @@ function completeLine() {
   advance().disabled = game.ended || shownChoices > 0;
   element('advance-hint').hidden = advance().disabled;
   if (!game.ended && !game.story.canContinue && shownChoices === 0) {
-    message('No choices are available. Open a saved game to resume.');
+    message(t('noChoices'));
   }
   scheduleAutoAdvance();
 }
@@ -128,9 +130,10 @@ function render(instant = false) {
   drawLevReview(game);
 
   const { frame } = game;
-  element('speaker').textContent = frame.speaker;
+  const speaker = characterName(frame.speaker);
+  element('speaker').textContent = speaker;
   element('speaker').hidden = !frame.speaker;
-  element('dialogue-accessible').textContent = frame.speaker ? frame.speaker + ': ' + frame.text : frame.text;
+  element('dialogue-accessible').textContent = speaker ? speaker + ': ' + frame.text : frame.text;
   element('title-card').hidden = !frame.title;
   element('card-heading').textContent = frame.title;
   element('card-text').textContent = frame.text;
@@ -230,7 +233,7 @@ function choose(index: number) {
 
     for (const button of element('choices').querySelectorAll('button')) button.disabled = true;
     const overlay = element('roll');
-    overlay.textContent = (roll.success ? 'Check passed' : 'Check failed') + ' · ' + roll.chance + '% chance';
+    overlay.textContent = t(roll.success ? 'checkPassed' : 'checkFailed', { chance: roll.chance });
     overlay.hidden = false;
     rolling = window.setTimeout(() => {
       rolling = undefined;
@@ -243,7 +246,7 @@ function choose(index: number) {
 
 function failStory(error: unknown) {
   console.error(error);
-  message('The story could not continue. Try opening a saved game.');
+  message(t('storyError'));
 }
 
 function home() {
@@ -267,22 +270,23 @@ function renderSlots() {
     const row = document.createElement('div');
     row.className = 'slot';
     const summary = document.createElement('span');
-    summary.textContent = 'Slot ' + slot + ' · ' + (snapshot ? new Date(snapshot.savedAt).toLocaleString() : 'Empty');
+    summary.textContent = t('slot', { slot, summary: snapshot ? new Date(snapshot.savedAt).toLocaleString(document.documentElement.lang) : t('empty') });
     const saveButton = document.createElement('button');
-    saveButton.textContent = 'Save';
+    saveButton.textContent = t('save');
     saveButton.type = 'button';
+    saveButton.dataset.saveSlot = String(slot);
     saveButton.disabled = !game;
-    saveButton.setAttribute('aria-label', 'Save to slot ' + slot);
+    saveButton.setAttribute('aria-label', t('saveSlot', { slot }));
     saveButton.onclick = () => {
       save(slot);
       renderSlots();
-      element('slots').querySelector<HTMLButtonElement>('[aria-label="Save to slot ' + slot + '"]')?.focus();
+      element('slots').querySelector<HTMLButtonElement>('[data-save-slot="' + slot + '"]')?.focus();
     };
     const loadButton = document.createElement('button');
-    loadButton.textContent = 'Load';
+    loadButton.textContent = t('load');
     loadButton.type = 'button';
     loadButton.disabled = !snapshot;
-    loadButton.setAttribute('aria-label', 'Load slot ' + slot);
+    loadButton.setAttribute('aria-label', t('loadSlot', { slot }));
     loadButton.onclick = () => {
       element<HTMLDialogElement>('saves').close();
       clearTimeout(rolling);
@@ -307,7 +311,7 @@ function updateSettings(updates: Partial<Settings>) {
   try {
     writeSettings(storage, settings);
   } catch {
-    message('This setting could not be saved on this device.');
+    message(t('settingError'));
   }
   if (game && updates.romance !== undefined) {
     game.setRomance(settings.romance);
@@ -319,11 +323,12 @@ function updateSettings(updates: Partial<Settings>) {
 }
 
 element('app').innerHTML = template;
+drawStaticText();
 initScene();
 try {
   settings = readSettings(storage);
 } catch {
-  message('Device storage is unavailable. Saves may not survive a reload.');
+  message(t('storageError'));
 }
 document.documentElement.dataset.fontSize = settings.fontSize;
 screen('title');
@@ -351,7 +356,7 @@ element<HTMLFormElement>('name-form').onsubmit = (event) => {
   event.preventDefault();
   const name = nameInput().value.trim();
   if (!name) {
-    nameInput().setCustomValidity('Please enter a name.');
+    nameInput().setCustomValidity(t('nameRequired'));
     nameInput().reportValidity();
     return;
   }
@@ -404,7 +409,7 @@ element('confirm-reset').onclick = () => {
     home();
   } catch {
     const error = element('reset-error');
-    error.textContent = 'The saves could not be deleted. Check your device storage settings.';
+    error.textContent = t('resetError');
     error.hidden = false;
   }
 };
