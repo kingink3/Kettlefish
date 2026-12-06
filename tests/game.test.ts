@@ -109,7 +109,7 @@ describe('Ink integration', () => {
     expect(game.read('burnout')).toBe(5);
     expect(game.read('team')).toBe(100);
     expect(game.read('rel_ollie')).toBe(-5);
-    expect(game.frame.notices).toContain('−70 Energy');
+    expect(game.frame.notices).toContain('-70 Energy');
     expect(game.frame.notices).toContain('+50 Team');
     expect(meterToasts({ energy: 80, rom_ollie: 0 }, { energy: 80, rom_ollie: 1 }, false)).toEqual([]);
   });
@@ -123,7 +123,7 @@ describe('Ink integration', () => {
     expect(cost.cost).toEqual({ id: 'energy', amount: 10 });
     game.choose(cost.index);
     expect(game.read('energy')).toBe(70);
-    expect(game.frame.notices).toContain('−10 Energy');
+    expect(game.frame.notices).toContain('-10 Energy');
   });
 
   it('keeps evening presentation until a choice and clears Lev presentation on an untagged line', () => {
@@ -177,6 +177,7 @@ describe('Ink integration', () => {
   it('round-trips the exact frame, choice tags, Ink state and next check roll', () => {
     const first = gameAtReport();
     const storyId = fingerprint(demo);
+    const storyIds = { en: storyId, uk: 'uk-story' };
     const entries = new Map<string, string>();
     const storage = {
       getItem: (key: string) => entries.get(key) ?? null,
@@ -184,9 +185,9 @@ describe('Ink integration', () => {
     } as Storage;
 
     writeSave(storage, 'auto', first.save(storyId));
-    expect(readSave(storage, 1, storyId)).toBeNull();
-    expect(readSave(storage, 'auto', 'unrelated-story')).toBeNull();
-    const restored = Game.restore(demo, readSave(storage, 'auto', storyId)!);
+    expect(readSave(storage, 1, storyIds)).toBeNull();
+    expect(readSave(storage, 'auto', { ...storyIds, en: 'unrelated-story' })).toBeNull();
+    const restored = Game.restore(demo, readSave(storage, 'auto', storyIds)!);
     expect(restored.frame).toEqual(first.frame);
     expect(restored.scene).toEqual(first.scene);
     expect(restored.choices()).toEqual(first.choices());
@@ -198,7 +199,7 @@ describe('Ink integration', () => {
     expect(restored.read('check_result')).toBe(roll?.success);
     expect(restored.read('check_chance')).toBe(40);
     writeSave(storage, 3, restored.save(storyId));
-    expect(readSave(storage, 3, storyId)?.frame).toEqual(restored.frame);
+    expect(readSave(storage, 3, storyIds)?.frame).toEqual(restored.frame);
   });
 });
 

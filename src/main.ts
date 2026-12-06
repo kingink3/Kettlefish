@@ -1,16 +1,20 @@
-import compiledStory from '../public/story.json?raw';
+import englishStory from '../public/story.en.json?raw';
+import ukrainianStory from '../public/story.uk.json?raw';
 import { downloadPlayLog, PlayLog } from './engine/play-log.ts';
 import { Game, type Save } from './engine/game.ts';
-import { clearSaves, fingerprint, manualSlots, readSave, writeSave, type Slot } from './engine/saves.ts';
+import { clearSaves, fingerprint, manualSlots, readSave, writeSave, type Slot, type StoryIds } from './engine/saves.ts';
 import { defaultSettings, readSettings, textSpeedDelay, writeSettings, type FontSize, type Settings, type TextSpeed } from './settings.ts';
 import { loadTelegram } from './telegram.ts';
 import { drawChoices, drawStage, element, initScene, preload } from './view/scene.ts';
 import { drawChapterReport, drawLevReview, drawStatus } from './view/systems.ts';
-import { template } from './view/template.ts';
+import { drawStaticText, template } from './view/template.ts';
+import { defaultLocale, isLocale, isPlayerGender, setLocale, t, type Locale } from './i18n/index.ts';
+import { characterName } from './i18n/labels.ts';
 import './style.css';
 import './view/systems.css';
 
-const storyId = fingerprint(compiledStory);
+const stories = { en: englishStory, uk: ukrainianStory };
+const storyIds: StoryIds = { en: fingerprint(englishStory), uk: fingerprint(ukrainianStory) };
 const advance = () => element<HTMLButtonElement>('dialogue-advance');
 const nameInput = () => element<HTMLInputElement>('player-name');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -28,6 +32,7 @@ let game: Game | null = null;
 let hiddenGame: Game | null = null;
 let syncTelegramBack = () => {};
 let settings = defaultSettings;
+let locale = defaultLocale(window.Telegram?.WebApp?.initDataUnsafe?.user?.language_code ?? navigator.language);
 let autoTimer: number | undefined;
 let reportGame: Game | null = null;
 let typing: number | undefined;
@@ -42,32 +47,45 @@ function message(text = '') {
 
 function screen(id: 'title' | 'name' | 'scene') {
   for (const view of ['title', 'name', 'scene']) element(view).hidden = view !== id;
-  if (id === 'title') element<HTMLButtonElement>('continue-game').disabled = !readSave(storage, 'auto', storyId);
+  if (id === 'title') element<HTMLButtonElement>('continue-game').disabled = !readSave(storage, 'auto', storyIds);
   syncTelegramBack();
 }
 
 function save(slot: Slot) {
   if (!game) return;
   try {
-    writeSave(storage, slot, game.save(storyId));
+    writeSave(storage, slot, game.save(storyIds[game.locale]));
   } catch {
-    message('Could not save this game. Device storage may be unavailable.');
+    message(t('saveError'));
   }
 }
 
 function restore(snapshot: Save | null) {
   if (!snapshot) return;
+  const savedLocale = snapshot.locale ?? 'en';
+  const preferred = settings.language ?? savedLocale;
   try {
-    const restored = Game.restore(compiledStory, snapshot);
+    let restored: Game;
+    let usedSavedLocale = false;
+    try {
+      restored = Game.restore(stories[preferred], snapshot, preferred);
+      restored.choices();
+    } catch (error) {
+      if (preferred === savedLocale) throw error;
+      restored = Game.restore(stories[savedLocale], snapshot, savedLocale);
+      restored.choices();
+      usedSavedLocale = true;
+    }
     restored.setRomance(settings.romance);
-    restored.choices();
     game = restored;
+    drawLocale(restored.locale);
     log.record({ type: 'return' });
     screen('scene');
+    message(usedSavedLocale ? t('switchError') : '');
     save('auto');
     render(true);
   } catch {
-    message('This save could not be loaded.');
+    message(t('loadError'));
   }
 }
 
@@ -108,13 +126,13 @@ function completeLine() {
   if (!game) return;
   clearInterval(typing);
   typing = undefined;
-  element('dialogue-text').textContent = game.frame.text;
+  element('dialogue-text').textContent = game.displayFrame().text;
   const shownChoices = drawChoices(game, choose);
   element('finish').hidden = !game.ended;
   advance().disabled = game.ended || shownChoices > 0;
   element('advance-hint').hidden = advance().disabled;
   if (!game.ended && !game.story.canContinue && shownChoices === 0) {
-    message('No choices are available. Open a saved game to resume.');
+    message(t('noChoices'));
   }
   scheduleAutoAdvance();
 }
@@ -127,10 +145,11 @@ function render(instant = false) {
   drawStage(game);
   drawLevReview(game);
 
-  const { frame } = game;
-  element('speaker').textContent = frame.speaker;
+  const frame = game.displayFrame();
+  const speaker = characterName(frame.speaker);
+  element('speaker').textContent = speaker;
   element('speaker').hidden = !frame.speaker;
-  element('dialogue-accessible').textContent = frame.speaker ? frame.speaker + ': ' + frame.text : frame.text;
+  element('dialogue-accessible').textContent = speaker ? speaker + ': ' + frame.text : frame.text;
   element('title-card').hidden = !frame.title;
   element('card-heading').textContent = frame.title;
   element('card-text').textContent = frame.text;
@@ -230,7 +249,7 @@ function choose(index: number) {
 
     for (const button of element('choices').querySelectorAll('button')) button.disabled = true;
     const overlay = element('roll');
-    overlay.textContent = (roll.success ? 'Check passed' : 'Check failed') + ' · ' + roll.chance + '% chance';
+    overlay.textContent = t(roll.success ? 'checkPassed' : 'checkFailed', { chance: roll.chance });
     overlay.hidden = false;
     rolling = window.setTimeout(() => {
       rolling = undefined;
@@ -243,7 +262,7 @@ function choose(index: number) {
 
 function failStory(error: unknown) {
   console.error(error);
-  message('The story could not continue. Try opening a saved game.');
+  message(t('storyError'));
 }
 
 function home() {
@@ -263,26 +282,27 @@ function home() {
 function renderSlots() {
   const container = element('slots');
   container.replaceChildren(...manualSlots.map((slot) => {
-    const snapshot = readSave(storage, slot, storyId);
+    const snapshot = readSave(storage, slot, storyIds);
     const row = document.createElement('div');
     row.className = 'slot';
     const summary = document.createElement('span');
-    summary.textContent = 'Slot ' + slot + ' · ' + (snapshot ? new Date(snapshot.savedAt).toLocaleString() : 'Empty');
+    summary.textContent = t('slot', { slot, summary: snapshot ? new Date(snapshot.savedAt).toLocaleString(document.documentElement.lang) : t('empty') });
     const saveButton = document.createElement('button');
-    saveButton.textContent = 'Save';
+    saveButton.textContent = t('save');
     saveButton.type = 'button';
+    saveButton.dataset.saveSlot = String(slot);
     saveButton.disabled = !game;
-    saveButton.setAttribute('aria-label', 'Save to slot ' + slot);
+    saveButton.setAttribute('aria-label', t('saveSlot', { slot }));
     saveButton.onclick = () => {
       save(slot);
       renderSlots();
-      element('slots').querySelector<HTMLButtonElement>('[aria-label="Save to slot ' + slot + '"]')?.focus();
+      element('slots').querySelector<HTMLButtonElement>('[data-save-slot="' + slot + '"]')?.focus();
     };
     const loadButton = document.createElement('button');
-    loadButton.textContent = 'Load';
+    loadButton.textContent = t('load');
     loadButton.type = 'button';
     loadButton.disabled = !snapshot;
-    loadButton.setAttribute('aria-label', 'Load slot ' + slot);
+    loadButton.setAttribute('aria-label', t('loadSlot', { slot }));
     loadButton.onclick = () => {
       element<HTMLDialogElement>('saves').close();
       clearTimeout(rolling);
@@ -295,6 +315,8 @@ function renderSlots() {
 }
 
 function drawSettings() {
+  element<HTMLSelectElement>('language').value = locale;
+  element<HTMLSelectElement>('settings-gender').value = game?.gender ?? settings.gender;
   element<HTMLInputElement>('romance').checked = settings.romance;
   element<HTMLInputElement>('auto-advance').checked = settings.autoAdvance;
   element<HTMLSelectElement>('text-speed').value = settings.textSpeed;
@@ -307,10 +329,11 @@ function updateSettings(updates: Partial<Settings>) {
   try {
     writeSettings(storage, settings);
   } catch {
-    message('This setting could not be saved on this device.');
+    message(t('settingError'));
   }
-  if (game && updates.romance !== undefined) {
-    game.setRomance(settings.romance);
+  if (game && (updates.romance !== undefined || updates.gender !== undefined)) {
+    if (updates.romance !== undefined) game.setRomance(settings.romance);
+    if (updates.gender !== undefined) game.gender = updates.gender;
     save('auto');
     if (rolling === undefined) render(true);
   }
@@ -318,13 +341,56 @@ function updateSettings(updates: Partial<Settings>) {
   scheduleAutoAdvance();
 }
 
+function drawLocale(value: Locale) {
+  locale = value;
+  setLocale(locale);
+  drawStaticText();
+  element('name-gender-field').hidden = locale !== 'uk';
+  nameInput().setCustomValidity('');
+  drawSettings();
+}
+
+function switchLanguage(value: Locale) {
+  const alert = element('settings-error');
+  alert.hidden = true;
+  let translated: Game | null = null;
+  if (game && value !== game.locale) {
+    try {
+      translated = Game.restore(stories[value], game.save(storyIds[game.locale]), value);
+      translated.choices();
+    } catch (error) {
+      console.error('Could not restore the current line in the selected language.', error);
+      drawSettings();
+      alert.textContent = t('switchError');
+      alert.hidden = false;
+      return;
+    }
+  }
+
+  if (translated) {
+    clearTimeout(rolling);
+    rolling = undefined;
+    game = translated;
+  }
+  drawLocale(value);
+  message();
+  updateSettings({ language: value });
+  if (translated) {
+    save('auto');
+    render(true);
+  }
+}
+
 element('app').innerHTML = template;
 initScene();
+let storageAvailable = true;
 try {
   settings = readSettings(storage);
 } catch {
-  message('Device storage is unavailable. Saves may not survive a reload.');
+  storageAvailable = false;
 }
+drawLocale(settings.language ?? locale);
+if (!storageAvailable) message(t('storageError'));
 document.documentElement.dataset.fontSize = settings.fontSize;
 screen('title');
 const sceneMenu = element<HTMLDialogElement>('scene-menu');
@@ -340,23 +406,29 @@ syncTelegramBack = loadTelegram(
     if (dialog) dialog.close();
     else if (!element('name').hidden) home();
   },
+  (language) => {
+    if (!settings.language && !game) drawLocale(defaultLocale(language));
+  },
 );
 
 element('new-game').onclick = () => {
+  element<HTMLSelectElement>('name-gender').value = settings.gender;
   screen('name');
   nameInput().focus();
 };
-element('continue-game').onclick = () => restore(readSave(storage, 'auto', storyId));
+element('continue-game').onclick = () => restore(readSave(storage, 'auto', storyIds));
 element<HTMLFormElement>('name-form').onsubmit = (event) => {
   event.preventDefault();
   const name = nameInput().value.trim();
   if (!name) {
-    nameInput().setCustomValidity('Please enter a name.');
+    nameInput().setCustomValidity(t('nameRequired'));
     nameInput().reportValidity();
     return;
   }
   try {
-    const fresh = new Game(compiledStory, crypto.getRandomValues(new Uint32Array(1))[0]);
+    const selectedGender = element<HTMLSelectElement>('name-gender').value;
+    const gender = locale === 'uk' && isPlayerGender(selectedGender) ? selectedGender : settings.gender;
+    const fresh = new Game(stories[locale], crypto.getRandomValues(new Uint32Array(1))[0], locale, gender);
     fresh.start(name, settings.romance);
     game = fresh;
     screen('scene');
@@ -377,7 +449,10 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-dialog]
     const id = button.dataset.dialog!;
     if (sceneMenu.contains(button)) sceneMenu.close();
     if (id === 'saves') renderSlots();
-    if (id === 'settings') drawSettings();
+    if (id === 'settings') {
+      element('settings-error').hidden = true;
+      drawSettings();
+    }
     if (id === 'status-sheet' && game) drawStatus(game);
     const dialog = element<HTMLDialogElement>(id);
     dialog.scrollTop = 0;
@@ -387,6 +462,14 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-dialog]
     clearTimeout(autoTimer);
   };
 }
+element<HTMLSelectElement>('language').onchange = (event) => {
+  const value = (event.currentTarget as HTMLSelectElement).value;
+  if (isLocale(value)) switchLanguage(value);
+};
+element<HTMLSelectElement>('settings-gender').onchange = (event) => {
+  const gender = (event.currentTarget as HTMLSelectElement).value;
+  if (isPlayerGender(gender)) updateSettings({ gender });
+};
 element<HTMLInputElement>('romance').onchange = () => updateSettings({ romance: element<HTMLInputElement>('romance').checked });
 element<HTMLInputElement>('auto-advance').onchange = () => updateSettings({ autoAdvance: element<HTMLInputElement>('auto-advance').checked });
 element<HTMLSelectElement>('text-speed').onchange = () => updateSettings({ textSpeed: element<HTMLSelectElement>('text-speed').value as TextSpeed });
@@ -404,7 +487,7 @@ element('confirm-reset').onclick = () => {
     home();
   } catch {
     const error = element('reset-error');
-    error.textContent = 'The saves could not be deleted. Check your device storage settings.';
+    error.textContent = t('resetError');
     error.hidden = false;
   }
 };

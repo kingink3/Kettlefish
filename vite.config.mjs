@@ -13,7 +13,9 @@ export default defineConfig({
         recursive: true,
         filter: (source) => ['', '.webp'].includes(extname(source)),
       });
-      copyFileSync('public/story.json', 'dist/story.json');
+      for (const locale of ['en', 'uk']) {
+        copyFileSync('public/story.' + locale + '.json', 'dist/story.' + locale + '.json');
+      }
     },
   }],
 });

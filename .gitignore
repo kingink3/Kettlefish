@@ -1,5 +1,6 @@
 node_modules/
 dist/
-public/story.json
+public/story.en.json
+public/story.uk.json
 .DS_Store
 *.log
