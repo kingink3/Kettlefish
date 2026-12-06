@@ -93,7 +93,7 @@ async function run(browserType, context, width, height, useCheck) {
       assert.equal(await status.getByRole('heading', { name: group }).count(), 1);
     }
     assert.equal(await status.locator('.romance-stage').count(), 0);
-    await checkText(status.getByText('Analytics', { exact: true }), mobile);
+    await checkText(status.locator('dt').filter({ hasText: 'Analytics' }), mobile);
     await status.getByRole('button', { name: 'Close' }).click();
     await advanceUntil(choice(/Rebuild the cohort/));
 
