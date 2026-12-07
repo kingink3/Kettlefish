@@ -20,5 +20,15 @@
       "assets/characters/anton_neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "anton_worried.webp",
+    "prompt": "Edit the original user-attached small JPG of Anton Shevchuk (neutral face, faint closed-mouth half-smile, open palm at viewer right). That small JPG is the sole identity, pose, and visual reference. If a separate large portrait with a broad toothy smile is included, disregard it. For this WORRIED variant change only his expression and gesturing left forearm and hand. Draw the eyebrows together, tense the lower eyelids slightly, press his lips together, remove the smile. Keep his gaze and head angle. Lower the left open-palm hand naturally to belt height, on viewer right, with a relaxed slight bend in the elbow and the same steel watch still visible on that wrist. Keep his right hand in the right trouser pocket at viewer left, same body posture. Preserve the exact same facial identity, slicked dark greying hair, navy knit crew-neck sweater, white shirt collar and cuffs, dark trousers and belt, warm-grey plain background, painterly texture, warm upper-left key light and cool rim, camera framing and scale of the attached neutral portrait. Natural discreet worry, no new accessories, no text or watermark. One vertical 2:3 portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
