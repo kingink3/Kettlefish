@@ -28,5 +28,93 @@
       "assets/judgement-novel/characters/marta_neutral.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/default/neutral.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: black silk blouse, the thin silver watch, hair down. Expression: calm, listening attentively. Edit the exact Marta Koval reference. Preserve the shape of her long oval face, straight nose, grey-blue eyes, eye spacing, defined cheekbones, dark straight brows, realistic lines, shoulder-length dark-auburn hair with copper highlights, brown glasses pushed up on her head, and both small silver hoop earrings. Keep the silver watch visible at her left wrist. Keep the palette muted with just a faint olive undertone in the silk's shadows. Remove the jacket, turtleneck and tablet, and give her relaxed hands. Match the proportions and lighting of the reference closely. Exactly one portrait at 1024 x 1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/default/pleased.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: black silk blouse, thin silver watch visible on the left wrist, auburn hair down. Expression: a genuine small smile, relaxed shoulders. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/default/worried.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: black silk blouse, thin silver watch visible on the left wrist, auburn hair down. Expression: tense brows, lips pressed together, glancing aside. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/default/angry.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: black silk blouse, thin silver watch visible on the left wrist, auburn hair down. Expression: frowning, jaw set, leaning slightly forward. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/default/neutral.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: grey hoodie under her olive field jacket, natural canvas tote with a visible shoulder strap and no branding. Expression: calm, listening attentively. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/default/pleased.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: grey hoodie under her olive field jacket, natural canvas tote with a visible shoulder strap and no branding. Expression: a genuine small smile, relaxed shoulders. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/default/worried.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: grey hoodie under her olive field jacket, natural canvas tote with a visible shoulder strap and no branding. Expression: tense brows, lips pressed together, glancing aside. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/default/angry.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: grey hoodie under her olive field jacket, natural canvas tote with a visible shoulder strap and no branding. Expression: frowning, jaw set, leaning slightly forward. Marta Koval, the same early-forties woman in both references. Preserve grey-blue eyes, the long oval face and nose, straight dark brows, defined cheekbones, realistic smile lines, shoulder-length dark-auburn hair with copper highlights, brown rectangular glasses pushed up on her head and small silver hoop earrings. Her olive accent is subtle in the evening. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]

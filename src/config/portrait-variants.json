@@ -1,1 +1,10 @@
-[]
+[
+  "assets/characters/variants/marta/evening/default/angry.webp",
+  "assets/characters/variants/marta/evening/default/neutral.webp",
+  "assets/characters/variants/marta/evening/default/pleased.webp",
+  "assets/characters/variants/marta/evening/default/worried.webp",
+  "assets/characters/variants/marta/weekend/default/angry.webp",
+  "assets/characters/variants/marta/weekend/default/neutral.webp",
+  "assets/characters/variants/marta/weekend/default/pleased.webp",
+  "assets/characters/variants/marta/weekend/default/worried.webp"
+]
