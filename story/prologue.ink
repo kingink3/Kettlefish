@@ -53,7 +53,7 @@ After the stand-up a man in a bright jacket slides into the chair next to yours.
 Hey, new analyst! Teo Marin, marketing and community. Welcome aboard. # speaker: Teo
 Small thing - could you pull how players feel about the new fishing update? Reddit, Discord, reviews. No rush. Whenever. # speaker: Teo
 He's gone before you can ask anything else, already filming a short video for the community channel by the window.
-"Whenever" can mean tonight. It can also mean never. You have three other things nobody asked you for.
+"Whenever" can mean tonight. It can also mean never. Your own list for the week already has three lines: get your access working, read every dashboard, learn who owns what.
 * [Ask Teo what the numbers are for and by when he needs them. #icon: work]
     ~ last_pick = "clarify"
     ~ k_clarified_brief = true
@@ -79,9 +79,9 @@ He's gone before you can ask anything else, already filming a short video for th
     He needed one number. You gave him forty slides and a bad night's sleep.
     ~ rel("teo", 1)
     ~ gain("analytics", 1)
-* [Put it after Marta's tasks. "Whenever" means it can wait. #icon: rest]
+* [Put it after your own list. "Whenever" means it can wait. #icon: rest]
     ~ last_pick = "wait"
-    You spend the week learning the data warehouse. It's useful. Nobody asks.
+    You spend the week on your list: access, dashboards, who owns what. It's useful. Teo doesn't ask again.
     On Friday at 9:10 Teo appears at your desk, pale.
     # show: teo angry right
     The publisher call is in twenty minutes. Do you have anything? Anything at all? # speaker: Teo

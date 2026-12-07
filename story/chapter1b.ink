@@ -499,6 +499,4 @@ To the next chapter, {track == "engineering": engineer|{k_lead_live_events == "y
 # hide: all
 # chapter_end: 1
 Your first quarter at Kettlefish is in the books.
-# title: Chapter 2 - coming soon
-Thank you for playing the first chapter of Kettlefish.
--> END
+-> chapter2

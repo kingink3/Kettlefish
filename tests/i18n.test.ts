@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync as readText } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { Game } from '../src/engine/game.ts';
 import { en } from '../src/i18n/en.ts';
@@ -50,3 +51,13 @@ describe('localisation', () => {
   });
 });
 
+
+describe('Ukrainian gender markers', () => {
+  it('spells out both forms where a suffix marker would build a wrong word', () => {
+    for (const file of readdirSync('story/uk').filter((name) => name.endsWith('.ink'))) {
+      const text = readText('story/uk/' + file, 'utf8');
+      // "знав‹/ла›" renders "знавла" and "схожий‹/а›" renders "схожийа": write ‹знав/знала›, ‹схожий/схожа›.
+      expect(text.match(/[а-яіїєґ'’]+(в‹\/ла›|ий‹\/а›)/g) ?? [], file).toEqual([]);
+    }
+  });
+});

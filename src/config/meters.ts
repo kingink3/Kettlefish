@@ -1,4 +1,6 @@
-export const characters = ['marta', 'dana', 'helen', 'rina', 'viktor', 'ollie', 'sam', 'teo', 'lev'] as const;
+export const characters = ['marta', 'dana', 'helen', 'rina', 'viktor', 'ollie', 'sam', 'teo', 'lev', 'kostya'] as const;
+/** Characters the story never romances (no rom_<id> meter). */
+const notRomanceable: readonly string[] = ['helen', 'lev', 'kostya'];
 type Group = 'Skills' | 'Factions' | 'Wellbeing' | 'Relationships' | 'Romance';
 
 function group(group: Group, min: number, max: number, entries: readonly (readonly [string, string])[]) {
@@ -20,7 +22,7 @@ export const meters = [
     ['energy', 'ϟ'], ['burnout', '▲'], ['motivation', '✦'],
   ]),
   ...group('Relationships', -5, 5, characters.map((id) => ['rel_' + id, '◇'] as const)),
-  ...group('Romance', -1, 3, characters.filter((id) => id !== 'helen' && id !== 'lev')
+  ...group('Romance', -1, 3, characters.filter((id) => !notRomanceable.includes(id))
     .map((id) => ['rom_' + id, '♡'] as const)),
 ];
 
