@@ -1,7 +1,7 @@
 import { Story } from 'inkjs';
-import { genderedText, translator, type Locale, type PlayerGender } from '../i18n/index.ts';
+import { genderedText, type Locale, type PlayerGender } from '../i18n/index.ts';
 import { snapshotChapter, type ChapterSnapshot } from './chapter.ts';
-import { checkChance, meterToasts, nextRandom, readMeters } from './rules.ts';
+import { checkChance, nextRandom } from './rules.ts';
 import {
   meetsRequirement, parseChoiceTags, parseLineTags, taggedAssets, updateScene,
   type ChoiceTags, type Scene,
@@ -123,7 +123,6 @@ export class Game {
 
   advance(inspectLine?: (assets: string[]) => void) {
     this.frameStart = { ink: this.story.state.ToJson(), evening: this.frame.evening };
-    const before = readMeters(this.read);
     const frame = emptyFrame();
     frame.evening = this.frame.evening;
     this.events = [];
@@ -154,7 +153,7 @@ export class Game {
       }
       frame.speaker = '';
     }
-    frame.notices.push(...meterToasts(before, readMeters(this.read), this.read('romance_enabled') === true, translator(this.locale)));
+    // Meter changes are not announced: the player should not learn which choice moved which meter (owner decision 2026-12-07).
     this.frame = frame;
   }
 

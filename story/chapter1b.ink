@@ -257,6 +257,7 @@ Tomorrow Marta will talk to you and Dana about the Live Events lead. The whole f
     # show: dana pleased center
     You walk along the embankment until your feet hurt, then end up at Lev's café after closing. Lev pretends not to see you, leaves the light on and goes home.
     # bg: cafe_lev_night
+    # show: dana pleased center
     Whatever happens tomorrow - I don't want this to be weird. # speaker: Dana
     Then let's not make it weird. # speaker: You
     She kisses you, quickly, like she's checking if it's allowed. Then she laughs and orders two teas from a man who has already gone home.

@@ -125,8 +125,7 @@ describe('Ink integration', () => {
     expect(game.read('burnout')).toBe(10); // energy 0 at episode end: +10 (SPEC 4.3)
     expect(game.read('team')).toBe(100);
     expect(game.read('rel_ollie')).toBe(-5);
-    expect(game.frame.notices).toContain('-70 Energy');
-    expect(game.frame.notices).toContain('+50 Team');
+    expect(game.frame.notices).toEqual([]); // meter changes are not announced
     expect(meterToasts({ energy: 80, rom_ollie: 0 }, { energy: 80, rom_ollie: 1 }, false)).toEqual([]);
   });
 
@@ -139,7 +138,7 @@ describe('Ink integration', () => {
     expect(cost.cost).toEqual({ id: 'energy', amount: 10 });
     game.choose(cost.index);
     expect(game.read('energy')).toBe(70);
-    expect(game.frame.notices).toContain('-10 Energy');
+    expect(game.frame.notices).toEqual([]);
   });
 
   it('adds +5 burnout below 20 energy and +10 below 10 at episode end', () => {
