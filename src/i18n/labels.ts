@@ -8,8 +8,8 @@ const meterIds = [
 ] as const;
 const decisionIds = [
   'k_clarified_brief', 'k_estimates_honest', 'k_owned_the_bug', 'k_told_helen_truth',
-  'k_teo_numbers', 'k_weekend_for_ollie', 'k_rated_dana', 'k_dana_promotion_fair',
-  'fair', 'praised', 'undercut', 'escalated', 'footnote', 'full', 'rebuilt',
+  'k_teo_numbers', 'k_weekend_for_ollie', 'k_rated_dana', 'k_dana_promotion_fair', 'k_lead_live_events',
+  'fair', 'praised', 'undercut', 'escalated', 'footnote', 'full', 'rebuilt', 'you', 'dana',
 ] as const;
 const roleKeys = new Map([
   ['Junior Data Analyst', 'roleAnalyst'],

@@ -12,7 +12,7 @@ export type Frame = {
   lev: boolean; evening: boolean; chapterEnd?: string;
 };
 export type Option = ChoiceTags & {
-  index: number; text: string; path: string; enabled: boolean; chance?: number;
+  index: number; text: string; path: string; enabled: boolean; affordable: boolean; chance?: number;
 };
 type FrameStart = { ink: string; evening: boolean };
 
@@ -94,8 +94,12 @@ export class Game {
         chance = checkChance(value, tags.check.amount, this.read('ally_in_scene') === true);
       }
       // Evaluate every requirement even when an earlier one disables the option.
-      const enabled = tags.requirements.map((req) => meetsRequirement(req, this.read)).every(Boolean);
-      return [{ ...tags, index: choice.index, text: genderedText(choice.text, this.gender), path: choice.pathStringOnChoice, enabled, chance }];
+      const met = tags.requirements.map((req) => meetsRequirement(req, this.read)).every(Boolean);
+      // A choice with a cost is unavailable while the meter is below that cost (SPEC 5.2).
+      const current = tags.cost ? this.read(tags.cost.id) : undefined;
+      const affordable = !tags.cost || typeof current !== 'number' || current >= tags.cost.amount;
+      const enabled = met && affordable;
+      return [{ ...tags, index: choice.index, text: genderedText(choice.text, this.gender), path: choice.pathStringOnChoice, enabled, affordable, chance }];
     });
   }
 

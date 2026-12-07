@@ -71,7 +71,7 @@ He's gone before you can ask anything else, already filming a short video for th
 * [Stay late tonight and send him a full sentiment report by morning. #cost: energy 20]
     ~ last_pick = "overdeliver"
     ~ spend_energy(20)
-    ~ strain(3)
+    ~ strain(6)
     You stay until the cleaners arrive. Forty slides, every channel, every complaint, a word cloud you are secretly proud of.
     # show: teo pleased right
     Whoa. This is... a lot. Thanks! I'll read it... at some point. # speaker: Teo
@@ -99,7 +99,7 @@ On Friday afternoon the whole studio squeezes into the open space for the all-ha
 Rina Sol, the founder, stands on a chair because the stage is still in a box from the move.
 Two years ago Driftline was a prototype with one boat and a bug that made the sea solid. Today two million people sail in it. # speaker: Rina
 Next season we add cities. Real cities, sinking slowly, with players rebuilding them. I've wanted this since the first sketch. # speaker: Rina
-Somebody near you whispers: "and the publisher wants it in four months".
+Somebody near you whispers: "And the publisher wants it in four months."
 # show: rina neutral center
 Welcome to everyone who joined this week. Ask stupid questions now. In a month they'll be expensive. # speaker: Rina
 # hide: all

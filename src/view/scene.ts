@@ -185,7 +185,9 @@ export function drawChoices(game: Game, choose: (index: number) => void) {
     const details = [
       ...option.requirements.map((requirement) => requirementLabel(requirement, t)),
       option.chance === undefined ? '' : t('chance', { chance: option.chance }),
-      option.cost ? t('cost', { label: meterLabel(option.cost.id, t), amount: option.cost.amount }) : '',
+      option.cost
+        ? t(option.affordable ? 'cost' : 'notEnough', { label: meterLabel(option.cost.id, t), amount: option.cost.amount })
+        : '',
     ].filter(Boolean);
     if (details.length) {
       const metadata = document.createElement('small');
