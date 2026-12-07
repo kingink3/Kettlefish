@@ -46,6 +46,7 @@ VAR rel_sam = 0
 VAR rel_teo = 0
 VAR rel_lev = 1
 VAR rel_kostya = 0
+VAR rel_ira = 0
 
 // --- romance stage: 0 none, 1 spark, 2 dating, 3 partners, -1 ended ---
 // Season 1 romanceable: dana, ollie, teo, rina. Not: marta, viktor, helen, lev, sam.
@@ -74,6 +75,16 @@ VAR k_culprit = "none"
 VAR k_standup = "none"
 VAR k_kostya = "none"
 VAR k_self_review = "none"
+// chapter 3
+VAR k_milestone = "none"
+VAR k_showcase = "none"
+VAR k_dupe = "none"
+VAR k_ollie_bonus = "none"
+VAR k_installs = "none"
+VAR k_sam_memo = "none"
+VAR k_wiki = "none"
+VAR k_blackout = "none"
+VAR k_cancel = "none"
 
 // --- social flags ---
 VAR went_to_quiz = false
@@ -94,6 +105,13 @@ VAR bug_shipped = false
 VAR studied_cert = false
 VAR prepared_review = false
 VAR burned_out_ch2 = false
+VAR read_contract = false
+VAR cowboy_culture = false
+VAR sam_grows = false
+VAR sam_memo_covered = false
+VAR ira_quiet = false
+VAR lev_hint = false
+VAR burned_out_ch3 = false
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1
 VAR rom_marta = 0
@@ -178,6 +196,8 @@ VAR rom_sam = 0
         ~ rel_sam = clamp(rel_sam + n, -5, 5)
     - character == "kostya":
         ~ rel_kostya = clamp(rel_kostya + n, -5, 5)
+    - character == "ira":
+        ~ rel_ira = clamp(rel_ira + n, -5, 5)
     - character == "teo":
         ~ rel_teo = clamp(rel_teo + n, -5, 5)
     - character == "lev":

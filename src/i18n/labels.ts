@@ -12,6 +12,8 @@ const decisionIds = [
   'fair', 'praised', 'undercut', 'escalated', 'footnote', 'full', 'rebuilt', 'you', 'dana',
   'k_ch2_start', 'k_friend_rules', 'k_sam_asleep', 'k_patch', 'k_allhands', 'k_culprit', 'k_standup', 'k_kostya', 'k_self_review',
   'listen', 'plan', 'dig', 'same', 'favour', 'talk', 'talked', 'reported', 'ignored', 'split', 'delay', 'ship', 'weekend', 'calm', 'offline', 'push', 'process', 'self', 'mediate', 'rule', 'ignore', 'let_go', 'goals', 'extend', 'honest', 'inflate', 'team_first', 'kostya',
+  'k_milestone', 'k_showcase', 'k_dupe', 'k_ollie_bonus', 'k_installs', 'k_sam_memo', 'k_wiki', 'k_blackout', 'k_cancel',
+  'ms_contract', 'ms_contract_failed', 'ms_concede', 'ms_escalate', 'sc_real', 'sc_scripted', 'sc_crunch', 'dupe_rollback', 'dupe_bans', 'dupe_quiet', 'ob_bonus_rule', 'ob_rules', 'ob_quiet', 'in_teach', 'in_takeover', 'in_as_is', 'memo_correct', 'memo_quiet', 'memo_cover', 'wiki_talk', 'wiki_buddy', 'wiki_tough', 'bo_office', 'bo_scope', 'bo_shifts', 'cx_both', 'cx_lost', 'cx_own', 'cx_defend',
 ] as const;
 const roleKeys = new Map([
   ['Junior Data Analyst', 'roleAnalyst'],
