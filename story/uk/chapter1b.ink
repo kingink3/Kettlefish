@@ -500,6 +500,4 @@
 # hide: all
 # chapter_end: 1
 Перший квартал у Kettlefish позаду.
-# title: Розділ 2 - незабаром
-Дякуємо, що зіграли перший розділ Kettlefish.
--> END
+-> chapter2

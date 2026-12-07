@@ -10,6 +10,8 @@ const decisionIds = [
   'k_clarified_brief', 'k_estimates_honest', 'k_owned_the_bug', 'k_told_helen_truth',
   'k_teo_numbers', 'k_weekend_for_ollie', 'k_rated_dana', 'k_dana_promotion_fair', 'k_lead_live_events',
   'fair', 'praised', 'undercut', 'escalated', 'footnote', 'full', 'rebuilt', 'you', 'dana',
+  'k_ch2_start', 'k_friend_rules', 'k_sam_asleep', 'k_patch', 'k_allhands', 'k_culprit', 'k_standup', 'k_kostya', 'k_self_review',
+  'listen', 'plan', 'dig', 'same', 'favour', 'talk', 'talked', 'reported', 'ignored', 'split', 'delay', 'ship', 'weekend', 'calm', 'offline', 'push', 'process', 'self', 'mediate', 'rule', 'ignore', 'let_go', 'goals', 'extend', 'honest', 'inflate', 'team_first', 'kostya',
 ] as const;
 const roleKeys = new Map([
   ['Junior Data Analyst', 'roleAnalyst'],
