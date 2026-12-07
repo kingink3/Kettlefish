@@ -29,5 +29,15 @@
       "assets/characters/mira_neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/mira_angry.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Edit the attached approved neutral portrait of Mira Kaplan. Preserve her face and age, cropped silver hair, red glasses lowered on her nose, black turtleneck, dark trousers, framing, and plain warm-grey background. Preserve the distinct hand placement: one hand pinches the glasses at the outer corner to look over them, the other grips one single broad canvas shoulder strap sewn to the tote with a visible rectangular seam. Keep the tote and game boxes, no extra straps, accessories, garments or props. Keep 1024x1536 framing. Expression: frowning, jaw set, leaning slightly forward while still looking over the glasses.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/mira_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
