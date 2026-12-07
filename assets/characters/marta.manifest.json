@@ -28,5 +28,94 @@
       "assets/judgement-novel/characters/marta_neutral.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/wine/neutral.webp",
+    "look": "evening/wine",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black silk blouse with a soft collar, top button open, long sleeves down; black slim trousers; the thin silver watch on her left wrist; small silver earrings; hair down; no glasses. Pose: holds a red-wine glass by the stem at waist height in her right hand, left hand tucks hair behind her ear.\nExpression: calm, listening attentively.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "created": "2026-12-07",
+    "notes": "Prompt reconstructed from the task and wardrobe. The original look master was committed before this continuation."
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/wine/pleased.webp",
+    "look": "evening/wine",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black silk blouse with a soft collar, top button open, long sleeves down; black slim trousers; the thin silver watch on her left wrist; small silver earrings; hair down; no glasses. Pose: holds a red-wine glass by the stem at waist height in her right hand, left hand tucks hair behind her ear.\nExpression: a genuine small smile, relaxed.\nEdit the attached neutral master as a face-only edit. Keep the exact lighting, crop, clothing, collar, buttons, silver earrings and watch, wine glass, arm and hand placement, hair and background. The gaze stays close to the original direction. Give her a visibly genuine but small closed-mouth smile with relaxed eyes. Output a single 1024x1536 portrait.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/characters/variants/marta/evening/wine/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/wine/worried.webp",
+    "look": "evening/wine",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black silk blouse with a soft collar, top button open, long sleeves down; black slim trousers; the thin silver watch on her left wrist; small silver earrings; hair down; no glasses. Pose: holds a red-wine glass by the stem at waist height in her right hand, left hand tucks hair behind her ear.\nExpression: tense brows, lips pressed together, glancing aside.\nEdit the attached exact neutral look master. Change only facial expression. Lock the master composition, body posture, arm and hand placement, clothing details, jewelry, props, hair, framing, light and backdrop. Keep the head position aligned. Make the expression clearly distinct from neutral. Output a single 1024x1536 portrait.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/characters/variants/marta/evening/wine/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/evening/wine/angry.webp",
+    "look": "evening/wine",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black silk blouse with a soft collar, top button open, long sleeves down; black slim trousers; the thin silver watch on her left wrist; small silver earrings; hair down; no glasses. Pose: holds a red-wine glass by the stem at waist height in her right hand, left hand tucks hair behind her ear.\nExpression: frowning, jaw set.\nEdit the attached exact neutral look master. Change only facial expression. Lock the master composition, body posture, arm and hand placement, clothing details, jewelry, props, hair, framing, light and backdrop. Keep the head position aligned. Make the expression clearly distinct from neutral. Output a single 1024x1536 portrait.",
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "references": [
+      "assets/characters/variants/marta/evening/wine/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/tote/neutral.webp",
+    "look": "weekend/tote",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: charcoal-grey hoodie, hood down, under her olive field jacket (four flap pockets, unzipped); dark-blue jeans; beige canvas tote on her left shoulder; the thin silver watch; no glasses. Pose: half-turned to the right, glancing back over her shoulder, right hand on the tote strap, left thumb hooked in the jacket pocket.\nExpression: calm, listening attentively.\nEdit the latest attached tote portrait. Preserve all existing identity, color, clothing and lighting. Correct only the placement of the left hand on the lower right of the picture. Draw the four fingers of that hand visibly resting OUTSIDE on top of the olive fabric of the lower patch pocket, their knuckles and fingertips fully visible, fingers angled down. Hide the thumb behind the lip of that pocket: the thumb alone is hooked under the edge. The whole hand should read as resting on its outside surface. All else as shown, including right hand holding strap and both shoulders. Single 1024x1536 portrait.",
+    "references": [
+      "assets/characters/marta_neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/tote/pleased.webp",
+    "look": "weekend/tote",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: charcoal-grey hoodie, hood down, under her olive field jacket (four flap pockets, unzipped); dark-blue jeans; beige canvas tote on her left shoulder; the thin silver watch; no glasses. Pose: half-turned to the right, glancing back over her shoulder, right hand on the tote strap, left thumb hooked in the jacket pocket.\nExpression: a genuine small smile, relaxed.\nEdit only the facial expression of the neutral Marta tote reference. Use the attached neutral portrait; maintain the exact face identity, head angle and hair, grey background, framing and lighting. Freeze her clothing, all four jacket pockets, belt, jacket collar and sleeves, beige canvas tote and strap, silver watch, and the precise arms and hands. Her right hand grips the left shoulder strap, and the left thumb hooks under the pocket edge with all four fingers resting visibly on the outside. Change only the eyes, brows and mouth. Single 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/marta/weekend/tote/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/tote/worried.webp",
+    "look": "weekend/tote",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: charcoal-grey hoodie, hood down, under her olive field jacket (four flap pockets, unzipped); dark-blue jeans; beige canvas tote on her left shoulder; the thin silver watch; no glasses. Pose: half-turned to the right, glancing back over her shoulder, right hand on the tote strap, left thumb hooked in the jacket pocket.\nExpression: tense brows, lips pressed together, glancing aside.\nEdit only the facial expression of the neutral Marta tote reference. Use the earliest of these attached Marta tote portraits, the neutral master, as the source image; maintain the exact face identity, head angle and hair, grey background, framing and lighting. Freeze her clothing, all four jacket pockets, belt, jacket collar and sleeves, beige canvas tote and strap, silver watch, and the precise arms and hands. Her right hand grips the left shoulder strap, and the left thumb hooks under the pocket edge with all four fingers resting visibly on the outside. Change only the eyes, brows and mouth. Single 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/marta/weekend/tote/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/marta/weekend/tote/angry.webp",
+    "look": "weekend/tote",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: charcoal-grey hoodie, hood down, under her olive field jacket (four flap pockets, unzipped); dark-blue jeans; beige canvas tote on her left shoulder; the thin silver watch; no glasses. Pose: half-turned to the right, glancing back over her shoulder, right hand on the tote strap, left thumb hooked in the jacket pocket.\nExpression: frowning, jaw set. Visibly angry. Both brows pulled down evenly over a firm, direct stare, mouth corners distinctly downturned, lips tightly closed, masseter slightly bulging. Keep the head tilted as in the neutral. The eyes shift toward the camera without turning the head.\nEdit only the facial expression of the neutral Marta tote reference. Use the earliest of these attached Marta tote portraits, the neutral master, as the source image; maintain the exact face identity, head angle and hair, grey background, framing and lighting. Freeze her clothing, all four jacket pockets, belt, jacket collar and sleeves, beige canvas tote and strap, silver watch, and the precise arms and hands. Her right hand grips the left shoulder strap, and the left thumb hooks under the pocket edge with all four fingers resting visibly on the outside. Change only the eyes, brows and mouth. Single 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/marta/weekend/tote/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
   }
 ]
