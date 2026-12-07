@@ -1,0 +1,44 @@
+[
+  {
+    "file": "anton_neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Character reference sheet: waist-up portrait of a man around 45, Ukrainian, slicked-back dark hair greying at the temples, clean-shaven, a navy cashmere sweater over a white collar, a heavy steel watch; POSE: relaxed and expansive, one hand in his trouser pocket, the other hand raised mid-gesture with an open palm as if closing a deal, chin slightly up, an easy salesman's smile; accent colour dark teal. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp",
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07",
+    "note": "Neutral approved by the owner on 2026-12-07; use it as the reference for every Anton emotion."
+  },
+  {
+    "file": "anton_pleased.webp",
+    "prompt": "Edit the attached approved neutral portrait of Anton Shevchuk for Kettlefish. Change only his facial expression to a broad, naturally tooth-showing, satisfied smile and slightly amused eyes, conveying that the deal is closed. Keep his identical face structure, nose, hairline, slicked-back salt-and-pepper hair, chin angle and gaze. Preserve the same outfit exactly: dark navy crew-neck cashmere sweater, white shirt collar and cuffs, dark trousers and belt, same steel watch on his left wrist. Preserve the body angle, his right hand in his trouser pocket at viewer left and his left open palm raised at viewer right at the same height. Keep plain light warm-grey background, same textured painterly rendering, warm light from upper left and cool rim light, exactly the same crop and subject scale, centered vertical 2:3 image. Five fingers on visible hand, anatomically natural. No text, logo, watermark or new objects. Return one portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "anton_worried.webp",
+    "prompt": "Edit the original user-attached small JPG of Anton Shevchuk (neutral face, faint closed-mouth half-smile, open palm at viewer right). That small JPG is the sole identity, pose, and visual reference. If a separate large portrait with a broad toothy smile is included, disregard it. For this WORRIED variant change only his expression and gesturing left forearm and hand. Draw the eyebrows together, tense the lower eyelids slightly, press his lips together, remove the smile. Keep his gaze and head angle. Lower the left open-palm hand naturally to belt height, on viewer right, with a relaxed slight bend in the elbow and the same steel watch still visible on that wrist. Keep his right hand in the right trouser pocket at viewer left, same body posture. Preserve the exact same facial identity, slicked dark greying hair, navy knit crew-neck sweater, white shirt collar and cuffs, dark trousers and belt, warm-grey plain background, painterly texture, warm upper-left key light and cool rim, camera framing and scale of the attached neutral portrait. Natural discreet worry, no new accessories, no text or watermark. One vertical 2:3 portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "anton_angry.webp",
+    "prompt": "Edit the original user-attached small neutral JPG of Anton Shevchuk, in which his mouth is closed in a faint half-smile and his open left palm is raised at viewer right. Use that exact small JPG as the source and identity reference. Disregard other images if present. For the ANGRY emotion change only two things: (1) Set the jaw, tighten the lips, lower the eyebrows and narrow the eyes in restrained anger while retaining the exact same facial structure, chin angle and gaze. (2) Keep the left forearm at approximately the same level and on the same side as in the JPG, but turn that open left palm into a clear accusatory pointing gesture, with just the index finger extending out and slightly diagonally up toward viewer left, the remaining three fingers naturally curled into the palm and thumb resting against them. Only one visible free hand, credible anatomy. Keep the left steel wristwatch and keep his other hand in the trouser pocket at viewer left. Preserve exactly his slicked-back dark hair greying at temples, his navy cashmere crew-neck sweater, white collar and cuffs, dark trousers and belt, body stance, warm upper-left lighting and cool rim light, plain warm-grey background, vertical 2:3 camera framing and crop, subject scale and painterly visual novel rendering. No text, props or watermark. One image.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  }
+]
