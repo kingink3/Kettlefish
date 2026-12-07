@@ -31,5 +31,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_pub_evening.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a cosy Kyiv pub in a vaulted brick cellar: wooden tables, warm lamps, a small stage with a karaoke screen showing abstract shapes, board games on a shelf. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nFrame one continuous brick vault and the central karaoke stage with its screen. The board game boxes have abstract colour artwork with no lettering. No exterior vista.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
