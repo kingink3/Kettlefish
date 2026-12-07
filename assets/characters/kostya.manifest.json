@@ -1,0 +1,43 @@
+[
+  {
+    "file": "assets/characters/kostya_neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Character reference sheet: waist-up portrait of a man in his early 30s, Ukrainian, curly dark-brown hair under a grey beanie, round tortoiseshell glasses, three-day stubble, a worn denim overshirt open over a black tee, a faded festival wristband on one wrist; nothing in his hands; POSE: standing loose and slightly sideways, both thumbs hooked in his jeans pockets, one shoulder lower than the other, head tilted with an easy half-grin; accent colour faded denim blue. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nNo laptop, tablet or folder, no mug, no pencil behind the ear, no crossed arms.\nUse Marta and Dana strictly as references for rendering, palette, brush texture and portrait scale. Create one original character, Kostya Bondar. Both arms hang at his sides, elbows loose, and both thumbs tuck into the front jeans pocket openings, with relaxed empty fingers visible outside. Include just enough of the hips at the bottom to clearly show both hands, the pocket openings and the fabric wristband. The torso between the hands remains open and unobstructed. Keep the expression understated and closed-mouth. Single 1024×1536 vertical portrait.\n\nImage refinement (same portrait):\nEdit the attached portrait of Kostya Bondar. Keep the same early-30s adult man's identity, face, small half-grin, head tilt, beanie, round tortoiseshell glasses, stubble, clothing, faded festival wristband, painterly lighting, and the neutral warm-grey background. Preserve the slightly sideways, asymmetric shoulders, empty hands and uncrossed arms. Correct the hand pose on BOTH hands: in the existing image his long fingers are hidden in the pockets and both thumbs are outside. Swap which digits go in. Put ONLY each thumb inside its front jeans pocket, with the pocket seam visibly occluding the thumb tip. The four longer fingers of EACH hand should be OUTSIDE the pocket, fully visible and relaxed against the front/outside of the upper thighs, their fingertips pointing down. The four long fingers sit on top of the denim fabric and their tips must be visible. A classic thumbs-hitched-in-pockets stance, with the thumbs hidden and the backs of both hands visible. Zoom out the framing very slightly and re-center to leave a small margin above the beanie and ample margin below both hands, keeping a waist-up character card with framing to the upper hips. Neither hand holds anything, no accessories beyond glasses, beanie and festival wristband, no laptop, tablet, folder, mug, pencil, crossed arms, text or logos. Output one 1024×1536 portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp",
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_pleased.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: a genuine small smile, relaxed shoulders.\nShow a subtle but unmistakably genuine lift at the mouth corners and warmth around the eyes, with a relaxed jaw and shoulders.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_worried.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: tense brows, lips pressed together, glancing aside.\nHave his eyes clearly glance to one side, with brows drawing inward and slightly upward, and a visibly compressed mouth.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_angry.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: frowning, jaw set, leaning slightly forward.\nShow a visibly set jaw, lowered sharply contracted brows, a slight frown and focused eyes. Lean forwards only a touch, with his hands staying at the pocket openings.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  }
+]
