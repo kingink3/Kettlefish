@@ -1,0 +1,39 @@
+[
+  {
+    "file": "bg_openspace_day.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a mid-size game studio open-plan floor on a bright day: long desks with dual monitors showing colourful game scenes of boats on a flooded world, plants, a whiteboard full of sticky notes, a big window over a city. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nUse the attached image only as a composition and layout reference; repaint everything in the style described above.\nLandscape 16:9, 1536x864 or larger. No people, no readable text or logos on screens, posters or whiteboard. Render the entire scene with soft painterly shading and soft painted edges, without ink outlines or flat cel shading.\nMatch the rendering and palette of the attached portrait: semi-realistic painterly finish, visible soft brush texture, muted natural colours (olive, warm grey, charcoal, desaturated wood), lower saturation, softer daylight, realistic materials and proportions; avoid the bright, glossy, anime/lo-fi look. Use the other image only for composition.\nThe composition reference is the original flat Style B open-plan office with crisp black ink outlines. The style reference is the portrait of the auburn-haired woman with an olive jacket against a warm grey background. The portrait is for rendering, light and palette only. If earlier painterly renders of the office appear among the attachments, disregard them. Keep saturation restrained throughout, including the game scenes on the monitors. Leave sticky notes and poster surfaces free of legible lettering.\n\nThe view through the windows is Kyiv, Ukraine, seen from a converted factory loft in Podil near the Dnipro: rooftops of 3-5 storey 19th-century buildings with grey-green and rust-coloured tin roofs (no terracotta tiles), linden and chestnut trees (no cypresses), on the hill to the right a baroque church with a turquoise dome and gold trim, green slopes of a city park on the left, the wide Dnipro river and a long bridge in the distance, modern apartment blocks on the far left bank. Keep the interior, furniture, lighting and composition of the attached image exactly; change only what is visible through the windows. No people, no readable text, no logos.",
+    "size": "1671x941",
+    "model": "Codex built-in image generation",
+    "references": [
+      "bg_openspace_day.webp (main)",
+      "bg_cafe_lev.webp",
+      "bg_riverside_evening.webp",
+      "bg_rooftop_night.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "bg_meeting_room.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small glass-walled meeting room inside the same studio, used for daily stand-ups: a round table with laptops and coffee cups, a wall screen showing a sprint board of coloured cards (no readable text), a whiteboard with boxes and arrows, the open-plan floor blurred behind the glass. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\n\nThe view through the windows is Kyiv, Ukraine, seen from a converted factory loft in Podil near the Dnipro: rooftops of 3-5 storey 19th-century buildings with grey-green and rust-coloured tin roofs (no terracotta tiles), linden and chestnut trees (no cypresses), on the hill to the right a baroque church with a turquoise dome and gold trim, green slopes of a city park on the left, the wide Dnipro river and a long bridge in the distance, modern apartment blocks on the far left bank. Keep the interior, furniture, lighting and composition of the attached image exactly; change only what is visible through the windows. No people, no readable text, no logos.",
+    "size": "1664x936",
+    "model": "Codex built-in image generation",
+    "references": [
+      "bg_meeting_room.webp (main)",
+      "bg_openspace_day.webp (Kyiv edit)",
+      "bg_cafe_lev.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "bg_studio_kitchen.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: the game studio's kitchen and coffee corner in the morning: a long counter with an espresso machine, mugs on hooks, a fridge covered in magnets and sticky notes, a framed poster of a rusty salvage boat on a flooded sea (no text), bar stools, plants, soft window light. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\n\nThe view through the windows is Kyiv, Ukraine, seen from a converted factory loft in Podil near the Dnipro: rooftops of 3-5 storey 19th-century buildings with grey-green and rust-coloured tin roofs (no terracotta tiles), linden and chestnut trees (no cypresses), on the hill to the right a baroque church with a turquoise dome and gold trim, green slopes of a city park on the left, the wide Dnipro river and a long bridge in the distance, modern apartment blocks on the far left bank. Keep the interior, furniture, lighting and composition of the attached image exactly; change only what is visible through the windows. No people, no readable text, no logos.",
+    "size": "1664x936",
+    "model": "Codex built-in image generation",
+    "references": [
+      "bg_studio_kitchen.webp (main)",
+      "bg_openspace_day.webp (Kyiv edit)",
+      "bg_cafe_lev.webp"
+    ],
+    "created": "2026-12-07"
+  }
+]
