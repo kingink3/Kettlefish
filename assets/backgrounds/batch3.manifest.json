@@ -87,5 +87,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_station_night.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a railway station platform at night with a long blue-and-yellow sleeper train, platform lamps, luggage trolleys, light snow. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nCentre a recognisable sleeper carriage doorway and part of an empty trolley, with short platform lamps along the vanishing line. Only paint stripes and lit windows on the train, with no markings. Enclosed platform interior under a canopy, with no city view.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
