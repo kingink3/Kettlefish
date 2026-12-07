@@ -112,5 +112,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_cert_lab.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a console certification test room: rows of dev kits and TVs, checklists on clipboards, a red fail lamp, no text. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nCentre the main testing station and its red fail lamp. Show the checklists as simple rows of boxes with no letters or digits, and keep the dev kits unbranded.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars. Give this windowless certification room a spare, methodical layout: two long ranks of identical open test benches recede to the back wall, each with a TV and a discrete unbranded black development kit. Light the primary bench and its clipboard from above. The small red beacon on the primary bench is clearly separated from the screens. Abstract calibration patterns only.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
