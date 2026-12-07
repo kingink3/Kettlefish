@@ -170,5 +170,49 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/cap/neutral.webp",
+    "look": "weekend/cap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Pose: right hand adjusting the back of the cap, left thumb in the front pocket.\nExpression: calm, listening attentively.\nEdit the attached neutral master candidate with the flannel and backwards cap. Preserve the face, right hand on the cap, right and left arms, flannel, T-shirt, headphones, cap, lighting and framing. Fix only his left hand at the lower right of the frame. Put all four of its fingers visibly on the exterior denim, lying naturally downwards, with all four fingertips and knuckles showing. The thumb is the only digit that tucks into the pocket and its tip is hidden under the pocket edge. A thin margin of warm-grey background shows along the farthest left edge of the lifted elbow, with the entire raised arm and both hands in frame. 1024x1536 portrait.",
+    "references": [
+      "assets/characters/ollie_neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/cap/pleased.webp",
+    "look": "weekend/cap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Pose: right hand adjusting the back of the cap, left thumb in the front pocket.\nExpression: a genuine small smile, relaxed.\nUse the attached neutral version of this specific look as the master to edit. Preserve the exact clothes including every hem, cuff and collar, skin and hair, all accessories, pose and hands, framing, lighting, and background. Only edit the expression using brows, eyes and mouth.\nAdd a small genuine closed-mouth smile and relaxed eyes. Keep the exact flannel pattern, teal crew-neck, cap strap and neck headphones, right fingers on cap strap and left thumb inside his pocket with four fingers hanging outside in the precise original placement.\nSingle 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/ollie/weekend/cap/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/cap/worried.webp",
+    "look": "weekend/cap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Pose: right hand adjusting the back of the cap, left thumb in the front pocket.\nExpression: tense brows, lips pressed together, glancing aside.\nUse the attached neutral version of this specific look as the master to edit. Preserve the exact clothes including every hem, cuff and collar, skin and hair, all accessories, pose and hands, framing, lighting, and background. Only edit the expression using brows, eyes and mouth.\nUse the neutral master, the portrait with closed level lips and four left fingers outside his front jeans pocket. Raise the inner brows, press the lips and move his pupils slightly to viewer right. Maintain both hands, cap, headphones, the brown and grey plaid and the original teal crew-neck unchanged.\nSingle 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/ollie/weekend/cap/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/cap/angry.webp",
+    "look": "weekend/cap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Pose: right hand adjusting the back of the cap, left thumb in the front pocket.\nExpression: frowning, jaw set.\nUse the attached neutral version of this specific look as the master to edit. Preserve the exact clothes including every hem, cuff and collar, skin and hair, all accessories, pose and hands, framing, lighting, and background. Only edit the expression using brows, eyes and mouth.\nUse only the earliest reference, the neutral cap portrait. The right fingers touch the cap strap. The anatomy of the left hand is a hard constraint: four long fingers resting outside, thumb facing inward with the tip completely obscured by the overlapping denim rim, so there is no visible thumbnail. Keep the hand precisely like this neutral master. Keep the head orientation and all clothing exact. Make his expression a clear angry squint with lowered eyebrows and tense jaw.\nSingle 1024x1536 portrait.",
+    "references": [
+      "assets/characters/variants/ollie/weekend/cap/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-07"
   }
 ]
