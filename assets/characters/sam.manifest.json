@@ -1,7 +1,7 @@
 [
   {
     "file": "sam_neutral.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest — a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nCreate one new portrait of Sam. Both attached images are style anchors only: use the portrait for brushwork, character rendering and light, and the office for muted palette and soft daylight. Keep Sam alone on the specified plain background. Both thumbs clearly hook under the respective backpack straps near the chest, with anatomically natural hands fully visible, and the colorful chest badge reads as an illustrated game-conference pass with a pixel-art controller and geometric stripes only. Output a single 1024×1536 PNG portrait.",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest - a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nCreate one new portrait of Sam. Both attached images are style anchors only: use the portrait for brushwork, character rendering and light, and the office for muted palette and soft daylight. Keep Sam alone on the specified plain background. Both thumbs clearly hook under the respective backpack straps near the chest, with anatomically natural hands fully visible, and the colorful chest badge reads as an illustrated game-conference pass with a pixel-art controller and geometric stripes only. Output a single 1024×1536 PNG portrait.",
     "size": "1024x1536",
     "model": "image_gen",
     "references": [
@@ -12,7 +12,7 @@
   },
   {
     "file": "sam_pleased.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest — a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Make this expression distinct from the baseline nervous smirk: both corners of the mouth lift gently and symmetrically, the lips part just enough to show a sliver of the upper teeth, cheeks lift, eyes crinkle slightly with genuine warmth, and the forehead relaxes. Keep it a small smile.",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest - a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Make this expression distinct from the baseline nervous smirk: both corners of the mouth lift gently and symmetrically, the lips part just enough to show a sliver of the upper teeth, cheeks lift, eyes crinkle slightly with genuine warmth, and the forehead relaxes. Keep it a small smile.",
     "size": "1024x1536",
     "model": "image_gen",
     "references": [
@@ -24,7 +24,7 @@
   },
   {
     "file": "sam_worried.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest — a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Show mild but unmistakable worry. The inner brows rise and pull together, lips become fully closed and gently compressed, and both pupils glance off to Sam's right (viewer left), with nearly unchanged head position. Remove the baseline smile.",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest - a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Show mild but unmistakable worry. The inner brows rise and pull together, lips become fully closed and gently compressed, and both pupils glance off to Sam's right (viewer left), with nearly unchanged head position. Remove the baseline smile.",
     "size": "1024x1536",
     "model": "image_gen",
     "references": [
@@ -36,7 +36,7 @@
   },
   {
     "file": "sam_angry.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest — a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Make the anger unmistakable but restrained: deeply drawn-down brows, narrowed eyes looking directly forward, a set jaw and a closed, firm frown. A slight forward inclination can come from the head and neck while the shoulders, two hands, backpack, badge and background stay aligned to the base image.",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nCharacter description for identity continuity: a young man about 23, Nigerian-British, short twists, round friendly face, slightly nervous smile, oversized mustard-yellow sweatshirt with rolled sleeves, a black backpack worn on both shoulders with his thumbs hooked under the straps (nothing in his hands, no controller or gadget), a lanyard with a colourful game-conference badge on his chest - a bold pixel-art game-controller emblem and bright geometric stripes, no readable text or real logos; accent colour mustard yellow; eager, wants to look like he has everything under control\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral portrait of Sam Okoro (the young man in the mustard sweatshirt with both hands on his backpack straps). It is the sole identity and composition reference. If other images are attached they are style-only anchors. Keep his exact facial structure, skin tone, twist placement and silhouette, both hand grips and finger positions, the same two black straps, sweatshirt folds and color, identical lanyard and illustrated convention badge, lighting, framing, and the locally uniform warm-grey background. Apply the specified expression with minimal movement. The pixel controller is a flat graphic printed on the badge. No letters, objects in hands, other people, or real logos. The result is one 1024×1536 portrait. Make the anger unmistakable but restrained: deeply drawn-down brows, narrowed eyes looking directly forward, a set jaw and a closed, firm frown. A slight forward inclination can come from the head and neck while the shoulders, two hands, backpack, badge and background stay aligned to the base image.",
     "size": "1024x1536",
     "model": "image_gen",
     "references": [
@@ -45,5 +45,146 @@
       "assets/judgement-novel/characters/sam_neutral.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "variants/sam/default/asleep/neutral.webp",
+    "look": "default/asleep",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: the base office outfit (mustard sweater, game-pad lanyard). Pose: head resting on his folded arms on the edge of a desk at the bottom of the frame, eyes closed. Emotions are sleeping faces: neutral calm, pleased slight smile, worried small frown, angry scrunched. Expression: calm sleeping face. Use sam_neutral.webp as identity reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/default/asleep/pleased.webp",
+    "look": "default/asleep",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: the base office outfit (mustard sweater, game-pad lanyard). Pose: head resting on his folded arms on the edge of a desk at the bottom of the frame, eyes closed. Emotions are sleeping faces: neutral calm, pleased slight smile, worried small frown, angry scrunched. Expression: slight sleeping smile. Edit the default/asleep neutral look master. Identical clothes, accessories, two arms and hands, pose, desk, framing, light and background. Change only facial features.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/default/asleep/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/default/asleep/worried.webp",
+    "look": "default/asleep",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: the base office outfit (mustard sweater, game-pad lanyard). Pose: head resting on his folded arms on the edge of a desk at the bottom of the frame, eyes closed. Emotions are sleeping faces: neutral calm, pleased slight smile, worried small frown, angry scrunched. Expression: small sleeping frown. Edit the default/asleep neutral look master. Identical clothes, accessories, two arms and hands, pose, desk, framing, light and background. Change only facial features.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/default/asleep/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/default/asleep/angry.webp",
+    "look": "default/asleep",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: the base office outfit (mustard sweater, game-pad lanyard). Pose: head resting on his folded arms on the edge of a desk at the bottom of the frame, eyes closed. Emotions are sleeping faces: neutral calm, pleased slight smile, worried small frown, angry scrunched. Expression: scrunched angry sleeping face. Edit the default/asleep neutral look master. Identical clothes, accessories, two arms and hands, pose, desk, framing, light and background. Change only facial features.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/default/asleep/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/evening/shy/neutral.webp",
+    "look": "evening/shy",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard knit polo with short sleeves, dark jeans; no lanyard, no backpack. Pose: both hands in his front pockets, shoulders slightly raised. Expression: calm, listening attentively. Use sam_neutral.webp as identity reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/evening/shy/pleased.webp",
+    "look": "evening/shy",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard knit polo with short sleeves, dark jeans; no lanyard, no backpack. Pose: both hands in his front pockets, shoulders slightly raised. Expression: a genuine small smile, relaxed. Edit evening/shy neutral master. Identical clothes, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/evening/shy/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/evening/shy/worried.webp",
+    "look": "evening/shy",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard knit polo with short sleeves, dark jeans; no lanyard, no backpack. Pose: both hands in his front pockets, shoulders slightly raised. Expression: tense brows, lips pressed together, glancing aside. Edit evening/shy neutral master. Identical clothes, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/evening/shy/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/evening/shy/angry.webp",
+    "look": "evening/shy",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard knit polo with short sleeves, dark jeans; no lanyard, no backpack. Pose: both hands in his front pockets, shoulders slightly raised. Expression: frowning, jaw set. Edit evening/shy neutral master. Identical clothes, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/evening/shy/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/weekend/gaming/neutral.webp",
+    "look": "weekend/gaming",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard hoodie, hood down; no lanyard, no backpack. Pose: holds a game controller in both hands at waist height, thumbs on the sticks. Expression: calm, listening attentively. Use sam_neutral.webp as identity reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/weekend/gaming/pleased.webp",
+    "look": "weekend/gaming",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard hoodie, hood down; no lanyard, no backpack. Pose: holds a game controller in both hands at waist height, thumbs on the sticks. Expression: a genuine small smile, relaxed. Edit weekend/gaming neutral master. Identical hoodie, controller, two hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/weekend/gaming/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/weekend/gaming/worried.webp",
+    "look": "weekend/gaming",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard hoodie, hood down; no lanyard, no backpack. Pose: holds a game controller in both hands at waist height, thumbs on the sticks. Expression: tense brows, lips pressed together, glancing aside. Edit weekend/gaming neutral master. Identical hoodie, controller, two hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/weekend/gaming/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/sam/weekend/gaming/angry.webp",
+    "look": "weekend/gaming",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: mustard hoodie, hood down; no lanyard, no backpack. Pose: holds a game controller in both hands at waist height, thumbs on the sticks. Expression: frowning, jaw set. Edit weekend/gaming neutral master. Identical hoodie, controller, two hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "sam_neutral.webp",
+      "variants/sam/weekend/gaming/neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]

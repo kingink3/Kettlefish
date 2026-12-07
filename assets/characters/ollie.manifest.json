@@ -1,131 +1,43 @@
 [
   {
-    "file": "assets/judgement-novel/characters/dana_neutral.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nMake a wardrobe-only edit to this exact portrait of Dana Petrenko. Replace the gray hooded sweatshirt under the burgundy blazer with a simple muted dove-gray button-front woven shirt. The shirt has a soft pointed collar with the top button open, a narrow button placket, and plain button cuffs. The shirt hangs naturally untucked over her trouser waistband; show its loose straight hem in front, below the waistband. The belt buckle and waistband should be covered by the shirt. Remove the hood and drawstrings and replace the ribbed knit cuffs with the shirt's matching woven cuffs. Use a matte fabric and the same subdued gray value as the reference.\nPreserve Dana's exact face, freckles, eyes, approved honey-blonde color and high ponytail, gold hoops, burgundy blazer, head angle and confident expression. Keep the exact new pose: torso in a slight three-quarter turn, chin raised, one hand inside the lower blazer pocket, the same stickered closed laptop held vertically under the other arm at her side. Keep the laptop, three stickers, hands, pants below the shirt, crop, camera and warm-gray background fixed. Match the lighting, understated paint texture and Style A rendering. One portrait, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "file": "ollie_neutral.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nCharacter reference sheet: waist-up portrait of a lanky man in his early 30s, Northern European, messy sandy-blond hair, light stubble, tired but amused eyes, faded black band-style tee with an abstract wave pattern (no text) under an unzipped teal hoodie, big over-ear headphones around his neck, a mug of coffee; accent colour teal; brilliant, blunt, ignores process. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nMatch the rendering, palette and brush texture of the attached style reference.\nUse the attached Marta portrait solely for the semi-realistic rendering, soft brush texture, soft daylight, and muted low-saturation warm-grey palette. Depict only Ollie, with his own face and features. Single portrait, waist-up, 1024 × 1536 pixels, no extra people, lettering, marks or logos on the mug, headphones or clothing. The faded tee graphic is an abstract wave only.",
     "size": "1024x1536",
-    "model": "image_gen (Codex built-in)",
+    "model": "Codex built-in (image_gen)",
     "references": [
-      "https://github.com/kingink3/Lab/blob/8eb0f4514933cbfae8aed9c4a85acae40de3c339/assets/judgement-novel/characters/dana_neutral.png"
+      "assets/judgement-novel/characters/marta_neutral.png"
     ],
     "created": "2026-12-06"
   },
   {
-    "file": "assets/judgement-novel/characters/dana_pleased.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Give her a genuine small closed-mouth smile with lifted cheeks, lightly raised mouth corners, and a soft, pleased look directed at the viewer.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "file": "ollie_pleased.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
     "size": "1024x1536",
-    "model": "image_gen (Codex built-in)",
+    "model": "Codex built-in (image_gen)",
     "references": [
-      "assets/judgement-novel/characters/dana_neutral.png"
+      "assets/judgement-novel/characters/ollie_neutral.png"
     ],
     "created": "2026-12-06"
   },
   {
-    "file": "assets/judgement-novel/characters/dana_worried.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Show restrained concern: draw the inner eyebrows up and closer together, press the lips lightly, and move both pupils slightly toward screen right while her head remains fixed. Make her look concerned, with no smile or scowl.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "file": "ollie_worried.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
     "size": "1024x1536",
-    "model": "image_gen (Codex built-in)",
+    "model": "Codex built-in (image_gen)",
     "references": [
-      "assets/judgement-novel/characters/dana_neutral.png"
+      "assets/judgement-novel/characters/ollie_neutral.png"
     ],
     "created": "2026-12-06"
   },
   {
-    "file": "assets/judgement-novel/characters/dana_angry.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nEdit the attached neutral portrait of Dana Petrenko as the identity, pose, and style reference. Change only her expression in the face area. Give her controlled, visible anger: lower the inner eyebrows into a firm V, tighten the lower eyelids, set the jaw subtly, and press the lips into a flat frown while maintaining direct eye contact. Keep chin position and head tilt exactly as in the reference.\nKeep her head position, chin angle, freckles, face shape, eye color, light, gold hoop earrings, approved honey-blonde ponytail, and loose strands precisely aligned to the reference. Match everything below the chin: same burgundy blazer, same untucked gray button-front shirt with collar and cuffs, same three-quarter body angle with open shoulders, one hand in her blazer pocket, the closed stickered laptop below the chest held vertically under the other arm at her side. Keep the warm-gray backdrop, the waist-up framing, palette and painterly finish. One woman, no text, logos or watermarks. Output a 1024 by 1536 PNG.",
+    "file": "ollie_angry.png",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nSame character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nMatch the rendering, palette and brush texture of the attached style reference.\nEdit the attached neutral Ollie Brandt portrait. Use it as the sole identity, composition and style reference. Keep the sandy-blond hair, light stubble, muted teal hoodie, faded black tee with its exact abstract wave, headphones, coffee mug, hands, warm-grey background, lighting and 1024 × 1536 canvas aligned with the reference. Keep the same head and shoulder placement within the frame; express the emotion through restrained facial changes. One person, no readable text, logo or watermark.",
     "size": "1024x1536",
-    "model": "image_gen (Codex built-in)",
+    "model": "Codex built-in (image_gen)",
     "references": [
-      "assets/judgement-novel/characters/dana_neutral.png"
+      "assets/judgement-novel/characters/ollie_neutral.png"
     ],
     "created": "2026-12-06"
-  },
-  {
-    "file": "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp",
-    "look": "evening/hands_on_hips",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: fitted black knee-length dress with a square neckline; cropped burgundy leather biker jacket, zip open; thin gold hoops. Pose: both hands on her hips, weight on one leg, chin slightly up.\nExpression: calm, listening attentively.\nUse the supplied Dana office portrait as the identity and rendering reference. Preserve her honey-blonde braided high ponytail, facial features and age. Render the exact requested outfit and pose. Omit her office shirt, blazer and laptop. Give the cropped burgundy jacket subtle leather texture and a biker zipper, visibly open over the black dress and its square neckline. Both hands are on her actual hips, thumbs behind, fingers visible in front or at her sides. Give a little space below the hips to keep both hands comfortably within the frame. No additional props or adornments. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/dana_neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/evening/hands_on_hips/pleased.webp",
-    "look": "evening/hands_on_hips",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: fitted black knee-length dress with a square neckline; cropped burgundy leather biker jacket, zip open; thin gold hoops. Pose: both hands on her hips, weight on one leg, chin slightly up.\nExpression: a genuine small smile, relaxed.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. The burgundy leather biker jacket, its zipper and gold snaps, square neckline of the black dress, hands on hips and gold hoops are fixed. Keep the head angle and gaze from the neutral. A distinct gentle closed-mouth smile and slightly raised cheeks. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/evening/hands_on_hips/worried.webp",
-    "look": "evening/hands_on_hips",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: fitted black knee-length dress with a square neckline; cropped burgundy leather biker jacket, zip open; thin gold hoops. Pose: both hands on her hips, weight on one leg, chin slightly up.\nExpression: tense brows, lips pressed together, glancing aside.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. Use the neutral version with the closed, level lips as the master. In the face alone lift the inner brows, press the lips together and shift her eyes toward screen right. Retain the raised chin and locked hands. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/evening/hands_on_hips/angry.webp",
-    "look": "evening/hands_on_hips",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: fitted black knee-length dress with a square neckline; cropped burgundy leather biker jacket, zip open; thin gold hoops. Pose: both hands on her hips, weight on one leg, chin slightly up.\nExpression: frowning, jaw set.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. Use the neutral version with relaxed brows as the master. Make the eyes look straight ahead under deliberately lowered brows, with mouth corners faintly down and jaw tightened. Keep the chin raised and both original hands planted on her hips. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/weekend/stretch/neutral.webp",
-    "look": "weekend/stretch",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Pose: pulls her right arm across her chest with her left hand, stretching after a run.\nExpression: calm, listening attentively.\nUse the supplied Dana office portrait as the identity and rendering reference. Preserve her honey-blonde braided high ponytail, facial features and age. Render the exact requested outfit and pose. Omit her office shirt, blazer and laptop. Use the office portrait with the laptop only for identity. Show a matte burgundy lightweight nylon running windbreaker with a single straight center zipper up to mid-chest, long elastic cuffs, the folded hood behind the neck, and no lapels. Black athletic leggings at the waist. Her anatomical right arm starts at the shoulder on viewer left and extends diagonally across her chest toward viewer right. Her left arm folds up from the elbow on viewer right and her left hand firmly draws the extended right arm inward at the triceps above the right elbow. Her right hand and all fingers are visible beyond the left forearm. Black running watch on the left wrist. Keep both elbows and hands fully in the frame. No earrings, bag or extra props. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/dana_neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/weekend/stretch/pleased.webp",
-    "look": "weekend/stretch",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Pose: pulls her right arm across her chest with her left hand, stretching after a run.\nExpression: a genuine small smile, relaxed.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. Anchor the whole neutral reference as an unchanged plate, including the burgundy hood and exact center zipper height, collar opening, elastic cuffs, black watch, both hands and the precise right-arm stretch. Only soften the eyes and raise the corners of the closed lips into a genuine small smile. Keep her original gaze. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/weekend/stretch/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/weekend/stretch/worried.webp",
-    "look": "weekend/stretch",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Pose: pulls her right arm across her chest with her left hand, stretching after a run.\nExpression: tense brows, lips pressed together, glancing aside.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. Use the neutral portrait in the running windbreaker with level lips, not the smiling portrait. Pull the inner eyebrows up, close and lightly press the lips, and move only the pupils slightly toward viewer right. Freeze the windbreaker's exact burgundy fabric, hood and its center zipper at its current height. Freeze the black leggings, running watch and both precisely positioned hands. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/weekend/stretch/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
-  },
-  {
-    "file": "assets/characters/variants/dana/weekend/stretch/angry.webp",
-    "look": "weekend/stretch",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Pose: pulls her right arm across her chest with her left hand, stretching after a run.\nExpression: frowning, jaw set.\nUse the neutral master of this exact Dana outfit as the only editing source. Keep the clothes, every seam, hem, collar, cuff, accessory, pose, hands, lighting, framing and background unchanged. Change just the eyebrows, eyes and mouth. The neutral source has a direct gaze and relaxed, straight lips. Only modify the brow line, lips and jaw tension to make a direct, tightly controlled scowl. Match the neutral pose exactly including both wrists, the round black running watch, burgundy windbreaker's material, cuffs, hood and zipper, and black leggings. Single 1024x1536 portrait.",
-    "references": [
-      "assets/characters/variants/dana/weekend/stretch/neutral.webp"
-    ],
-    "size": "1024x1536",
-    "model": "Codex built-in (image_gen)",
-    "created": "2026-12-07"
   },
   {
     "file": "assets/characters/variants/ollie/evening/explaining/neutral.webp",

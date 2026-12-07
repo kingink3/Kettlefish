@@ -42,5 +42,99 @@
       "assets/judgement-novel/characters/viktor_neutral.png"
     ],
     "created": "2026-12-06T11:51:10+02:00"
+  },
+  {
+    "file": "variants/viktor/evening/leaning_in/neutral.webp",
+    "look": "evening/leaning_in",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy blazer over a white open-collar shirt, no tie; steel watch. Pose: both fists on the edge of a dark table at the bottom of the frame, leaning forward. Expression: calm, listening attentively. Use viktor_neutral.webp as identity reference. Empty blazer chest pocket.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/evening/leaning_in/pleased.webp",
+    "look": "evening/leaning_in",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy blazer over a white open-collar shirt, no tie; steel watch. Pose: both fists on the edge of a dark table at the bottom of the frame, leaning forward. Expression: a genuine small smile, relaxed. Edit evening/leaning_in neutral master. Identical blazer with empty chest pocket, white shirt, watch, fists, pose, table, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/evening/leaning_in/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/evening/leaning_in/worried.webp",
+    "look": "evening/leaning_in",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy blazer over a white open-collar shirt, no tie; steel watch. Pose: both fists on the edge of a dark table at the bottom of the frame, leaning forward. Expression: tense brows, lips pressed together, glancing aside. Edit evening/leaning_in neutral master. Identical blazer with empty chest pocket, white shirt, watch, fists, pose, table, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/evening/leaning_in/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/evening/leaning_in/angry.webp",
+    "look": "evening/leaning_in",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy blazer over a white open-collar shirt, no tie; steel watch. Pose: both fists on the edge of a dark table at the bottom of the frame, leaning forward. Expression: openly furious, frowning, jaw set. Edit evening/leaning_in neutral master. Identical blazer with empty chest pocket, white shirt, watch, fists, pose, table, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/evening/leaning_in/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/weekend/on_phone/neutral.webp",
+    "look": "weekend/on_phone",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - \"wait\". Expression: calm, listening attentively. Use viktor_neutral.webp as identity reference. Dark zipper pulls matching fleece.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/weekend/on_phone/pleased.webp",
+    "look": "weekend/on_phone",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - \"wait\". Expression: a genuine small smile, relaxed. Edit weekend/on_phone neutral master. Identical navy cap, fleece with dark zippers, phone, steel watch, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/weekend/on_phone/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/weekend/on_phone/worried.webp",
+    "look": "weekend/on_phone",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - \"wait\". Expression: tense brows, lips pressed together, glancing aside. Edit weekend/on_phone neutral master. Identical navy cap, fleece with dark zippers, phone, steel watch, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/weekend/on_phone/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/viktor/weekend/on_phone/angry.webp",
+    "look": "weekend/on_phone",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - \"wait\". Expression: openly furious, frowning, jaw set. Edit weekend/on_phone neutral master. Identical navy cap, fleece with dark zippers, phone, steel watch, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "viktor_neutral.webp",
+      "variants/viktor/weekend/on_phone/neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
