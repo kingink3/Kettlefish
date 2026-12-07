@@ -30,5 +30,15 @@
       "assets/characters/anton_neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "anton_angry.webp",
+    "prompt": "Edit the original user-attached small neutral JPG of Anton Shevchuk, in which his mouth is closed in a faint half-smile and his open left palm is raised at viewer right. Use that exact small JPG as the source and identity reference. Disregard other images if present. For the ANGRY emotion change only two things: (1) Set the jaw, tighten the lips, lower the eyebrows and narrow the eyes in restrained anger while retaining the exact same facial structure, chin angle and gaze. (2) Keep the left forearm at approximately the same level and on the same side as in the JPG, but turn that open left palm into a clear accusatory pointing gesture, with just the index finger extending out and slightly diagonally up toward viewer left, the remaining three fingers naturally curled into the palm and thumb resting against them. Only one visible free hand, credible anatomy. Keep the left steel wristwatch and keep his other hand in the trouser pocket at viewer left. Preserve exactly his slicked-back dark hair greying at temples, his navy cashmere crew-neck sweater, white collar and cuffs, dark trousers and belt, body stance, warm upper-left lighting and cool rim light, plain warm-grey background, vertical 2:3 camera framing and crop, subject scale and painterly visual novel rendering. No text, props or watermark. One image.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
