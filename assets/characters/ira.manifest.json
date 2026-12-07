@@ -1,0 +1,43 @@
+[
+  {
+    "file": "assets/characters/ira_neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Character reference sheet: waist-up portrait of a woman about 25, Ukrainian, short practical black bob, small silver nose stud, alert dark eyes, oversized dark-green fleece over a striped long-sleeve; nothing held against her chest; POSE: both hands gripping the shoulder straps of a small backpack, shoulders slightly raised, weight on her back foot, eyes looking up at someone taller, as if about to ask a question she rehearsed; accent colour forest green. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.\nUse the two attached portraits only as style references for the painterly rendering, framing, warm-grey background, and light. Create one portrait of Ira Melnyk, with her own face, clothes and exact specified pose. Each hand grips its corresponding backpack strap, with both elbows uncrossed. Keep the striped long-sleeve visible at the cuffs and under the fleece collar. Her gaze lifts slightly toward someone just off-camera. Output 1024x1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp",
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/ira_pleased.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nEdit the approved neutral portrait of Ira Melnyk. Preserve her exact face and age, short practical black bob, silver nose stud and small earrings, dark eyes, forest-green fleece and striped sleeves, two backpack straps and both hands gripping them. Preserve the waist-up crop, warm-grey backdrop, warm key light and cool rim light. Change only the expression and gently relax the shoulders. Keep her gaze slightly up toward the same person. One portrait at 1024x1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/ira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/ira_worried.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: tense brows, lips pressed together, glancing aside.\nUse the approved neutral portrait of Ira Melnyk as the source image: she is looking a little upward with her lips neutral, both hands gripping the backpack straps. If a smiling variant is also visible, use the non-smiling neutral as the source. Preserve her exact face and age, short practical black bob, silver nose stud and small earrings, dark eyes, forest-green fleece and striped sleeves, two backpack straps and both hands gripping them. Keep the waist-up crop, warm-grey backdrop, warm key light and cool rim light. The expression is quietly worried, brows slightly knit and gaze off to the side. One portrait at 1024x1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/ira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/ira_angry.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: frowning, jaw set, leaning slightly forward.\nEdit the approved neutral portrait of Ira Melnyk as the source: she is looking a little upward with her lips neutral, both hands gripping the backpack straps. Use the neutral source if other expressions are visible. Preserve her exact face and age, short practical black bob, silver nose stud and small earrings, dark eyes, forest-green fleece and striped sleeves, two backpack straps and both hands gripping them. Preserve the waist-up crop, warm-grey backdrop, warm key light and cool rim light. Her chin dips slightly, she fixes a direct, steady look, frowns in controlled anger and leans her torso slightly forward. Lips closed and jaw set. One portrait at 1024x1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/ira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  }
+]
