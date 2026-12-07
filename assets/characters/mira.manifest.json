@@ -1,0 +1,43 @@
+[
+  {
+    "file": "assets/characters/mira_neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Character reference sheet: waist-up portrait of a woman in her early 50s, Polish, cropped silver hair, bold red-framed glasses, black turtleneck, a canvas tote bag with game boxes hanging from one shoulder; POSE: one hand lowering her red glasses to look over them at the viewer, the other hand on the tote strap, a sceptical raised eyebrow; accent colour red. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head. Create exactly one portrait of Mira Kaplan, an indie publisher. Use attached Marta and Dana only for brushwork, rendering, plain background and lighting. Mira's hands remain clearly separate, one holding the rim at one side of the lowered glasses, one gripping the strap on the opposite shoulder. Show the canvas tote opening and the unlettered game boxes within at the edge of the frame. No crossed arms, tablet, laptop, notebook, folder, mug or pencil. Output 1024x1536.\nMira wears ONLY the black turtleneck, fully visible across her arms and shoulders with no jacket, blazer, coat or other outer layer. The glasses are the only red accent. No watch or earrings. Keep the cropped silver haircut, lowered glasses, tote and two-handed pose as specified.\nOwner correction for the bag: replace the doubled handles with a plain canvas shoulder tote with exactly ONE wide flat canvas shoulder strap and no short handles. The sole strap passes over Mira's shoulder, with its near end sewn flat to the middle of the visible front panel just below the upper seam and its opposite end sewn to the back panel, behind the bag and naturally occluded from this angle. Show exactly one straight strap segment between her hand and the tote, no split or overlapping loose pieces, no curled loops, no metal hardware. Keep the tote large enough for the game boxes and its upper seam and strap join in frame.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/marta_neutral.webp",
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/mira_pleased.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Edit the attached approved neutral portrait of Mira Kaplan. Preserve her face and age, cropped silver hair, red glasses lowered on her nose, black turtleneck, dark trousers, framing, and plain warm-grey background. Preserve the distinct hand placement: one hand pinches the glasses at the outer corner to look over them, the other grips one single broad canvas shoulder strap sewn to the tote with a visible rectangular seam. Keep the tote and game boxes, no extra straps, accessories, garments or props. Keep 1024x1536 framing. Expression: a genuine small closed-mouth smile, relaxed shoulders.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/mira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/mira_worried.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Edit the attached approved neutral portrait of Mira Kaplan. Preserve her face and age, cropped silver hair, red glasses lowered on her nose, black turtleneck, dark trousers, framing, and plain warm-grey background. Preserve the distinct hand placement: one hand pinches the glasses at the outer corner to look over them, the other grips one single broad canvas shoulder strap sewn to the tote with a visible rectangular seam. Keep the tote and game boxes, no extra straps, accessories, garments or props. Keep 1024x1536 framing. Expression: tense brows, lips pressed together, glancing aside gently while still looking over the glasses.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/mira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/mira_angry.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Edit the attached approved neutral portrait of Mira Kaplan. Preserve her face and age, cropped silver hair, red glasses lowered on her nose, black turtleneck, dark trousers, framing, and plain warm-grey background. Preserve the distinct hand placement: one hand pinches the glasses at the outer corner to look over them, the other grips one single broad canvas shoulder strap sewn to the tote with a visible rectangular seam. Keep the tote and game boxes, no extra straps, accessories, garments or props. Keep 1024x1536 framing. Expression: frowning, jaw set, leaning slightly forward while still looking over the glasses.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/mira_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  }
+]
