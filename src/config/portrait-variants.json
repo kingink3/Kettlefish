@@ -2,5 +2,9 @@
   "assets/characters/variants/sam/default/asleep/angry.webp",
   "assets/characters/variants/sam/default/asleep/neutral.webp",
   "assets/characters/variants/sam/default/asleep/pleased.webp",
-  "assets/characters/variants/sam/default/asleep/worried.webp"
+  "assets/characters/variants/sam/default/asleep/worried.webp",
+  "assets/characters/variants/sam/evening/shy/angry.webp",
+  "assets/characters/variants/sam/evening/shy/neutral.webp",
+  "assets/characters/variants/sam/evening/shy/pleased.webp",
+  "assets/characters/variants/sam/evening/shy/worried.webp"
 ]
