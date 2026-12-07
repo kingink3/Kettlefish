@@ -104,5 +104,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_investor_office.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a sleek investor's office: dark wood, a glass desk, a view over a modern business district, an expensive model sailboat on a shelf. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nCentre the glass desk and bring the shelf with the distinctive model sailboat close to the centre. Use soft warm reflections in the dark wood, with cool grey dusk over the city's office towers.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars. Use an original corporate office layout with flush walnut panelling, a thin clear glass desk, an elegant leather chair, and one warm illuminated niche displaying the fine-scale sailboat model slightly above the desk. The city vista consists of cool modern business towers. Apply the reference style to the new layout.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
