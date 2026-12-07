@@ -49,7 +49,7 @@ I heard that. # speaker: Dana
 = teo_request
 # bg: openspace_day
 # show: teo pleased right
-After the stand-up a man in a bright jacket slides into the chair next to yours.
+After the stand-up a man in a sky-blue linen shirt, phone in hand, slides into the chair next to yours.
 Hey, new analyst! Teo Marin, marketing and community. Welcome aboard. # speaker: Teo
 Small thing - could you pull how players feel about the new fishing update? Reddit, Discord, reviews. No rush. Whenever. # speaker: Teo
 He's gone before you can ask anything else, already filming a short video for the community channel by the window.
