@@ -446,6 +446,4 @@ To the second chapter, then. And to the next one, where the problems are bigger 
 # hide: all
 # chapter_end: 2
 Your first team has survived its first event. So have you.
-# title: Chapter 3 - coming soon
-Thank you for playing the first two chapters of Kettlefish.
--> END
+-> chapter3
