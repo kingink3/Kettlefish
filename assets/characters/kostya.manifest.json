@@ -9,5 +9,35 @@
       "assets/characters/dana_neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_pleased.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: a genuine small smile, relaxed shoulders.\nShow a subtle but unmistakably genuine lift at the mouth corners and warmth around the eyes, with a relaxed jaw and shoulders.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_worried.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: tense brows, lips pressed together, glancing aside.\nHave his eyes clearly glance to one side, with brows drawing inward and slightly upward, and a visibly compressed mouth.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/kostya_angry.webp",
+    "prompt": "Edit the approved neutral portrait of Kostya Bondar attached as the sole visual reference. Render a single 1024×1536 Kettlefish visual novel portrait of this exact same early-30s man. Preserve character identity and face geometry, dark brown curls, grey beanie, round tortoiseshell glasses, three-day stubble, worn faded blue denim overshirt, black tee, jeans, belt, fabric festival wristband, light warm-grey background, light direction and colors, semi-realistic painterly rendering, and card composition with the same amount of space over the beanie. Preserve the asymmetry of his slightly sideways stance, with both thumbs tucked inside the front jeans pockets and the four long fingers of each hand resting visibly outside on the denim. Hands are empty and arms uncrossed. Keep the exact zoom and framing; the expression and its small related head/shoulder gesture are the only changes. No props, text, logos, or watermark.\nExpression: frowning, jaw set, leaning slightly forward.\nShow a visibly set jaw, lowered sharply contracted brows, a slight frown and focused eyes. Lean forwards only a touch, with his hands staying at the pocket openings.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/kostya_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
