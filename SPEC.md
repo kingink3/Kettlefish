@@ -7,7 +7,7 @@ Game language: **English**. Story bible and cases: claude.ai Project «Lab» (`i
 
 ## 1. What we are building
 
-A browser visual novel (also opened as a Telegram Mini App) about a career in the game studio **Kettlefish**. The player starts as a junior data analyst on the live-ops team and grows into a **management** or an **engineering** career. Choices change skills, standing with factions, wellbeing (energy, burnout, motivation) and relationships, including optional romance. After each episode the mentor **Lev** reviews the decision.
+A browser visual novel (also opened as a Telegram Mini App) about a career in the game studio **Kettlefish**. The player starts as a junior data analyst on the live-ops team and grows into a **management** or an **engineering** career. Choices change skills, standing with factions, wellbeing (energy, burnout, motivation) and relationships, including romance. After each episode the mentor **Lev** reviews the decision.
 
 v1 = the engine plus one demo scene. The first content for testers - **Prologue + Chapter 1** (~30-40 min, ending in the track choice) - is written separately in Ink by Claude and dropped into `story/`.
 
@@ -17,7 +17,7 @@ v1 = the engine plus one demo scene. The first content for testers - **Prologue 
 - Career tracks after Chapter 1: **Management** (team lead → head of department → director) and **Engineering** (senior → tech lead → staff/principal → CTO). Shared events are played from the role of your track.
 - Wellbeing: **energy + burnout + motivation** (§4.3).
 - Social life matters: evening/weekend choices (study vs rest vs pub/karaoke with someone) unlock later events inside the chapter.
-- **Romance** is optional and adult. Relationships inside a team or across the hierarchy are **not** a problem in this world (owner decision 2026-12-06): no disclosure or conflict-of-interest dilemmas. Intimate scenes stop at the door: a drink inside is fine, then the scene ends; the build-up may be tasteful and lightly suggestive; nothing explicit.
+- **Romance** is part of the game (not an option - owner decision 2026-12-07) and adult. Relationships inside a team or across the hierarchy are **not** a problem in this world (owner decision 2026-12-06): no disclosure or conflict-of-interest dilemmas. Intimate scenes stop at the door: a drink inside is fine, then the scene ends; the build-up may be tasteful and lightly suggestive; nothing explicit.
 - **Text style:** use only the short hyphen `-` in all game text, never the long dash `-` or `-` (owner decision 2026-12-06).
 - No paid choices; a reasonable baseline option is always available; failure is soft (you can be fired - the story continues elsewhere).
 - Platform: static web app (GitHub Pages) + Telegram Mini App from the same build. No backend in v1.
@@ -53,7 +53,7 @@ For each of `marta, dana, helen, rina, viktor, ollie, sam, teo, lev`:
 - `rel_<id>` - affinity −5…+5;
 - `rom_<id>` - romance stage `0 none, 1 spark, 2 dating, 3 partners, -1 ended` (only for characters the story allows; Lev and Helen are not romanceable in Season 1);
 - flags in Ink (e.g. `karaoke_with_ollie`, `dating_known_at_work`).
-Rules the content must follow (the engine only displays): all characters are adults; dating a teammate, your report or your boss causes no dilemma by itself; intimate scenes stop at the door (a drink inside is fine). A **Settings → Romance** toggle (default ON) sets Ink variable `romance_enabled`; when OFF, romance options are hidden by the story (`{romance_enabled: …}`), friendships stay.
+Rules the content must follow (the engine only displays): all characters are adults; dating a teammate, your report or your boss causes no dilemma by itself; intimate scenes stop at the door (a drink inside is fine). Romance is always on: there is no Settings toggle; the engine always sets Ink variable `romance_enabled` to true (kept for old saves and `{romance_enabled: …}` guards).
 
 ### 4.6 Flags and time
 Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode`, `day` variables for the HUD.
@@ -67,6 +67,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 |---|---|
 | `# bg: openspace_day` | Set background (file `assets/backgrounds/bg_<id>.webp`) with a crossfade |
 | `# show: marta pleased left` | Show/replace a character portrait (`assets/characters/<char>_<emotion>.webp`), position `left` / `center` / `right` - see §6.3 on portrait cards |
+| `# show: marta pleased left pose=arms_crossed outfit=evening` | Optional `pose=` and `outfit=` (asset ids, each at most once). The scene shows the most specific art that exists: `assets/characters/variants/<char>/<outfit>/<pose>/<emotion>.webp`, then `<outfit>/default/`, then `default/<pose>/`, then the base portrait (which must exist). `npm run story` indexes variants into `src/config/portrait-variants.json`. Romance scenes use their own outfits/poses this way |
 | `# hide: marta` / `# hide: all` | Remove sprite(s) |
 | `# speaker: Marta` | Speaker name for the line (omit = narration; `You` for the player) |
 | `# lev` | This block is Lev’s review: render in the review panel (parchment card) until the next untagged-for-lev line |
@@ -83,7 +84,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 | `# check: communication 4` | Push-your-luck option: shown with a chance; on pick the engine rolls (§5.3) |
 | `# cost: energy 10` | Shows the cost on the option; the option is disabled ("Not enough Energy") while the meter is below the cost |
 | `# icon: study|rest|social|romance|work` | Icon for evening cards |
-| `# romance` | Hidden when `romance_enabled` is false (the story should also guard it) |
+| `# romance` | Marks a romance option (always shown now; kept for content tagging) |
 
 ### 5.3 Checks (push your luck)
 Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is true; clamped to 10-90%. One check per episode (Ink guards it). Before continuing, the engine writes `check_result` (true/false) and `check_chance` into Ink, then chooses the option; the Ink branch reads `check_result`. Show the roll result for ~1 s. Seeded RNG per save so reloading does not re-roll.
@@ -99,17 +100,17 @@ Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is 
 ## 6. Screens
 
 1. **Title** - key art `keyart_driftline`, New game / Continue / Settings / About & credits.
-2. **Name entry** (first launch) + a one-line content notice: “Includes optional romance (non-explicit). You can turn it off in Settings.”
-3. **Scene** - background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”, costs shown), evening cards for `# evening`. Top HUD: role, chapter/episode, energy + burnout + motivation mini-bars; tap opens the **Status sheet**.
-4. **Status sheet** - skills, factions, wellbeing, track/role, relationships (affinity hearts/handshake icons; romance stage shown only if > 0 and romance enabled).
+2. **Name entry** (first launch) + a one-line content notice: “Includes romance (non-explicit).”
+3. **Scene** - background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”, costs shown), evening cards for `# evening`. Top HUD: role (up to two lines), energy + burnout + motivation mini-bars, each with an icon and a text label (no chapter/episode number); tap opens the **Status sheet**. The menu button stays inside the HUD.
+4. **Status sheet** - skills, factions, wellbeing, track/role, relationships (affinity hearts/handshake icons; romance stage shown only if > 0).
 5. **Chapter report** (`# chapter_end`) - “Quarterly report”: changes in skills, factions, wellbeing and relationships since the chapter started, key decisions taken (flags whose name starts with `k_`), then continue.
 6. **Lev review panel** - distinct visual treatment (Lev portrait + parchment card).
-7. **Settings** - text speed, auto-advance, romance toggle, reset save (confirm), font size (normal/large).
+7. **Settings** - language, gender (UK), text speed, auto-advance, reset save (confirm), font size (normal/large). No romance toggle.
 8. **Save/load** - autosave after every choice; 3 manual slots; Continue loads autosave.
 
 Mobile-first (390×844 portrait is the main target; on wide screens the stage is centred 16:9 with sprites larger). Telegram: respect safe areas and `Telegram.WebApp` theme only for the frame, not the art.
 
-**Portrait cards (v1).** The character art is painted on a plain warm-grey background, not cut out. Show each character as a framed portrait card (rounded corners, soft shadow, thin frame in the character’s accent colour, name plate), anchored at the bottom of the stage; the speaking character’s card is fully opaque and slightly larger, others dimmed. Swap expressions with a quick crossfade. Cut-out sprites with transparency are a later art task; keep the renderer able to switch to `sprite` mode via config.
+**Portrait cards (v1).** The character art is painted on a plain warm-grey background, not cut out. Show each character as a framed portrait card (rounded corners, soft shadow, thin frame in the character’s accent colour, name plate), anchored at the bottom of the stage and laid out side by side without overlap (left, center, right order); cards grow when fewer characters are on stage (1: large, 2: medium, 3: smaller) and never exceed the stage height; the speaking character’s card is at full brightness, others are dimmed (never see-through). Swap expressions with a quick crossfade. Cut-out sprites with transparency are a later art task; keep the renderer able to switch to `sprite` mode via config.
 
 ## 7. Analytics (local only in v1)
 
@@ -140,7 +141,12 @@ Matches the Style A art: warm, grounded, modern office; muted palette (warm grey
 
 1. Demo plays start→end at 390×844 and 1300×800 in Chrome and iPhone Safari; continue after reload restores the exact line.
 2. All tags in §5 work; requirement/check/cost display as specified; check odds match §5.3 (unit tests).
-3. Status sheet, chapter report, Lev panel, settings (romance toggle hides `# romance` options) work.
+3. Status sheet, chapter report, Lev panel, settings work; romance options are always available.
 4. `npm run playtest:bots` passes on the demo and fails on a deliberately broken fixture (dead end / missing asset).
 5. Opens inside Telegram as a Mini App without errors (owner checks; code path guarded).
 6. CI green; Pages workflow deploys from main.
+
+### Adding a character
+1. Add the id to `characters` in `src/config/meters.ts` (creates `rel_<id>` and, unless excluded there, `rom_<id>`), and matching `VAR rel_<id>` / `VAR rom_<id>` in `story/lib/state.ink`.
+2. Add the display name to `characterIds` in `src/i18n/labels.ts` and to `en.ts` / `uk.ts`; add an accent colour in `src/config/scene.ts`.
+3. Add base art `assets/characters/<id>_{neutral,pleased,worried,angry}.webp` with a `<id>.manifest.json`; optional pose/outfit variants as in the `show` tag above.

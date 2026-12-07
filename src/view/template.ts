@@ -40,7 +40,6 @@ export const template = `
       <button id="status-trigger" type="button" class="status-trigger" data-dialog="status-sheet" data-i18n-aria="openStatus">
         <span class="career">
           <strong id="role"></strong>
-          <span id="chapter"></span>
         </span>
         <span id="wellbeing" class="wellbeing"></span>
       </button>
@@ -141,7 +140,6 @@ export const template = `
         </select>
       </label>
       <label class="toggle"><input id="auto-advance" type="checkbox"> <span data-i18n="autoAdvance"></span></label>
-      <label class="toggle"><input id="romance" type="checkbox"> <span data-i18n="enableRomance"></span></label>
     </div>
     <p id="settings-error" role="alert" hidden></p>
     <div class="settings-actions">

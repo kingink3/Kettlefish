@@ -8,7 +8,7 @@ import { Game } from '../src/engine/game.ts';
 import { checkChance, clamp, meterToasts, nextRandom } from '../src/engine/rules.ts';
 import { fingerprint, readSave, writeSave } from '../src/engine/saves.ts';
 import {
-  meetsRequirement, parseChoiceTags, parseLineTags, parseRequirement, requirementLabel, taggedAssets, updateScene,
+  meetsRequirement, parseChoiceTags, parseLineTags, parseRequirement, requirementLabel, resolvePortrait, taggedAssets, updateScene,
 } from '../src/engine/tags.ts';
 import { playBots } from '../scripts/bots.ts';
 
@@ -83,6 +83,22 @@ describe('Ink integration', () => {
     expect(updateScene(scene, parseLineTags(['hide: all'])).portraits).toEqual({});
     expect(() => parseLineTags(['speker: Marta'])).toThrow('Unknown or invalid line tag');
     expect(() => parseChoiceTags(['cost: missing 10'])).toThrow('Invalid cost tag');
+  });
+
+  it('parses pose and outfit variants and falls back to the most specific art that exists', () => {
+    const tags = parseLineTags(['show: dana pleased left pose=arms_crossed outfit=evening']);
+    expect(taggedAssets(tags)).toEqual(['assets/characters/dana_pleased.webp']);
+    const portrait = updateScene({ background: null, portraits: {} }, tags).portraits.left!;
+    expect(portrait).toEqual({ character: 'dana', emotion: 'pleased', pose: 'arms_crossed', outfit: 'evening' });
+    const both = 'assets/characters/variants/dana/evening/arms_crossed/pleased.webp';
+    const outfit = 'assets/characters/variants/dana/evening/default/pleased.webp';
+    const pose = 'assets/characters/variants/dana/default/arms_crossed/pleased.webp';
+    expect(resolvePortrait(portrait, new Set([both, outfit, pose]))).toBe(both);
+    expect(resolvePortrait(portrait, new Set([outfit, pose]))).toBe(outfit);
+    expect(resolvePortrait(portrait, new Set([pose]))).toBe(pose);
+    expect(resolvePortrait(portrait, new Set())).toBe('assets/characters/dana_pleased.webp');
+    expect(() => parseLineTags(['show: dana pleased left mood=happy'])).toThrow('Unknown or invalid line tag');
+    expect(() => parseLineTags(['show: dana pleased left pose=a pose=b'])).toThrow('Unknown or invalid line tag');
   });
 
   it('clamps Ink helpers and reports actual meter changes', () => {

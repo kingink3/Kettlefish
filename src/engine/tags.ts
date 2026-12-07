@@ -4,7 +4,7 @@ import { meterById } from '../config/meters.ts';
 
 export const positions = ['left', 'center', 'right'] as const;
 export type Position = typeof positions[number];
-export type Portrait = { character: string; emotion: string };
+export type Portrait = { character: string; emotion: string; pose?: string; outfit?: string };
 export type Scene = { background: string | null; portraits: Partial<Record<Position, Portrait>> };
 
 const assetId = /^[a-z][a-z0-9_]*$/;
@@ -21,9 +21,25 @@ export function portraitPath(character: string, emotion: string) {
   return 'assets/characters/' + character + '_' + emotion + '.webp';
 }
 
+/** Variant art lives in assets/characters/variants/<char>/<outfit|default>/<pose|default>/<emotion>.webp (SPEC 6.3). */
+export function variantPath(character: string, outfit: string | undefined, pose: string | undefined, emotion: string) {
+  return 'assets/characters/variants/' + character + '/' + (outfit ?? 'default') + '/' + (pose ?? 'default') + '/' + emotion + '.webp';
+}
+
+/** Most specific art that exists: outfit+pose, then outfit, then pose, then the base portrait. */
+export function resolvePortrait(portrait: Portrait, available: ReadonlySet<string>) {
+  const { character, emotion, pose, outfit } = portrait;
+  const candidates = [
+    outfit && pose ? variantPath(character, outfit, pose, emotion) : '',
+    outfit ? variantPath(character, outfit, undefined, emotion) : '',
+    pose ? variantPath(character, undefined, pose, emotion) : '',
+  ].filter(Boolean);
+  return candidates.find((path) => available.has(path)) ?? portraitPath(character, emotion);
+}
+
 export type LineTag =
   | { kind: 'bg' | 'hide' | 'speaker' | 'title' | 'toast' | 'event' | 'chapter_end'; value: string }
-  | { kind: 'show'; position: Position; character: string; emotion: string }
+  | { kind: 'show'; position: Position; character: string; emotion: string; pose?: string; outfit?: string }
   | { kind: 'lev' | 'evening' };
 
 function splitTag(tag: string) {
@@ -51,9 +67,16 @@ export function parseLineTags(tags: readonly string[] = []): LineTag[] {
           if (/^\d+$/.test(value)) return { kind: name, value };
           break;
         case 'show': {
-          const [character, emotion, position, extra] = value.split(/\s+/);
-          if (!extra && isAssetId(character) && isAssetId(emotion) && positions.includes(position as Position)) {
-            return { kind: name, position: position as Position, character, emotion };
+          const [character, emotion, position, ...options] = value.split(/\s+/);
+          const variant: { pose?: string; outfit?: string } = {};
+          const valid = options.every((option) => {
+            const match = /^(pose|outfit)=(.+)$/.exec(option);
+            if (!match || !isAssetId(match[2]) || variant[match[1] as 'pose' | 'outfit']) return false;
+            variant[match[1] as 'pose' | 'outfit'] = match[2];
+            return true;
+          });
+          if (valid && isAssetId(character) && isAssetId(emotion) && positions.includes(position as Position)) {
+            return { kind: name, position: position as Position, character, emotion, ...variant };
           }
           break;
         }
@@ -82,7 +105,10 @@ export function updateScene(scene: Scene, tags: LineTag[]): Scene {
         if (next.portraits[position]?.character === character) delete next.portraits[position];
       }
     }
-    if (tag.kind === 'show') next.portraits[tag.position] = { character: tag.character, emotion: tag.emotion };
+    if (tag.kind === 'show') {
+      const { character, emotion, pose, outfit } = tag;
+      next.portraits[tag.position] = { character, emotion, ...(pose && { pose }), ...(outfit && { outfit }) };
+    }
   }
   return next;
 }
