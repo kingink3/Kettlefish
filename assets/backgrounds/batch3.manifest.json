@@ -7,5 +7,13 @@
       "assets/backgrounds/bg_cafe_lev.webp",
       "assets/backgrounds/bg_indie_loft.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_platform_corner.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: the platform/engine team corner: dark desks with triple monitors showing abstract code and graphs (no readable text), mechanical keyboards, a rack of test consoles and phones on charging cables, a rubber duck, warm desk lamps. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nPlace the hero workstation, its middle monitor and the rubber duck near the centre. Use abstract graphic strokes and dots on the displays without any identifiable letters or numbers. Frame the interior without an exterior view.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
