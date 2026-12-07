@@ -95,5 +95,14 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_indie_loft_night.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: the same loft as bg_indie_loft.webp at night: pizza boxes, a whiteboard with sketches, glowing monitors, a cat asleep on the couch. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nEdit the attached bg_indie_loft.webp as the base image. Keep the original camera, brick wall, timber roof, skylight, shelving, workbench and 3D printer, desks and couch in their recognizable positions. Cool midnight sky through the skylight. Make the pizza boxes readable as plain cardboard shapes near the printer and the tiny sleeping cat visible near the inner end of the couch. No people.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_indie_loft.webp",
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
