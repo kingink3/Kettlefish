@@ -35,15 +35,16 @@
     "created": "2026-12-07"
   },
   {
-    "file": "bg_marta_office.png",
-    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small glass-walled office: tidy desk, a tablet stand, a shelf with game-industry award statuettes (no text), a plant. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks.",
+    "file": "bg_marta_office.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark.\nBackground for a visual novel scene, no people: a small glass-walled office: tidy desk, a tablet stand, a shelf with game-industry award statuettes (no text), a plant. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\nMatch the rendering, palette and brush texture of the attached style reference.\nThe first attached reference is the approved studio background. Use it only for the finish and palette. Render the new location from the scene description. The second reference, a portrait, is for palette, lighting and paint texture only. No figures, faces, silhouettes or people anywhere, even on screens, posters or in reflections. Match the muted natural colours, matte semi-realistic rendering and visible soft brush texture. Use subdued soft lighting consistent with the scene. Render a full-bleed landscape 16:9 composition at 1664 × 936 or larger, with no borders, letters, numerals, logos, signatures or watermarks.\n\nThe view through the windows is Kyiv, Ukraine, seen from a converted factory loft in Podil near the Dnipro: rooftops of 3-5 storey 19th-century buildings with grey-green and rust-coloured tin roofs (no terracotta tiles), linden and chestnut trees (no cypresses), on the hill to the right a baroque church with a turquoise dome and gold trim, green slopes of a city park on the left, the wide Dnipro river and a long bridge in the distance, modern apartment blocks on the far left bank. Keep the interior, furniture, lighting and composition of the attached image exactly; change only what is visible through the windows. No people, no readable text, no logos.",
     "size": "1664x936",
-    "model": "gpt-image-2 (Codex built-in)",
+    "model": "Codex built-in image generation",
     "references": [
-      "assets/judgement-novel/backgrounds/bg_openspace_day.png",
-      "assets/judgement-novel/characters/marta_neutral.png"
+      "bg_marta_office.webp (main)",
+      "bg_openspace_day.webp (Kyiv edit)",
+      "bg_cafe_lev.webp"
     ],
-    "created": "2026-12-06"
+    "created": "2026-12-07"
   },
   {
     "file": "bg_viktor_office.png",
