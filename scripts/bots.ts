@@ -30,7 +30,7 @@ export function playBots(compiled: string, runs = 200, locale: Locale = 'en') {
     let choiceSeed = Math.imul(run, 0x85ebca6b);
     let lastLine = '';
     try {
-      game.start('Bot ' + run, run % 2 === 1, inspectAssets);
+      game.start('Bot ' + run, true, inspectAssets);
       for (let turn = 0; ; turn++) {
         if (turn >= 2000) throw new Error('Story exceeded 2000 steps.');
         const frame = game.displayFrame();

@@ -34,10 +34,10 @@ describe('local settings and play log', () => {
     expect(JSON.parse(log.exportJson()).events[0].type).toBe('start');
   });
 
-  it('migrates the romance preference and keeps preferences and log when clearing saves', () => {
+  it('ignores the retired romance preference and keeps preferences and log when clearing saves', () => {
     const storage = memoryStorage();
     storage.setItem('kettlefish.romance', 'off');
-    expect(readSettings(storage).romance).toBe(false);
+    expect(readSettings(storage)).not.toHaveProperty('romance');
     const changed = { ...readSettings(storage), fontSize: 'large' as const, autoAdvance: true };
     writeSettings(storage, changed);
     const log = new PlayLog(storage);

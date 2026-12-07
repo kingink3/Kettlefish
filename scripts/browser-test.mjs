@@ -36,7 +36,7 @@ async function checkText(locator, mobile) {
 }
 
 async function run(browserType, context, width, height, useCheck) {
-  const browser = await browserType.launch();
+  const browser = await browserType.launch(browserType === chromium && process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   try {
     const page = await browser.newPage({ ...context, viewport: { width, height }, reducedMotion: 'reduce' });
     page.setDefaultTimeout(6000);
@@ -75,7 +75,7 @@ async function run(browserType, context, width, height, useCheck) {
     await checkText(button('New game'), mobile);
     await button('New game').click();
     await page.getByRole('textbox', { name: 'What should the team call you?' }).fill('Alex');
-    await checkText(page.getByText(/Includes optional romance/), mobile);
+    await checkText(page.getByText(/Includes romance/), mobile);
     await button('Begin').click();
     await page.locator('#card-heading').waitFor();
     assert.equal(await page.locator('#card-heading').textContent(), 'First shift');
@@ -102,13 +102,14 @@ async function run(browserType, context, width, height, useCheck) {
     const meters = await bounds('.wellbeing');
     assert.equal(burger.width, 44);
     assert.equal(burger.height, 44);
-    if (mobile) assert(hud.height <= 48, 'HUD height: ' + hud.height);
+    if (mobile) assert(hud.height <= 54, 'HUD height: ' + hud.height);
+    assert(burger.x >= hud.x && burger.x + burger.width <= hud.x + hud.width - 4, 'Menu button must stay inside the HUD');
     assert(role.x + role.width <= meters.x && meters.x + meters.width <= burger.x, 'HUD controls must share a row');
     for (const control of [burger, role, meters]) {
       assert(control.y >= hud.y && control.y + control.height <= hud.y + hud.height);
     }
-    assert.match(await page.locator('#chapter').textContent(), /^Ch \d+ · \d+\.\d+$/);
-    assert.equal(await page.locator('#wellbeing').textContent(), 'ϟ▲✦');
+    assert.equal(await page.locator('#chapter').count(), 0);
+    assert.equal(await page.locator('#wellbeing').innerText().then((text) => text.replace(/\s+/g, ' ').trim()), mobile ? 'Energy Burnout Motivation' : 'ϟ Energy ▲ Burnout ✦ Motivation');
     for (const [id, label] of [['energy', 'Energy'], ['burnout', 'Burnout'], ['motivation', 'Motivation']]) {
       assert.match(await page.locator('#wellbeing .' + id).getAttribute('title'), new RegExp('^' + label + ' [0-9]+ / 100'));
     }
@@ -195,17 +196,14 @@ async function run(browserType, context, width, height, useCheck) {
     await advanceUntil(choice(/Ask Ollie out/));
     await sceneAction('Settings');
     const settings = page.locator('#settings');
-    await checkText(settings.getByText('Enable optional romance'), mobile);
+    assert.equal(await settings.getByRole('checkbox', { name: /romance/i }).count(), 0);
     await page.getByLabel('Text speed').selectOption('instant');
     await page.getByLabel('Font size').selectOption('large');
-    const romance = page.getByRole('checkbox', { name: 'Enable optional romance' });
-    await romance.uncheck();
     await button('Close').click();
-    assert.equal(await choice(/Ask Ollie out/).count(), 0);
+    assert.equal(await choice(/Ask Ollie out/).count(), 1);
     assert.equal(await page.locator('html').evaluate((html) => html.dataset.fontSize), 'large');
     if (useCheck) {
       await sceneAction('Settings');
-      await romance.check();
       const auto = page.getByRole('checkbox', { name: 'Auto-advance dialogue' });
       await auto.check();
       await button('Close').click();
@@ -219,12 +217,6 @@ async function run(browserType, context, width, height, useCheck) {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await button('Open status sheet').click();
       assert.equal(await status.locator('.romance-stage').textContent(), 'Spark');
-      await status.getByRole('button', { name: 'Close' }).click();
-      await sceneAction('Settings');
-      await romance.uncheck();
-      await button('Close').click();
-      await button('Open status sheet').click();
-      assert.equal(await status.locator('.romance-stage').count(), 0);
       assert.match(await status.locator('.system-row').filter({ hasText: 'Ollie' }).textContent(), /\+1/);
       await status.getByRole('button', { name: 'Close' }).click();
     } else {
@@ -309,7 +301,7 @@ async function run(browserType, context, width, height, useCheck) {
 }
 
 async function testTelegram() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   try {
     for (const signal of ['hash', 'proxy']) {
       const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -376,7 +368,7 @@ async function testTelegram() {
 }
 
 async function testLocalisation() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce', locale: 'en-US' });
     page.setDefaultTimeout(6000);
@@ -482,7 +474,7 @@ try {
   } else {
     await run(chromium, { isMobile: true, hasTouch: true }, 390, 844, false);
     await run(chromium, {}, 1300, 800, true);
-    await run(webkit, devices['iPhone 13'], 390, 844, false);
+    if (!process.env.KETTLEFISH_SKIP_WEBKIT) await run(webkit, devices['iPhone 13'], 390, 844, false);
     await testTelegram();
   }
 } finally {

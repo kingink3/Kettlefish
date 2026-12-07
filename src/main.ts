@@ -76,7 +76,7 @@ function restore(snapshot: Save | null) {
       restored.choices();
       usedSavedLocale = true;
     }
-    restored.setRomance(settings.romance);
+    restored.setRomance(true);
     game = restored;
     drawLocale(restored.locale);
     log.record({ type: 'return' });
@@ -317,7 +317,6 @@ function renderSlots() {
 function drawSettings() {
   element<HTMLSelectElement>('language').value = locale;
   element<HTMLSelectElement>('settings-gender').value = game?.gender ?? settings.gender;
-  element<HTMLInputElement>('romance').checked = settings.romance;
   element<HTMLInputElement>('auto-advance').checked = settings.autoAdvance;
   element<HTMLSelectElement>('text-speed').value = settings.textSpeed;
   element<HTMLSelectElement>('font-size').value = settings.fontSize;
@@ -331,9 +330,8 @@ function updateSettings(updates: Partial<Settings>) {
   } catch {
     message(t('settingError'));
   }
-  if (game && (updates.romance !== undefined || updates.gender !== undefined)) {
-    if (updates.romance !== undefined) game.setRomance(settings.romance);
-    if (updates.gender !== undefined) game.gender = updates.gender;
+  if (game && updates.gender !== undefined) {
+    game.gender = updates.gender;
     save('auto');
     if (rolling === undefined) render(true);
   }
@@ -429,7 +427,7 @@ element<HTMLFormElement>('name-form').onsubmit = (event) => {
     const selectedGender = element<HTMLSelectElement>('name-gender').value;
     const gender = locale === 'uk' && isPlayerGender(selectedGender) ? selectedGender : settings.gender;
     const fresh = new Game(stories[locale], crypto.getRandomValues(new Uint32Array(1))[0], locale, gender);
-    fresh.start(name, settings.romance);
+    fresh.start(name, true);
     game = fresh;
     screen('scene');
     save('auto');
@@ -470,7 +468,6 @@ element<HTMLSelectElement>('settings-gender').onchange = (event) => {
   const gender = (event.currentTarget as HTMLSelectElement).value;
   if (isPlayerGender(gender)) updateSettings({ gender });
 };
-element<HTMLInputElement>('romance').onchange = () => updateSettings({ romance: element<HTMLInputElement>('romance').checked });
 element<HTMLInputElement>('auto-advance').onchange = () => updateSettings({ autoAdvance: element<HTMLInputElement>('auto-advance').checked });
 element<HTMLSelectElement>('text-speed').onchange = () => updateSettings({ textSpeed: element<HTMLSelectElement>('text-speed').value as TextSpeed });
 element<HTMLSelectElement>('font-size').onchange = () => updateSettings({ fontSize: element<HTMLSelectElement>('font-size').value as FontSize });

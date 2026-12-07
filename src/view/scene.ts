@@ -4,7 +4,10 @@ import { wellbeing } from '../config/meters.ts';
 import { portraitConfig } from '../config/scene.ts';
 import type { Game } from '../engine/game.ts';
 import { clamp } from '../engine/rules.ts';
-import { backgroundPath, portraitPath, positions, requirementLabel } from '../engine/tags.ts';
+import { backgroundPath, positions, requirementLabel, resolvePortrait } from '../engine/tags.ts';
+import portraitVariants from '../config/portrait-variants.json';
+
+const availableVariants: ReadonlySet<string> = new Set(portraitVariants);
 
 export function element<T extends HTMLElement = HTMLElement>(id: string) {
   const node = document.getElementById(id);
@@ -84,15 +87,21 @@ function buildBars() {
   return wellbeing.map((meter) => {
     const item = document.createElement('span');
     item.className = 'meter ' + meter.id;
+    const caption = document.createElement('span');
+    caption.className = 'meter-caption';
+    caption.setAttribute('aria-hidden', 'true');
     const icon = document.createElement('span');
+    icon.className = 'meter-icon';
     icon.textContent = meter.icon;
-    icon.setAttribute('aria-hidden', 'true');
+    const name = document.createElement('span');
+    name.className = 'meter-name';
+    caption.append(icon, name);
     const bar = document.createElement('meter');
     bar.min = meter.min;
     bar.max = meter.max;
-    item.append(icon, bar);
+    item.append(caption, bar);
     element('wellbeing').append(item);
-    return { ...meter, item, bar };
+    return { ...meter, item, bar, name };
   });
 }
 
@@ -120,6 +129,7 @@ export function preload(paths: string[]) {
 export function drawStage(game: Game) {
   bootstrapBg.show(game.scene.background ? backgroundPath(game.scene.background) : null);
   const speaker = game.frame.speaker.toLowerCase();
+  element('cast').dataset.count = String(cards.filter(({ position }) => game.scene.portraits[position]).length);
   for (const { position, card, caption, layer } of cards) {
     const portrait = game.scene.portraits[position];
     if (!portrait) {
@@ -129,26 +139,25 @@ export function drawStage(game: Game) {
       continue;
     }
 
-    const { character, emotion } = portrait;
+    const { character } = portrait;
     const label = characterName(character);
     caption.textContent = label;
     card.dataset.character = character;
     card.style.setProperty('--accent', portraitConfig.accents[character] ?? '#a99579');
     card.classList.add('occupied');
     card.classList.toggle('speaking', speaker === character);
-    layer.show(portraitPath(character, emotion));
+    layer.show(resolvePortrait(portrait, availableVariants));
   }
 
   const role = roleLabel(String(game.read('role') ?? ''));
   element('role').textContent = role;
   element('role').title = role;
-  const chapter = t('hudChapter', { chapter: String(game.read('chapter')), episode: String(game.read('episode')) });
-  element('chapter').textContent = chapter;
-  const values = bars.map(({ id, min, max, item, bar }) => {
+  const values = bars.map(({ id, min, max, item, bar, name }) => {
     const value = clamp(Number(game.read(id)), min, max);
     const warning = id === 'burnout' && value >= 50;
     item.classList.toggle('warning', warning);
     const label = meterLabel(id, t);
+    name.textContent = label;
     bar.setAttribute('aria-label', label);
     if (warning) bar.setAttribute('aria-valuetext', t('elevatedMeter', { value, max }));
     else bar.removeAttribute('aria-valuetext');
@@ -156,7 +165,7 @@ export function drawStage(game: Game) {
     bar.value = value;
     return item.title;
   });
-  element('status-trigger').setAttribute('aria-description', [role, chapter, ...values].join('. '));
+  element('status-trigger').setAttribute('aria-description', [role, ...values].join('. '));
 }
 
 const activityIcons: Record<string, string> = { study: '▤', rest: '☾', social: '♫', romance: '♥', work: '⚒' };
