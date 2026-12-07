@@ -71,5 +71,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_street_generator.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a Kyiv street on a winter evening during a scheduled power outage: dark buildings, a cafe running on a humming generator with warm light inside, phone torches in the dark, snow on the ground. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nKyiv, Ukraine: Podil rooftops of 3-5 storey 19th-century buildings with grey-green and rust-coloured tin roofs, linden and chestnut trees, a baroque church with a turquoise dome on a hill, the wide Dnipro with a long bridge. No terracotta tiles, no cypresses. A descending street or bend opens a short sightline to the river and distant bridge. Centre the illuminated cafe and its generator. The two phone torches are propped on outdoor cafe surfaces so the street stays entirely empty, with no hands, silhouettes or reflections of people.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
