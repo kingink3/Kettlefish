@@ -1,6 +1,6 @@
 [
   {
-    "file": "anton_neutral.png",
+    "file": "anton_neutral.webp",
     "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Character reference sheet: waist-up portrait of a man around 45, Ukrainian, slicked-back dark hair greying at the temples, clean-shaven, a navy cashmere sweater over a white collar, a heavy steel watch; POSE: relaxed and expansive, one hand in his trouser pocket, the other hand raised mid-gesture with an open palm as if closing a deal, chin slightly up, an easy salesman's smile; accent colour dark teal. Neutral, attentive expression. Plain light warm-grey background, even studio light, vertical 2:3 framing, character centred with space above the head.",
     "size": "1024x1536",
     "model": "image_gen",
@@ -10,5 +10,15 @@
     ],
     "created": "2026-12-07",
     "note": "Neutral approved by the owner on 2026-12-07; use it as the reference for every Anton emotion."
+  },
+  {
+    "file": "anton_pleased.webp",
+    "prompt": "Edit the attached approved neutral portrait of Anton Shevchuk for Kettlefish. Change only his facial expression to a broad, naturally tooth-showing, satisfied smile and slightly amused eyes, conveying that the deal is closed. Keep his identical face structure, nose, hairline, slicked-back salt-and-pepper hair, chin angle and gaze. Preserve the same outfit exactly: dark navy crew-neck cashmere sweater, white shirt collar and cuffs, dark trousers and belt, same steel watch on his left wrist. Preserve the body angle, his right hand in his trouser pocket at viewer left and his left open palm raised at viewer right at the same height. Keep plain light warm-grey background, same textured painterly rendering, warm light from upper left and cool rim light, exactly the same crop and subject scale, centered vertical 2:3 image. Five fingers on visible hand, anatomically natural. No text, logo, watermark or new objects. Return one portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/anton_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
