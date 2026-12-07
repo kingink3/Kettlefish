@@ -15,5 +15,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_qa_lab.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: a small QA lab: shelves of consoles and phones on stands, a bug board with coloured cards, a beanbag, a desk with a rolled sleeping bag under it, morning light through blinds. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nPlace the bug board and desk together in the central crop. Use blank coloured cards and keep the blinds closed enough to obscure the exterior.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
