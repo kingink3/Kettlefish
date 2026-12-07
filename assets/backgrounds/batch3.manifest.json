@@ -79,5 +79,13 @@
       "assets/backgrounds/bg_openspace_day.webp",
       "assets/backgrounds/bg_cafe_lev.webp"
     ]
+  },
+  {
+    "file": "assets/backgrounds/bg_warsaw_office.webp",
+    "prompt": "Style: modern visual novel background art, semi-realistic, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette, calm and grounded mood, no text, no logos, no watermark. Background for a visual novel scene, no people: the studio's small Warsaw office: a modern glass building, hot desks, a coffee machine, the Warsaw view in the windows. Wide 16:9 composition, main subject in the centre third so it can be cropped to a vertical phone screen, eye-level camera, soft depth of field, no readable text or logos on screens, posters or signs.\n\nWarsaw, Poland: modern glass skyscrapers with the tall spire of a monumental 1950s tower among them, the Vistula in the distance, overcast sky. Compose the desks and the spired tower together in the centre of the frame, with the desk lighting warm and the skyline cool.\nMatch the two style references for rendering, palette and brush texture. Keep the focal objects inside the middle 26% of the 16:9 width, the region visible in a centred 9:19.5 crop. Fill the entire image with the composition, with no border or bars. The central skyline landmark is Warsaw's Palace of Culture and Science, with a slim needle spire above its stepped stone tower. Keep the Vistula in the far distance and use the attached illustrations for the painterly finish. Give the Warsaw office its own interior arrangement and architecture. Use slim aluminium mullions, clean white shared bench desks with slim closed laptops, moss green acoustic divider panels, a low coffee cabinet with the coffee machine, cool stone flooring, a glazed partition and a smooth ceiling. View the room obliquely from the entrance toward the glazing and the spire. Use the two references for the hand-painted brushwork, shading and colour handling.",
+    "references": [
+      "assets/backgrounds/bg_openspace_day.webp",
+      "assets/backgrounds/bg_cafe_lev.webp"
+    ]
   }
 ]
