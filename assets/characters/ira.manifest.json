@@ -9,5 +9,15 @@
       "assets/characters/dana_neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/ira_pleased.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, hair, clothes and accent colour, same framing and plain background. Expression: a genuine small smile, relaxed shoulders.\nEdit the approved neutral portrait of Ira Melnyk. Preserve her exact face and age, short practical black bob, silver nose stud and small earrings, dark eyes, forest-green fleece and striped sleeves, two backpack straps and both hands gripping them. Preserve the waist-up crop, warm-grey backdrop, warm key light and cool rim light. Change only the expression and gently relax the shoulders. Keep her gaze slightly up toward the same person. One portrait at 1024x1536.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/ira_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
