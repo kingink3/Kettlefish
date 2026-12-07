@@ -365,3 +365,7 @@
     *, *::before, *::after { transition: none !important; }
   }
 }
+
+/* A new place: the background shows alone for a moment, then the cast and the text fade in. */
+.stage .cast, .stage #speaker { transition: opacity .35s ease; }
+.stage.establishing .cast, .stage.establishing #speaker, .stage.establishing #advance-hint { opacity: 0; }

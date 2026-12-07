@@ -65,7 +65,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 ### 5.1 Line tags
 | Tag | Meaning |
 |---|---|
-| `# bg: openspace_day` | Set background (file `assets/backgrounds/bg_<id>.webp`) with a crossfade |
+| `# bg: openspace_day` | Set background (file `assets/backgrounds/bg_<id>.webp`) with a crossfade. A different background is a new place: all portraits leave (show them again on the new background), and the background stays alone for 1 s before the cast and the text fade in; a tap skips the pause |
 | `# show: marta pleased left` | Show/replace a character portrait (`assets/characters/<char>_<emotion>.webp`), position `left` / `center` / `right` - see §6.3 on portrait cards |
 | `# show: marta pleased left pose=arms_crossed outfit=evening` | Optional `pose=` and `outfit=` (asset ids, each at most once). The scene shows the most specific art that exists: `assets/characters/variants/<char>/<outfit>/<pose>/<emotion>.webp`, then `<outfit>/default/`, then `default/<pose>/`, then the base portrait (which must exist). `npm run story` indexes variants into `src/config/portrait-variants.json`. Romance scenes use their own outfits/poses this way |
 | `# hide: marta` / `# hide: all` | Remove sprite(s) |
@@ -73,7 +73,7 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 | `# lev` | This block is Lev’s review: render in the review panel (parchment card) until the next untagged-for-lev line |
 | `# chapter_end: 1` | Show the chapter report (§6.4), then continue |
 | `# title: Chapter 1 - The Analyst` | Full-screen title card |
-| `# toast: +1 Analytics` | Small floating notice (engine also auto-toasts meter changes) |
+| `# toast: +1 Analytics` | Small floating notice. Meter changes are never announced: the player must not learn which choice moved which meter (owner decision 2026-12-07) |
 | `# evening` | The next choice set is an evening/weekend activity menu - render as activity cards with icons |
 | `# event: <name>` | Analytics marker (§7) |
 
@@ -101,7 +101,7 @@ Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is 
 
 1. **Title** - key art `keyart_driftline`, New game / Continue / Settings / About & credits.
 2. **Name entry** (first launch) + a one-line content notice: “Includes romance (non-explicit).”
-3. **Scene** - background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”, costs shown), evening cards for `# evening`. Top HUD: role (up to two lines), energy + burnout + motivation mini-bars, each with an icon and a text label (no chapter/episode number); tap opens the **Status sheet**. The menu button stays inside the HUD.
+3. **Scene** - background, up to 3 characters as **portrait cards**, dialogue box (speaker name plate, typewriter text with tap-to-complete, tap to advance), choices list (disabled ones greyed with requirement, check ones show “Chance 60%”; a cost is shown only when it locks the choice - “Not enough Energy”), evening cards for `# evening`. Top HUD: role (up to two lines), energy + burnout + motivation mini-bars, each with an icon and a text label (no chapter/episode number); tap opens the **Status sheet**. The menu button stays inside the HUD.
 4. **Status sheet** - skills, factions, wellbeing, track/role, relationships (affinity hearts/handshake icons; romance stage shown only if > 0).
 5. **Chapter report** (`# chapter_end`) - “Quarterly report”: changes in skills, factions, wellbeing and relationships since the chapter started, key decisions taken (flags whose name starts with `k_`), then continue.
 6. **Lev review panel** - distinct visual treatment (Lev portrait + parchment card).

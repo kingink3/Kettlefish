@@ -240,6 +240,7 @@ You think of Kostya: the coffee for everyone, the stickers, the brilliant first 
     ~ k_kostya = "let_go"
     # bg: meeting_room
     # hide: all
+    # show: kostya worried center
     You tell him yourself, in a small room, with the facts and without a speech.
     ... Yeah. I knew. I kept thinking the next week would be the week. # speaker: Kostya
     You write him a reference for event design, which he is truly good at, and leave the tooling out of it. He shakes your hand on the way out.
@@ -252,6 +253,7 @@ You think of Kostya: the coffee for everyone, the stickers, the brilliant first 
     ~ k_kostya = "goals"
     # bg: meeting_room
     # hide: all
+    # show: kostya pleased center
     Three goals, one page, signed by both of you. On day five two are done. On day ten the third is done too, badly, but done.
     Two weeks. Nobody ever gave me a page before. Just "how's it going". # speaker: Kostya
     ~ rel("kostya", 2)

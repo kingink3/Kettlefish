@@ -162,7 +162,7 @@ async function run(browserType, context, width, height, useCheck) {
     await checkText(choice(/Rebuild the cohort/).locator('small'), mobile);
     assert.match(await choice(/Rebuild the cohort/).innerText(), /Analytics 4/);
     assert.match(await choice(/Ask the producer/).innerText(), /Chance 40%/);
-    assert.match(await choice(/Check the raw event/).innerText(), /Energy -10/);
+    assert.doesNotMatch(await choice(/Check the raw event/).innerText(), /Energy/); // costs are not previewed
     const reportLine = await line.textContent();
 
     await sceneAction('Saves');
@@ -179,7 +179,7 @@ async function run(browserType, context, width, height, useCheck) {
       await page.locator('#roll').waitFor({ state: 'hidden' });
     } else {
       await choice(/Check the raw event/).click();
-      assert.match(await page.locator('#toasts').innerText(), /-10 Energy/);
+      assert.doesNotMatch(await page.locator('#toasts').innerText(), /Energy/); // meter changes are not announced
     }
     const afterChoice = await line.textContent();
     await next();

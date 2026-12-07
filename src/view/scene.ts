@@ -194,8 +194,9 @@ export function drawChoices(game: Game, choose: (index: number) => void) {
     const details = [
       ...option.requirements.map((requirement) => requirementLabel(requirement, t)),
       option.chance === undefined ? '' : t('chance', { chance: option.chance }),
-      option.cost
-        ? t(option.affordable ? 'cost' : 'notEnough', { label: meterLabel(option.cost.id, t), amount: option.cost.amount })
+      // Only explain why a choice is locked; never preview what a choice costs (owner decision 2026-12-07).
+      option.cost && !option.affordable
+        ? t('notEnough', { label: meterLabel(option.cost.id, t), amount: option.cost.amount })
         : '',
     ].filter(Boolean);
     if (details.length) {

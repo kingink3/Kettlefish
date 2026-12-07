@@ -96,8 +96,12 @@ export function taggedAssets(tags: LineTag[]) {
 
 export function updateScene(scene: Scene, tags: LineTag[]): Scene {
   const next = { background: scene.background, portraits: { ...scene.portraits } };
+  // A new background is a new place: nobody carries over unless the line shows them again.
   for (const tag of tags) {
+    if (tag.kind === 'bg' && tag.value !== next.background) next.portraits = {};
     if (tag.kind === 'bg') next.background = tag.value;
+  }
+  for (const tag of tags) {
     if (tag.kind === 'hide' && tag.value === 'all') next.portraits = {};
     if (tag.kind === 'hide' || tag.kind === 'show') {
       const character = tag.kind === 'show' ? tag.character : tag.value;

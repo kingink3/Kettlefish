@@ -37,6 +37,11 @@ let autoTimer: number | undefined;
 let reportGame: Game | null = null;
 let typing: number | undefined;
 let rolling: number | undefined;
+// A new background gets a moment on its own before the cast and the text appear.
+let establishing: number | undefined;
+let startPending: (() => void) | undefined;
+let shownBackground: string | null | undefined;
+const establishingMs = 1000;
 let toastTimer: number | undefined;
 
 function message(text = '') {
@@ -164,18 +169,37 @@ function render(instant = false) {
   advance().disabled = false;
   element('advance-hint').hidden = false;
   const delay = textSpeedDelay[settings.textSpeed];
-  if (instant || !delay || reduceMotion.matches || frame.title || frame.chapterEnd !== undefined || !frame.text) {
-    completeLine();
+  const startLine = () => {
+    if (instant || !delay || reduceMotion.matches || frame.title || frame.chapterEnd !== undefined || !frame.text) {
+      completeLine();
+    } else {
+      const text = Array.from(frame.text);
+      const line = element('dialogue-text');
+      let end = 0;
+      line.textContent = '';
+      typing = window.setInterval(() => {
+        end += 2;
+        line.textContent = text.slice(0, end).join('');
+        if (end >= text.length) completeLine();
+      }, delay);
+    }
+  };
+
+  clearTimeout(establishing);
+  establishing = undefined;
+  const background = game.scene.background;
+  const newPlace = !instant && shownBackground !== undefined && background !== shownBackground
+    && !frame.title && frame.chapterEnd === undefined;
+  shownBackground = background;
+  if (newPlace) {
+    element('scene').classList.add('establishing');
+    element('dialogue-text').textContent = '';
+    startPending = startLine;
+    establishing = window.setTimeout(endEstablishing, establishingMs);
   } else {
-    const text = Array.from(frame.text);
-    const line = element('dialogue-text');
-    let end = 0;
-    line.textContent = '';
-    typing = window.setInterval(() => {
-      end += 2;
-      line.textContent = text.slice(0, end).join('');
-      if (end >= text.length) completeLine();
-    }, delay);
+    element('scene').classList.remove('establishing');
+    startPending = undefined;
+    startLine();
   }
 
   showChapterReport();
@@ -192,6 +216,15 @@ function render(instant = false) {
   });
 }
 
+function endEstablishing() {
+  clearTimeout(establishing);
+  establishing = undefined;
+  element('scene').classList.remove('establishing');
+  const start = startPending;
+  startPending = undefined;
+  start?.();
+}
+
 function recordFrame(current: Game) {
   for (const name of current.events) {
     log.record({ type: 'event', name });
@@ -202,6 +235,12 @@ function recordFrame(current: Game) {
 
 function nextLine(fromCard = false) {
   if (!game || rolling !== undefined || game.frame.chapterEnd !== undefined) return;
+  if (establishing !== undefined) {
+    // A tap skips the pause and shows the whole line, like a tap during typing.
+    endEstablishing();
+    if (typing !== undefined) completeLine();
+    return;
+  }
   if (typing !== undefined) {
     completeLine();
     return;

@@ -41,6 +41,7 @@ Marta made everyone with a new role take a week off before starting it. You slep
 - else:
     At the next desk sits Sam Okoro, a junior tester just moved over from QA, in a mustard sweatshirt. He says hello like he's apologising for something.
 }
+# show: kostya pleased center
 Kostya Bondar arrives at eleven with a beanie, a laptop covered in festival stickers and a coffee for everyone.
 The reward tool is ninety percent done. The last ten percent is the fun part. # speaker: Kostya
 Three weeks. No handover. Where do you start?
