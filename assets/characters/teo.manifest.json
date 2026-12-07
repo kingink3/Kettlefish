@@ -45,5 +45,93 @@
       "assets/judgement-novel/backgrounds/bg_openspace_day.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/default/neutral.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: sky-blue shirt open at the collar under a dark blazer, same wristwatch and woven blue bracelet. Expression: calm, listening attentively. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/default/pleased.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: sky-blue shirt open at the collar under a dark blazer, same wristwatch and woven blue bracelet. Expression: a genuine small smile, relaxed shoulders. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/default/worried.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: sky-blue shirt open at the collar under a dark blazer, same wristwatch and woven blue bracelet. Expression: tense brows, lips pressed together, glancing aside. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/default/angry.webp",
+    "outfit": "evening",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: sky-blue shirt open at the collar under a dark blazer, same wristwatch and woven blue bracelet. Expression: frowning, jaw set, leaning slightly forward. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/default/neutral.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: white tee under an open blue denim jacket, same wristwatch and woven blue bracelet. Expression: calm, listening attentively. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/default/pleased.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: white tee under an open blue denim jacket, same wristwatch and woven blue bracelet. Expression: a genuine small smile, relaxed shoulders. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/default/worried.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: white tee under an open blue denim jacket, same wristwatch and woven blue bracelet. Expression: tense brows, lips pressed together, glancing aside. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/default/angry.webp",
+    "outfit": "weekend",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference: same face, age, hair, jewellery and accent colour, same waist-up framing and plain light warm-grey background, vertical 2:3. Outfit: white tee under an open blue denim jacket, same wristwatch and woven blue bracelet. Expression: frowning, jaw set, leaning slightly forward. Teo, the same man in the base reference with short wavy dark hair, side fade, thick dark eyebrows, brown eyes, short dark beard and moustache, a small mole near his left cheek and broad build. Maintain exact face, jewellery and blue accent. No microphone or phone. Match the attached base reference's exact face and established lighting. Change clothing and expression precisely as specified. Do not carry over office props unless requested. Exactly one 1024 x 1536 waist-up portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
