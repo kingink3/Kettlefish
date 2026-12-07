@@ -38,5 +38,93 @@
       "assets/judgement-novel/characters/dana_neutral.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/default/neutral.webp",
+    "outfit": "evening",
+    "prompt": "Initial neutral portrait of Dana in fitted black dress with a burgundy leather jacket, based on canonical base portrait.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/default/pleased.webp",
+    "outfit": "evening",
+    "prompt": "Edited neutral evening portrait to give Dana a small smile. Preserved jacket lapels, snaps, asymmetric zipper, seams, pockets and cuffs.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/default/worried.webp",
+    "outfit": "evening",
+    "prompt": "Dana in the fitted black dress and the same burgundy leather biker jacket with asymmetric zipper, lapel snaps and zipped pockets, expression worried. Based on the canonical portrait and evening neutral reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/default/angry.webp",
+    "outfit": "evening",
+    "prompt": "Dana in the fitted black dress and the same burgundy leather biker jacket with asymmetric zipper, lapel snaps and zipped pockets, expression angry. Based on the canonical portrait and evening neutral reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/default/neutral.webp",
+    "outfit": "weekend",
+    "prompt": "Dana in a burgundy hooded nylon running windbreaker with reflective shoulder piping, black drawcord tips, zipped pockets, elastic cuffs and running watch.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/default/pleased.webp",
+    "outfit": "weekend",
+    "prompt": "Edited Dana weekend neutral portrait for pleased expression, preserving the exact windbreaker design, zippers, reflective piping, hood, cuffs, watch and pose.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/default/worried.webp",
+    "outfit": "weekend",
+    "prompt": "Edited Dana weekend neutral portrait for worried expression, preserving the exact windbreaker design, zippers, reflective piping, hood, cuffs, watch and pose.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/default/angry.webp",
+    "outfit": "weekend",
+    "prompt": "Edited Dana weekend neutral portrait for angry expression, preserving the exact windbreaker design, zippers, reflective piping, hood, cuffs, watch and pose.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "assets/characters/dana_neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
