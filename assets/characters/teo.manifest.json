@@ -92,5 +92,52 @@
       "variants/teo/evening/pitching/neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "variants/teo/weekend/rubbing_neck/neutral.webp",
+    "look": "weekend/rubbing_neck",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Pose: right hand rubbing the back of his neck, left hand holding his phone at hip height. Expression: calm, listening attentively. Use teo_neutral.webp as identity reference.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "teo_neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/teo/weekend/rubbing_neck/pleased.webp",
+    "look": "weekend/rubbing_neck",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Pose: right hand rubbing the back of his neck, left hand holding his phone at hip height. Expression: a genuine small smile, relaxed. Edit weekend/rubbing_neck neutral master. Identical jacket, watch, bracelet, phone, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "teo_neutral.webp",
+      "variants/teo/weekend/rubbing_neck/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/teo/weekend/rubbing_neck/worried.webp",
+    "look": "weekend/rubbing_neck",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Pose: right hand rubbing the back of his neck, left hand holding his phone at hip height. Expression: tense brows, lips pressed together, glancing aside. Edit weekend/rubbing_neck neutral master. Identical jacket, watch, bracelet, phone, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "teo_neutral.webp",
+      "variants/teo/weekend/rubbing_neck/neutral.webp"
+    ],
+    "created": "2026-12-07"
+  },
+  {
+    "file": "variants/teo/weekend/rubbing_neck/angry.webp",
+    "look": "weekend/rubbing_neck",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Pose: right hand rubbing the back of his neck, left hand holding his phone at hip height. Expression: frowning, jaw set. Edit weekend/rubbing_neck neutral master. Identical jacket, watch, bracelet, phone, hands, pose, framing, light and background. Only face changes.",
+    "size": "1024x1536",
+    "model": "image_gen",
+    "references": [
+      "teo_neutral.webp",
+      "variants/teo/weekend/rubbing_neck/neutral.webp"
+    ],
+    "created": "2026-12-07"
   }
 ]
