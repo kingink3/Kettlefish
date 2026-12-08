@@ -477,6 +477,4 @@ To the third chapter. The next one gives you more teams and fewer excuses. # spe
 # hide: all
 # chapter_end: 3
 Deep Water is live. Your team made its milestone. So did you.
-# title: Chapter 4 - coming soon
-Thank you for playing the first three chapters of Kettlefish.
--> END
+-> chapter4

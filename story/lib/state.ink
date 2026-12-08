@@ -85,6 +85,16 @@ VAR k_sam_memo = "none"
 VAR k_wiki = "none"
 VAR k_blackout = "none"
 VAR k_cancel = "none"
+// chapter 4
+VAR k_ollie_way = "none"
+VAR k_dana_sprint = "none"
+VAR k_loophole = "none"
+VAR k_sam_offer = "none"
+VAR k_lighthouse = "none"
+VAR k_netcode = "none"
+VAR k_oncall = "none"
+VAR k_mirror = "none"
+VAR k_ai_team = "none"
 
 // --- social flags ---
 VAR went_to_quiz = false
@@ -112,6 +122,13 @@ VAR sam_memo_covered = false
 VAR ira_quiet = false
 VAR lev_hint = false
 VAR burned_out_ch3 = false
+VAR sam_stays = false
+VAR moved_in = false
+VAR thinking_small = false
+VAR lev_offer_seed = false
+VAR lev_offer = false
+VAR mirror = "none"
+VAR burned_out_ch4 = false
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1
 VAR rom_marta = 0
