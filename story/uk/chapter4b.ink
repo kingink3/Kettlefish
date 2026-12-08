@@ -427,9 +427,7 @@ Halvard хоче мінус десять відсотків наших витр�
 # hide: all
 # chapter_end: 4
 Чотири команди випустили рік Driftline. Ти ‹зрозумів/зрозуміла›, який ти керівник, - і, можливо, яким хочеш бути.
-# title: Розділ 5 - незабаром
-Дякуємо, що зіграли перші чотири розділи Kettlefish.
--> END
+-> chapter5
 
 // ------------------------------------------------------------------
 // Style scores for the mirror episode (4.8): count hard-line and conflict-avoiding choices.

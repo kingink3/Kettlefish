@@ -1,6 +1,6 @@
-export const characters = ['marta', 'dana', 'helen', 'rina', 'viktor', 'ollie', 'sam', 'teo', 'lev', 'kostya', 'ira'] as const;
+export const characters = ['marta', 'dana', 'helen', 'rina', 'viktor', 'ollie', 'sam', 'teo', 'lev', 'kostya', 'ira', 'anton', 'mira'] as const;
 /** Characters the story never romances (no rom_<id> meter). */
-const notRomanceable: readonly string[] = ['helen', 'lev', 'kostya', 'ira'];
+const notRomanceable: readonly string[] = ['helen', 'lev', 'kostya', 'ira', 'anton', 'mira'];
 type Group = 'Skills' | 'Factions' | 'Wellbeing' | 'Relationships' | 'Romance';
 
 function group(group: Group, min: number, max: number, entries: readonly (readonly [string, string])[]) {

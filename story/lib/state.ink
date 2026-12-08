@@ -47,6 +47,8 @@ VAR rel_teo = 0
 VAR rel_lev = 1
 VAR rel_kostya = 0
 VAR rel_ira = 0
+VAR rel_anton = 0
+VAR rel_mira = 0
 
 // --- romance stage: 0 none, 1 spark, 2 dating, 3 partners, -1 ended ---
 // Season 1 romanceable: dana, ollie, teo, rina. Not: marta, viktor, helen, lev, sam.
@@ -95,6 +97,15 @@ VAR k_netcode = "none"
 VAR k_oncall = "none"
 VAR k_mirror = "none"
 VAR k_ai_team = "none"
+// chapter 5
+VAR k_mira_deal = "none"
+VAR k_kickback = "none"
+VAR k_crates = "none"
+VAR k_combat = "none"
+VAR k_statues = "none"
+VAR k_process = "none"
+VAR k_promise = "none"
+VAR k_raise = "none"
 
 // --- social flags ---
 VAR went_to_quiz = false
@@ -129,6 +140,27 @@ VAR lev_offer_seed = false
 VAR lev_offer = false
 VAR mirror = "none"
 VAR burned_out_ch4 = false
+VAR runway = 0
+VAR studio_name = "Off By One"
+VAR invites = 0
+VAR asked_dana = false
+VAR asked_ollie = false
+VAR asked_sam = false
+VAR asked_teo = false
+VAR asked_ira = false
+VAR joined_dana = false
+VAR joined_ollie = false
+VAR joined_sam = false
+VAR joined_teo = false
+VAR joined_ira = false
+VAR hired_strangers = false
+VAR ollie_weekends = false
+VAR low_price = false
+VAR self_published = false
+VAR took_kickback = false
+VAR took_anton = false
+VAR sold_studio = false
+VAR ending_id = "none"
 // --- engine HUD extras (not used by Season 1 story yet) ---
 VAR day = 1
 VAR rom_marta = 0
@@ -215,6 +247,10 @@ VAR rom_sam = 0
         ~ rel_kostya = clamp(rel_kostya + n, -5, 5)
     - character == "ira":
         ~ rel_ira = clamp(rel_ira + n, -5, 5)
+    - character == "anton":
+        ~ rel_anton = clamp(rel_anton + n, -5, 5)
+    - character == "mira":
+        ~ rel_mira = clamp(rel_mira + n, -5, 5)
     - character == "teo":
         ~ rel_teo = clamp(rel_teo + n, -5, 5)
     - character == "lev":
