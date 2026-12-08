@@ -427,9 +427,7 @@ To the fourth chapter. # speaker: Lev
 # hide: all
 # chapter_end: 4
 Four teams shipped a year of Driftline. You learned what kind of manager you are - and maybe what kind you want to be.
-# title: Chapter 5 - coming soon
-Thank you for playing the first four chapters of Kettlefish.
--> END
+-> chapter5
 
 // ------------------------------------------------------------------
 // Style scores for the mirror episode (4.8): count hard-line and conflict-avoiding choices.
