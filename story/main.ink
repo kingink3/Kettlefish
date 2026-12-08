@@ -7,5 +7,7 @@ INCLUDE chapter2.ink
 INCLUDE chapter2b.ink
 INCLUDE chapter3.ink
 INCLUDE chapter3b.ink
+INCLUDE chapter4.ink
+INCLUDE chapter4b.ink
 
 -> prologue

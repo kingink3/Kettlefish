@@ -14,12 +14,16 @@ const decisionIds = [
   'listen', 'plan', 'dig', 'same', 'favour', 'talk', 'talked', 'reported', 'ignored', 'split', 'delay', 'ship', 'weekend', 'calm', 'offline', 'push', 'process', 'self', 'mediate', 'rule', 'ignore', 'let_go', 'goals', 'extend', 'honest', 'inflate', 'team_first', 'kostya',
   'k_milestone', 'k_showcase', 'k_dupe', 'k_ollie_bonus', 'k_installs', 'k_sam_memo', 'k_wiki', 'k_blackout', 'k_cancel',
   'ms_contract', 'ms_contract_failed', 'ms_concede', 'ms_escalate', 'sc_real', 'sc_scripted', 'sc_crunch', 'dupe_rollback', 'dupe_bans', 'dupe_quiet', 'ob_bonus_rule', 'ob_rules', 'ob_quiet', 'in_teach', 'in_takeover', 'in_as_is', 'memo_correct', 'memo_quiet', 'memo_cover', 'wiki_talk', 'wiki_buddy', 'wiki_tough', 'bo_office', 'bo_scope', 'bo_shifts', 'cx_both', 'cx_lost', 'cx_own', 'cx_defend',
+  'k_ollie_way', 'k_dana_sprint', 'k_loophole', 'k_sam_offer', 'k_lighthouse', 'k_netcode', 'k_oncall', 'k_mirror', 'k_ai_team',
+  'ow_design', 'ow_replace', 'ow_defend', 'ds_honest', 'ds_cover', 'ds_demote', 'lh_metric', 'lh_punish', 'lh_ignore', 'so_fight', 'so_blessing', 'so_title', 'lh_sunset', 'lh_failed', 'lh_keep', 'lh_behind', 'nc_split', 'nc_full', 'nc_event', 'oc_rota', 'oc_rest', 'oc_job', 'mr_public', 'mr_coach', 'mr_dismiss', 'ai_pilot', 'ai_refuse', 'ai_execute',
 ] as const;
 const roleKeys = new Map([
   ['Junior Data Analyst', 'roleAnalyst'],
   ['Team Lead, Live Events', 'roleLead'],
   ['Deputy Lead, Live Events', 'roleDeputy'],
   ['Data Engineer, Platform', 'roleEngineer'],
+  ['Head of Delivery', 'roleHeadDelivery'],
+  ['Head of Data', 'roleHeadData'],
 ] as const);
 
 function humanize(id: string) {
