@@ -322,7 +322,7 @@ Friday evening. The Regatta ends on Sunday. Marta wants everyone's self-review o
 * {romance_enabled && rom_teo >= 1} [The rooftop with Teo. #icon: romance #cost: energy 5]
     ~ spend_energy(5)
     # bg: rooftop_night
-    # show: teo pleased center outfit=winter pose=romance
+    # show: teo pleased center outfit=weekend pose=romance
     It's cold. The blankets help. The bottle helps more. At nine the outage reaches the next district and the stars come out over Podil.
     I didn't post this. Any of this. That's how you know it's real. # speaker: Teo
     ~ rel("teo", 1)

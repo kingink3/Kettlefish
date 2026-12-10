@@ -65,7 +65,7 @@ The chart is clean and the line goes up. You look closer. Most of the new instal
 = ep_3_6
 ~ episode = "3.6"
 # bg: openspace_day
-# show: rina neutral center
+# show: rina neutral center outfit=weekend pose=sketching
 Two weeks later. Rina, the founder, stops by your desk in person, which she does about once a year.
 I read Sam's churn memo. "Forty-one percent of players who quit in Season 2 quit because of the inventory limit." That's exactly what I've been saying for a year. We'll remove the limit in Season 3. # speaker: Rina
 She leaves before you can answer. You open the memo.
@@ -209,7 +209,7 @@ Half the team has no power at home. The office has a generator for twelve people
     ~ last_pick = "scope"
     ~ k_blackout = "bo_scope"
     # hide: all
-    # show: helen neutral center
+    # show: helen neutral center pose=video_call
     {
     - k_milestone == "ms_contract":
         Helen remembers who showed her the appendix calmly in January. She asks one question about the Tuesday part, writes the date with her fountain pen, and agrees.

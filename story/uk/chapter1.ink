@@ -336,7 +336,7 @@
 Він у дизайн-доці. Що, якщо подумати, теж свого роду білд. # speaker: Teo
 # hide: teo
 # bg: publisher_office
-# show: helen neutral center
+# show: helen neutral center pose=video_call
 # show: teo worried right
 Дзвінок. Гелен Варга з Halvard Interactive сидить за столом, схожим на злітну смугу. У неї блокнот і перова ручка, і вона користується обома.
 Тео сказав нам, що сезонний лідерборд уже працює в тестовому білді. Наступної п'ятниці я хотіла б побачити його цифри залученості. # speaker: Helen
@@ -345,7 +345,7 @@
     ~ last_pick = "truth"
     ~ k_told_helen_truth = true
     Лідерборда ще немає в білді - він запланований на наступний сезон. Наступної п'ятниці я можу показати, як гравці користуються поточними івентами. Це найкращий проксі, який у нас є. # speaker: You
-    # show: helen pleased center
+    # show: helen pleased center pose=video_call
     Зрозуміло. Дякую за точність. Я поправлю свої нотатки. # speaker: Helen
     Вона щось пише перовою ручкою. Це триває досить довго.
     # show: teo angry right
@@ -359,7 +359,7 @@
     # show: teo worried right
     Він ковтає і вмикає мікрофон.
     Невелике уточнення з мого боку - лідерборд у дизайні, а не в білді. Моя помилка. # speaker: Teo
-    # show: helen neutral center
+    # show: helen neutral center pose=video_call
     Записала. Будь ласка, тримайте роадмап і реальність в одному документі, пане Марін. # speaker: Helen
     # show: teo pleased right
     Після дзвінка Тео видихає, наче був під водою.
@@ -372,7 +372,7 @@
     ~ helen_burned = true
     Я підтягну цифри до наступної п'ятниці. # speaker: You
     Через тиждень підтягувати нічого. Гелен питає двічі. Тео звинувачує «проблему з трекінгом». Ти сидиш поруч і мовчиш.
-    # show: helen angry center
+    # show: helen angry center pose=video_call
     Це вже не вперше, пане Марін. Я згадаю про це на рев'ю майлстоуна. # speaker: Helen
     ~ rep("publisher", -8)
     ~ rel("helen", -1)

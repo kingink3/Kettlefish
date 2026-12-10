@@ -9,7 +9,7 @@
 = ep_4_5
 ~ episode = "4.5"
 # bg: allhands_hall
-# show: rina pleased center
+# show: rina pleased center outfit=evening pose=arms_open
 August planning. Rina presents the autumn roadmap herself. Slide three is the Lighthouse: the in-game social hub she designed two years ago.
 The Lighthouse is the soul of Driftline. This autumn we give it a whole team. Guilds, music, a radio station. # speaker: Rina
 {eng_role(): Your team built the Lighthouse dashboard last year.|The Lighthouse team would be one of your four.} The numbers are not a secret, just unread: three percent of players open it in a month. It costs one team, full time, to keep it running.
