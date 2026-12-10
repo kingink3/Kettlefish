@@ -36,7 +36,7 @@ Rules for every image of a look:
 - `weekend/on_phone` - Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - "wait".
 
 ## rina
-- `evening/arms_open` - Outfit: black knee-length dress under an oatmeal cardigan with ink stains on the cuffs. Pose: arms open in welcome at waist height.
+- `evening/arms_open` - Outfit: black knee-length dress. Pose: arms open in welcome at waist height.
 - `weekend/sketching` - Outfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.
 
 ## lev
