@@ -180,5 +180,16 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Teo Marin as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. Copy the denim jacket's two buttoned flap pockets, metal buttons, tan topstitch and rolled sleeves. Under it, keep the clean white crew-neck tee from the second reference. Rest his hands out of sight below the crop.",
+    "references": [
+      "assets/characters/teo_neutral.webp",
+      "assets/characters/variants/teo/weekend/rubbing_neck/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
