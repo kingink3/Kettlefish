@@ -148,5 +148,15 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/worried.webp",
+    "prompt": "Use the attached images of Dana Petrenko. The warm lamplit portrait with city lights, if among the references, is the master to edit. Only change the eyes, eyebrows and mouth to show a hesitant, visibly downcast glance, gently pinched inner eyebrows and a small tense mouth. Preserve the same adult face, freckles, exact braided honey-blonde high ponytail and gold hoops, burgundy leather biker jacket with broad lapels, four visible snaps and asymmetric metal zip, matte black dress with horizontal straight neckline. Fully clothed and tasteful. Retain the exact pose and composition of the lamplit frame: vertical 2:3, closer three-quarter view leaning subtly forward, relaxed shoulders, hands outside frame, head tilted slightly toward frame right, full ponytail visible, dark blue-grey night window at frame right with restrained city light bokeh, amber lampshade partially cut off at upper left, amber light from the left. Soft painterly modern visual novel style. The plain-background portraits are identity and wardrobe references. No text, logos or watermarks.",
+    "references": [
+      "assets/characters/variants/dana/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
