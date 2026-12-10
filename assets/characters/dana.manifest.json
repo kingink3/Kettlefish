@@ -126,5 +126,16 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high detail on face and hands, no text, no logos, no watermark. Edit the second portrait, using the first for Dana Petrenko's identity: exact same adult face, freckles, eyes, honey-blonde high ponytail and small gold hoop earrings. Preserve the second portrait's outfit exactly: burgundy leather moto jacket with metal snaps, broad lapels and asymmetric zipper, over a matte black straight-neck dress. Pose: three-quarter view, closer framing from mid-chest up, leaning slightly toward the viewer, relaxed shoulders, entire head and ponytail top in frame, vertical 2:3. Soft warm lamp light from the side and subtle blurred city lights in the background instead of the plain background. Expression: a quiet, searching look, neutral mouth and attentive eyes toward the viewer. Fully clothed and tasteful, nothing suggestive beyond a warm look.",
+    "references": [
+      "assets/characters/dana_neutral.webp",
+      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
