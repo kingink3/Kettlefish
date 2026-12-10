@@ -188,5 +188,15 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
