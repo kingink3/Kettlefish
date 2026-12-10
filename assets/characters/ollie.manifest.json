@@ -126,5 +126,87 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/ollie/evening/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Ollie Brandt as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: charcoal button-down shirt, top button open, sleeves rolled to the elbow; dark jeans; no headphones, no hoodie. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. Wardrobe priority: the charcoal shirt with a single chest pocket is the sole top; copy its pointed collar and button spacing. No headphones, cap, hoodie, graphic shirt, or mug.",
+    "references": [
+      "assets/characters/ollie_neutral.webp",
+      "assets/characters/variants/ollie/evening/explaining/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/evening/romance/pleased.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): a warm private smile, gently raised mouth corners and softened eyes looking toward the viewer. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: charcoal button-down shirt, top button open, sleeves rolled to the elbow; dark jeans; no headphones, no hoodie. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/evening/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: charcoal button-down shirt, top button open, sleeves rolled to the elbow; dark jeans; no headphones, no hoodie. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/evening/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: charcoal button-down shirt, top button open, sleeves rolled to the elbow; dark jeans; no headphones, no hoodie. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Ollie Brandt as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. Keep the reference's exact brown-grey small plaid and black headphones resting symmetrically around his neck, and the cap backward with its size strap above his eyebrows.",
+    "references": [
+      "assets/characters/ollie_neutral.webp",
+      "assets/characters/variants/ollie/weekend/cap/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/romance/pleased.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): a warm private smile, gently raised mouth corners and softened eyes looking toward the viewer. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/ollie/weekend/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Ollie Brandt. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: faded teal crew-neck tee; open brown-and-grey flannel shirt, sleeves rolled; black cap worn backwards; over-ear headphones around his neck. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/ollie/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]

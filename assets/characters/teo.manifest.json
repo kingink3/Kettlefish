@@ -139,5 +139,87 @@
       "variants/teo/weekend/rubbing_neck/neutral.webp"
     ],
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Teo Marin as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: the sky-blue linen shirt open at the collar under a charcoal unstructured blazer; dark trousers; steel watch and blue braided bracelet on his left wrist. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. The blazer is dark charcoal and unstructured with notched lapels, over the exact open-collar sky-blue linen shirt from the second reference. No microphone in the evening outfit. Preserve his dark wavy hair, facial mark and precisely trimmed beard.",
+    "references": [
+      "assets/characters/teo_neutral.webp",
+      "assets/characters/variants/teo/evening/pitching/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/romance/pleased.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): a warm private smile, gently raised mouth corners and softened eyes looking toward the viewer. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: the sky-blue linen shirt open at the collar under a charcoal unstructured blazer; dark trousers; steel watch and blue braided bracelet on his left wrist. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: the sky-blue linen shirt open at the collar under a charcoal unstructured blazer; dark trousers; steel watch and blue braided bracelet on his left wrist. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: the sky-blue linen shirt open at the collar under a charcoal unstructured blazer; dark trousers; steel watch and blue braided bracelet on his left wrist. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Teo Marin as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. Copy the denim jacket's two buttoned flap pockets, metal buttons, tan topstitch and rolled sleeves. Under it, keep the clean white crew-neck tee from the second reference. Rest his hands out of sight below the crop.",
+    "references": [
+      "assets/characters/teo_neutral.webp",
+      "assets/characters/variants/teo/weekend/rubbing_neck/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/romance/pleased.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): a warm private smile, gently raised mouth corners and softened eyes looking toward the viewer. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/weekend/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: white crew-neck tee under a mid-blue denim jacket, sleeves pushed to the forearms; same steel watch and blue braided bracelet. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]

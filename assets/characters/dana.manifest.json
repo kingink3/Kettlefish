@@ -126,5 +126,88 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-07"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high detail on face and hands, no text, no logos, no watermark. Edit the second portrait, using the first for Dana Petrenko's identity: exact same adult face, freckles, eyes, honey-blonde high ponytail and small gold hoop earrings. Preserve the second portrait's outfit exactly: burgundy leather moto jacket with metal snaps, broad lapels and asymmetric zipper, over a matte black straight-neck dress. Pose: three-quarter view, closer framing from mid-chest up, leaning slightly toward the viewer, relaxed shoulders, entire head and ponytail top in frame, vertical 2:3. Soft warm lamp light from the side and subtle blurred city lights in the background instead of the plain background. Expression: a quiet, searching look, neutral mouth and attentive eyes toward the viewer. Fully clothed and tasteful, nothing suggestive beyond a warm look.",
+    "references": [
+      "assets/characters/dana_neutral.webp",
+      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/pleased.webp",
+    "prompt": "Use the attached images of Dana Petrenko. The warm lamplit portrait with city lights, if among the references, is the master to edit. Only change the eyes, eyebrows and mouth to show a small warm private smile and softened eyes looking toward the viewer, no broad grin. Preserve the same adult face, freckles, exact braided honey-blonde high ponytail and gold hoops, burgundy leather biker jacket with broad lapels, four visible snaps and asymmetric metal zip, matte black dress with horizontal straight neckline. Fully clothed and tasteful. Retain the exact pose and composition of the lamplit frame: vertical 2:3, closer three-quarter view leaning subtly forward, relaxed shoulders, hands outside frame, head tilted slightly toward frame right, full ponytail visible, dark blue-grey night window at frame right with restrained city light bokeh, amber lampshade partially cut off at upper left, amber light from the left. Soft painterly modern visual novel style. The plain-background portraits are identity and wardrobe references. No text, logos or watermarks.",
+    "references": [
+      "assets/characters/variants/dana/evening/romance/neutral.webp",
+      "assets/characters/variants/dana/evening/hands_on_hips/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/worried.webp",
+    "prompt": "Use the attached images of Dana Petrenko. The warm lamplit portrait with city lights, if among the references, is the master to edit. Only change the eyes, eyebrows and mouth to show a hesitant, visibly downcast glance, gently pinched inner eyebrows and a small tense mouth. Preserve the same adult face, freckles, exact braided honey-blonde high ponytail and gold hoops, burgundy leather biker jacket with broad lapels, four visible snaps and asymmetric metal zip, matte black dress with horizontal straight neckline. Fully clothed and tasteful. Retain the exact pose and composition of the lamplit frame: vertical 2:3, closer three-quarter view leaning subtly forward, relaxed shoulders, hands outside frame, head tilted slightly toward frame right, full ponytail visible, dark blue-grey night window at frame right with restrained city light bokeh, amber lampshade partially cut off at upper left, amber light from the left. Soft painterly modern visual novel style. The plain-background portraits are identity and wardrobe references. No text, logos or watermarks.",
+    "references": [
+      "assets/characters/variants/dana/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/evening/romance/angry.webp",
+    "prompt": "Use the attached images of Dana Petrenko. The warm lamplit portrait with city lights, if among the references, is the master to edit. Only change the eyes, eyebrows and mouth to show restrained hurt and disappointment, gaze level and steady toward the viewer, brows drawn together and slightly lowered, lips gently compressed, no rage or crying. Preserve the same adult face, freckles, exact braided honey-blonde high ponytail and gold hoops, burgundy leather biker jacket with broad lapels, four visible snaps and asymmetric metal zip, matte black dress with horizontal straight neckline. Fully clothed and tasteful. Retain the exact pose and composition of the lamplit frame: vertical 2:3, closer three-quarter view leaning subtly forward, relaxed shoulders, hands outside frame, head tilted slightly toward frame right, full ponytail visible, dark blue-grey night window at frame right with restrained city light bokeh, amber lampshade partially cut off at upper left, amber light from the left. Soft painterly modern visual novel style. The plain-background portraits are identity and wardrobe references. No text, logos or watermarks.",
+    "references": [
+      "assets/characters/variants/dana/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Dana Petrenko as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/dana_neutral.webp",
+      "assets/characters/variants/dana/weekend/stretch/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/pleased.webp",
+    "prompt": "Edit the exact reference romance portrait of Dana Petrenko. Change only the facial expression (eyes, brows, eyelids and mouth): a warm private smile, gently raised mouth corners and softened eyes looking toward the viewer. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/dana/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/worried.webp",
+    "prompt": "Edit the exact reference romance portrait of Dana Petrenko. Change only the facial expression (eyes, brows, eyelids and mouth): a hesitant glance down and slightly away, gently pinched inner brows and a tense mouth. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/dana/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Dana Petrenko. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/dana/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
