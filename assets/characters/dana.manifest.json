@@ -199,5 +199,15 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Dana Petrenko. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/dana/weekend/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
