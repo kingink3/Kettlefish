@@ -170,5 +170,15 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/teo/evening/romance/angry.webp",
+    "prompt": "Edit the exact reference romance portrait of Teo Marin. Change only the facial expression (eyes, brows, eyelids and mouth): restrained hurt and disappointment, slightly lowered and drawn-together brows, a tense jaw, and gently pressed lips. Keep gaze level toward viewer; no rage or tears. Preserve the subject precisely, including identity, hair, facial details, visible accessories, pose, shoulders, silhouette, framing, the exact lamp lighting and city lights background. Lock all clothing pixels and garment details: the sky-blue linen shirt open at the collar under a charcoal unstructured blazer; dark trousers; steel watch and blue braided bracelet on his left wrist. Maintain the same 2:3 composition and painterly visual novel style. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/variants/teo/evening/romance/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
