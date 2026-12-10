@@ -338,17 +338,17 @@
 Костя справді пригощає першим колом, а потім з'ясовує, що картка лишилася вдома. Сем сміється так, що мусить поставити келих.
 Пізно ввечері за столом лишається мало людей, і ти годину говориш з однією людиною.
 * {romance_enabled && rom_dana == 0} [З Даною, яка лишається, коли всі йдуть. #romance]
-    # show: dana pleased center outfit=evening
+    # show: dana pleased center outfit=evening pose=romance
     Вона розповідає про архітекторку, якою не стала. Ти - про ‹аналітика/аналітикиню›, ‹яким/якою› не ‹планував/планувала› бути. Коли ви встаєте, вона бере тебе за руку і не відпускає до самого таксі.
     ~ rom_dana = 1
     ~ rel("dana", 1)
 * {romance_enabled && rom_ollie == 0} [З Оллі, який пояснює неткод на серветці. #romance]
-    # show: ollie pleased center outfit=evening
+    # show: ollie pleased center outfit=evening pose=romance
     На третій серветці ти розумієш неткод, а він розуміє, що ти справді ‹слухав/слухала›. Він проводжає тебе до метро і цілує в щоку - дуже швидко, як баг, який хочеться виправити, поки ніхто не побачив.
     ~ rom_ollie = 1
     ~ rel("ollie", 1)
 * {romance_enabled && rom_teo == 0} [З Тео, який запізнився з квітами для барменки. #romance]
-    # show: teo pleased center outfit=evening
+    # show: teo pleased center outfit=evening pose=romance
     Квіти були на день народження барменки, каже він. А те, як він на тебе дивиться, каже, що наступні будуть не для неї.
     ~ rom_teo = 1
     ~ rel("teo", 1)

@@ -322,7 +322,7 @@
 * {romance_enabled && rom_teo >= 1} [Дах із Тео. #icon: romance #cost: energy 5]
     ~ spend_energy(5)
     # bg: rooftop_night
-    # show: teo pleased center outfit=winter pose=romance
+    # show: teo pleased center outfit=weekend pose=romance
     Холодно. Пледи допомагають. Пляшка допомагає більше. О дев'ятій відключення доходить до сусіднього району, і над Подолом проступають зорі.
     Я нічого з цього не запостив. Нічого. Отак і знаєш, що це по-справжньому. # speaker: Teo
     ~ rel("teo", 1)

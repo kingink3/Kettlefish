@@ -291,7 +291,7 @@ February. Launch day. {team_size()} people in the loft, a cake shaped like a lig
 {k_crates == "cr_full": A third of the negative reviews are about the crates.}
 {k_statues == "st_delay" || k_statues == "st_sort": One backer posts a photo of a repaired statue next to the game. Caption: "they told us the truth".}
 Two weeks later an email arrives from Halvard Interactive. It's from Helen.
-# show: helen neutral center
+# show: helen neutral center pose=pen_tap
 We'd like to acquire {studio_name}. The studio stays in Kyiv, the team keeps their jobs, you become a studio head inside Halvard. The number is in the attachment. It's a good number. # speaker: Helen
 {rel_helen >= 3: I remember the appendix in January three years ago. I want people who read contracts. # speaker: Helen}
 * [Sell. The team is safe, the money is real, and you've done the hardest part. #icon: work]
@@ -355,7 +355,7 @@ You have a good title and an empty calendar on Fridays.
 - else:
     By May the people who built the game have left, one polite email at a time. A studio is its people. You close {studio_name} properly: every salary paid, every laptop returned.
 }
-# show: marta neutral center
+# show: marta neutral center outfit=weekend pose=tote
 Two weeks later Marta - now CEO of Kettlefish - invites you for coffee.
 I need a COO who has run out of money once. They're the only ones who respect it. # speaker: Marta
 # hide: all

@@ -16,7 +16,7 @@ Every Halvard milestone pays for two months of salaries. Miss one, and the money
 = ep_3_1
 ~ episode = "3.1"
 # bg: publisher_office
-# show: helen neutral center
+# show: helen neutral center pose=video_call
 Tuesday, 11:00. A video call with Halvard. Helen sits in a glass office in another city, a fountain pen next to her keyboard.
 We can't accept milestone four. The build is fine. But the agreed scope included the crew retention feature, and I don't see it. # speaker: Helen
 {
@@ -38,7 +38,7 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
         ~ k_milestone = "ms_contract"
         You share the page and read the milestone line out loud, no adjectives.
         This is what milestone four says. Crew retention is a good idea, and we'd like to build it properly - here is a date for it in milestone five. # speaker: You
-        # show: helen pleased center
+        # show: helen pleased center pose=video_call
         Helen looks at the page for a long moment. Then she writes something with her fountain pen, on paper.
         Fair. I'll accept four today. Five gets crew retention, and I'll hold you to that date. # speaker: Helen
         ~ rep("publisher", 5)
@@ -48,7 +48,7 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
     - else:
         ~ k_milestone = "ms_contract_failed"
         You share the page. Something in your voice says "gotcha", and Helen hears it.
-        # show: helen angry center
+        # show: helen angry center pose=video_call
         I know what the appendix says. I wrote it. I'm asking what you'll do for us, not what you can get away with. # speaker: Helen
         She accepts the milestone on Friday, with a two-page list of "concerns" attached and her VP in copy.
         ~ rep("publisher", -5)
@@ -58,7 +58,7 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
 * [Agree to add crew retention now. Two extra weeks of work, the money matters more. #icon: work]
     ~ last_pick = "concede"
     ~ k_milestone = "ms_concede"
-    # show: helen pleased center
+    # show: helen pleased center pose=video_call
     Thank you. That's the partnership I was hoping for. # speaker: Helen
     The team hears about it at stand-up. Two weeks of work appear in a schedule that had none to spare. Nobody says anything, which is how you know they will later.
     ~ rep("publisher", 5)

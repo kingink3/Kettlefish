@@ -94,13 +94,13 @@ He's gone before you can ask anything else, already filming a short video for th
 
 = all_hands
 # bg: openspace_day
-# show: rina pleased center
+# show: rina pleased center outfit=evening pose=arms_open
 On Friday afternoon the whole studio squeezes into the open space for the all-hands.
 Rina Sol, the founder, stands on a chair because the stage is still in a box from the move.
 Two years ago Driftline was a prototype with one boat and a bug that made the sea solid. Today two million people sail in it. # speaker: Rina
 Next season we add cities. Real cities, sinking slowly, with players rebuilding them. I've wanted this since the first sketch. # speaker: Rina
 Somebody near you whispers: "And the publisher wants it in four months."
-# show: rina neutral center
+# show: rina neutral center outfit=evening pose=arms_open
 Welcome to everyone who joined this week. Ask stupid questions now. In a month they'll be expensive. # speaker: Rina
 # hide: all
 -> prologue_lev

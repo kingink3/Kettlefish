@@ -338,17 +338,17 @@ He walks you to your door. You invite him in for a last glass, and the night clo
 Kostya does buy the first round, then discovers his card is at home. Sam laughs so hard he has to put his glass down.
 Late in the evening the table thins out, and you end up talking to one person for an hour.
 * {romance_enabled && rom_dana == 0} [Dana, who stays when everyone else leaves. #romance]
-    # show: dana pleased center outfit=evening
+    # show: dana pleased center outfit=evening pose=romance
     She tells you about the architect she didn't become. You tell her about the analyst you didn't plan to be. When you both stand up, she takes your hand and doesn't let go until the taxi.
     ~ rom_dana = 1
     ~ rel("dana", 1)
 * {romance_enabled && rom_ollie == 0} [Ollie, who is explaining netcode on a napkin. #romance]
-    # show: ollie pleased center outfit=evening
+    # show: ollie pleased center outfit=evening pose=romance
     By the third napkin you understand netcode and he understands that you were listening. He walks you to the metro and kisses you on the cheek, very fast, like a bug he wants to fix before anyone sees.
     ~ rom_ollie = 1
     ~ rel("ollie", 1)
 * {romance_enabled && rom_teo == 0} [Teo, who arrived late with flowers for the bartender. #romance]
-    # show: teo pleased center outfit=evening
+    # show: teo pleased center outfit=evening pose=romance
     The flowers were for the bartender's birthday, he says. The way he looks at you says the next ones won't be.
     ~ rom_teo = 1
     ~ rel("teo", 1)

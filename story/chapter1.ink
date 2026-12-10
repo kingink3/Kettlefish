@@ -335,7 +335,7 @@ Is it? # speaker: You
 It's in a design doc. Which is a kind of build, if you think about it. # speaker: Teo
 # hide: teo
 # bg: publisher_office
-# show: helen neutral center
+# show: helen neutral center pose=video_call
 # show: teo worried right
 The call. Helen Varga from Halvard Interactive sits behind a desk that looks like a runway. She has a notebook and a fountain pen, and she uses both.
 Teo told us the seasonal leaderboard is live in the test build. I'd like to see its engagement numbers next Friday. # speaker: Helen
@@ -344,7 +344,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     ~ last_pick = "truth"
     ~ k_told_helen_truth = true
     The leaderboard isn't in the build yet - it's planned for the next season. Next Friday I can show how players use the current events, which is the best proxy we have. # speaker: You
-    # show: helen pleased center
+    # show: helen pleased center pose=video_call
     I see. Thank you for being precise. I'll adjust my notes. # speaker: Helen
     She writes something with the fountain pen. It takes a while.
     # show: teo angry right
@@ -358,7 +358,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     # show: teo worried right
     He swallows and unmutes.
     Small correction from my side - the leaderboard is in design, not in the build. My mistake. # speaker: Teo
-    # show: helen neutral center
+    # show: helen neutral center pose=video_call
     Noted. Please keep the roadmap and the reality in the same document, Mr Marin. # speaker: Helen
     # show: teo pleased right
     After the call Teo exhales like he's been underwater.
@@ -371,7 +371,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
     ~ helen_burned = true
     I'll pull the numbers for next Friday. # speaker: You
     A week later there are no numbers to pull. Helen asks twice. Teo blames "a tracking issue". You sit next to him and say nothing.
-    # show: helen angry center
+    # show: helen angry center pose=video_call
     This isn't the first time, Mr Marin. I'll mention it at the milestone review. # speaker: Helen
     ~ rep("publisher", -8)
     ~ rel("helen", -1)
