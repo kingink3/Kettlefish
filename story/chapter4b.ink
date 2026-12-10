@@ -131,6 +131,29 @@ And give me the Halloween event. It's our biggest month every year. Streamers ar
     Debt always collects. Usually on the worst night, on the biggest stage. # speaker: Lev #lev
 }
 ~ end_episode()
+-> autumn_walk
+
+= autumn_walk
+# hide: all
+# bg: park_autumn
+October. One Sunday the chestnuts on the hill above Podil turn yellow all at once, and you take the afternoon off for real.
+{
+- romance_enabled && rom_dana >= 2:
+    # show: dana pleased center outfit=weekend pose=romance
+    Dana walks fast, then slows down when she notices you're not keeping up. At the bench above the river she leans on your shoulder and says nothing for ten minutes, which for Dana is a speech.
+- romance_enabled && rom_ollie >= 2:
+    # show: ollie pleased center outfit=weekend pose=romance
+    Ollie fills his pockets with chestnuts "for science" and explains how he'd simulate falling leaves. At the bench above the river he stops explaining and just holds your hand.
+- romance_enabled && rom_teo >= 2:
+    # show: teo pleased center outfit=weekend pose=romance
+    Teo takes exactly one photo, of you, and puts the phone away. At the bench above the river he tells you about his father's garden, which he has never told anyone at work.
+- else:
+    # show: lev pleased center
+    Lev is on the bench above the river, as if he knew. He feeds the pigeons and asks about nothing but the leaves.
+    Every manager needs one afternoon a month when nobody can reach them. Not for rest - for perspective. # speaker: Lev
+}
+~ recover(5)
+~ motivate(5)
 -> ep_4_7
 
 // ------------------------------------------------------------------
@@ -272,6 +295,30 @@ How do you want to answer it? # speaker: Marta
     Every style becomes a caricature of itself if nobody stops it. You just stopped the only person who tried. # speaker: Lev #lev
 }
 ~ end_episode()
+-> warsaw_trip
+
+= warsaw_trip
+# hide: all
+# bg: station_night
+End of November. You take the night train to Warsaw to see the Warsaw teams in person - the first time anyone from your level has visited since spring.
+The platform smells of snow and diesel. The conductor checks your ticket by torchlight, because the station is on a scheduled outage too.
+# bg: warsaw_office
+In the morning the Warsaw office is all glass and hot desks. Through the window the old tower stands among the new ones like a grandfather at a wedding.
+{
+- k_sam_offer == "so_blessing" || (k_sam_offer == "so_fight" && not sam_stays):
+    # show: sam pleased center
+    Sam is waiting at the coffee machine with two cups. He works two floors up, at the other studio.
+    I told them you were coming. They want to know how you do the three questions. I said you'd explain it better than I do. # speaker: Sam
+    ~ rel("sam", 1)
+- else:
+    The Warsaw leads walk you through their boards. Their problems are the same as Kyiv's, with a different coffee machine.
+}
+{mirror == "hard": People here choose their words very carefully around you. You notice it, and you notice that you notice.}
+{mirror == "soft": Someone asks you, half joking, whether you ever say no. You say no. Everyone laughs, a little too long.}
+You take the train back the same night with a notebook full of things nobody would have told you on a video call.
+~ rep("team", 2)
+~ gain("leadership", 1)
+~ spend_energy(10)
 -> evening_4b
 
 // ------------------------------------------------------------------

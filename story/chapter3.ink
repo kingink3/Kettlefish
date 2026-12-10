@@ -212,6 +212,21 @@ It's on a streamer's channel already. The rare pearl price on the player market 
     ~ rep("players", -5)
     ~ rel("ollie", -1)
 -
+{last_pick != "rollback":
+    # hide: all
+    # bg: cert_lab
+    # show: sam worried center
+    Saturday, 09:10. The PC fix is live. The console version sits in the certification room, on a row of dev kits that run one test at a time.
+    Platform holders check every build twice. The earliest they can pass it is Tuesday. Until then the dupe still works on consoles. # speaker: Sam
+    {studied_cert: You know this queue from the evening with the certification guide. You asked for an expedited slot at midnight, so Tuesday is already the fast lane.}
+    {
+    - last_pick == "bans":
+        You close crate trading on consoles only and post one honest line - PC fixed, consoles on Tuesday.
+        ~ rep("players", 1)
+    - else:
+        You close crate trading on consoles only. Without an announcement, the forums decide it's another bug.
+    }
+}
 # hide: all
 # show: lev neutral center
 {
