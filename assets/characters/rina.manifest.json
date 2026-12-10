@@ -78,5 +78,37 @@
     "references": [
       "assets/characters/variants/rina/evening/arms_open/neutral.webp"
     ]
+  },
+  {
+    "file": "variants/rina/weekend/sketching/neutral.webp",
+    "look": "weekend/sketching",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.\nNeutral emotion: calm, listening attentively. Use the attached images only for the identity of Rina, the same adult woman with short pink curls and freckles. The cardigan portrait with the closed sketchbook is her original base neutral. All outfit, pose and prop details are specified above. Keep the usual pink curl color when tied up. Her left hand, on the right of the image, supports the open sketchbook at waist level. Her right hand holds a single pencil against the open page. Show the whole head, including tied curls, and both entire hands. Simple compositional framing, same muted warm-grey background.",
+    "references": [
+      "assets/characters/rina_neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/weekend/sketching/pleased.webp",
+    "look": "weekend/sketching",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.\nEdit the attached neutral master. Pleased expression: a genuine small smile, relaxed, lips softly closed and cheeks slightly lifted. Change only the central face. Keep the same freckles, pink tied-up curls, white crewneck tee with its rolled cuffs, paint-spotted denim overalls with the same straps, brass hardware, seams and paint patterns, open brown sketchbook, and single pencil. Preserve both hands and the exact grip and placement of the pencil and sketchbook. Keep head angle, shoulders, framing, background and lighting, and keep the entire head and hands in the same positions. Render the illustration as a clean rectangular full-bleed art image.",
+    "references": [
+      "assets/characters/variants/rina/weekend/sketching/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/weekend/sketching/worried.webp",
+    "look": "weekend/sketching",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.\nEdit the attached neutral master. Worried expression: tense brows, lips pressed together, glancing aside. Visible concern in face only. Change only the central face. Keep the same freckles, pink tied-up curls, white crewneck tee with its rolled cuffs, paint-spotted denim overalls with the same straps, brass hardware, seams and paint patterns, open brown sketchbook, and single pencil. Preserve both hands and the exact grip and placement of the pencil and sketchbook. Keep head angle, shoulders, framing, background and lighting, and keep the entire head and hands in the same positions. Render the illustration as a clean rectangular full-bleed art image.",
+    "references": [
+      "assets/characters/variants/rina/weekend/sketching/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/weekend/sketching/angry.webp",
+    "look": "weekend/sketching",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.\nEdit the attached neutral master. Angry expression: frowning, jaw set. Direct angry gaze and brows drawn down, mouth closed. Make it distinct from worry. Change only the central face. Keep the same freckles, pink tied-up curls, white crewneck tee with its rolled cuffs, paint-spotted denim overalls with the same straps, brass hardware, seams and paint patterns, open brown sketchbook, and single pencil. Preserve both hands and the exact grip and placement of the pencil and sketchbook. Keep head angle, shoulders, framing, background and lighting, and keep the entire head and hands in the same positions. Render the illustration as a clean rectangular full-bleed art image.",
+    "references": [
+      "assets/characters/variants/rina/weekend/sketching/neutral.webp"
+    ]
   }
 ]
