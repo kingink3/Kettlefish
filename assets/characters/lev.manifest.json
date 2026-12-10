@@ -73,5 +73,37 @@
     "references": [
       "assets/characters/variants/lev/evening/cup/neutral.webp"
     ]
+  },
+  {
+    "file": "variants/lev/weekend/chess/neutral.webp",
+    "look": "weekend/chess",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.\nNeutral emotion: calm, listening attentively. Retain Lev's recognizable aged face, silver waves visible under the cap, white beard and warm eyes. In his right hand, pinch a single clearly carved wooden horse-head chess knight by its base at eye height, to the side of his face, and study it with an attentive gaze. Keep the left hand relaxed and visible at waist level. Make the cable knit, oatmeal tone and sewn elbow patches clear, including the patch on the raised arm where visible. No desk, no chessboard, no glasses, cords, cup, notebook or pen. Full rectangular illustration.",
+    "references": [
+      "assets/characters/lev_neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/weekend/chess/pleased.webp",
+    "look": "weekend/chess",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.\nEdit the attached neutral master. Pleased expression: a genuine small smile, relaxed. His eyes soften while he studies the wooden knight and his lips curve gently up beneath his moustache. Change only the central face. Preserve Lev's recognizable face, head angle, silver hair and white beard. Keep the exact grey herringbone flat cap, oatmeal cable-knit sweater with both brown oval elbow patches, the same sleeve length and ribbed collar and cuffs, the same carved wooden horse-head knight held at eye height, his exact grip, both hands in the same positions, the framing, lighting and background. Full-bleed rectangular illustration.",
+    "references": [
+      "assets/characters/variants/lev/weekend/chess/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/weekend/chess/worried.webp",
+    "look": "weekend/chess",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.\nEdit the attached neutral master. Worried expression: tense brows, lips pressed together, glancing aside. Lift and draw together the inner eyebrows. Shift just the irises subtly off the knight toward the nearby lower corner without turning his head. Change only the central face. Preserve Lev's recognizable face, head angle, silver hair and white beard. Keep the exact grey herringbone flat cap, oatmeal cable-knit sweater with both brown oval elbow patches, the same sleeve length and ribbed collar and cuffs, the same carved wooden horse-head knight held at eye height, his exact grip, both hands in the same positions, the framing, lighting and background. Full-bleed rectangular illustration.",
+    "references": [
+      "assets/characters/variants/lev/weekend/chess/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/weekend/chess/angry.webp",
+    "look": "weekend/chess",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.\nEdit the attached neutral master. Angry expression: frowning, jaw set. Lower his brows down and inward, slightly narrow his gaze at the knight and set the closed mouth firmly beneath his moustache. Maintain his original head angle. Change only the central face. Preserve Lev's recognizable face, head angle, silver hair and white beard. Keep the exact grey herringbone flat cap, oatmeal cable-knit sweater with both brown oval elbow patches, the same sleeve length and ribbed collar and cuffs, the same carved wooden horse-head knight held at eye height, his exact grip, both hands in the same positions, the framing, lighting and background. Full-bleed rectangular illustration.",
+    "references": [
+      "assets/characters/variants/lev/weekend/chess/neutral.webp"
+    ]
   }
 ]
