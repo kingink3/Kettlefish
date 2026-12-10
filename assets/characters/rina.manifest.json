@@ -45,5 +45,38 @@
       "assets/judgement-novel/backgrounds/bg_openspace_day.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "variants/rina/evening/arms_open/neutral.webp",
+    "look": "evening/arms_open",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black knee-length dress. Pose: arms open in welcome at waist height.\nEdit the attached neutral look. Remove the oatmeal cardigan completely, including its cuffs, stripes and buttons. Preserve the current opaque matte black dress, its existing neckline, fitted waist and pleated skirt. Show the dress as sleeveless with ordinary broad shoulder coverage and natural uncovered arms. Keep the same face, calm attentive expression, curls, freckles, both open palms, hand position, head position, scale, lighting, and background. Match the original composition; edit only the clothing and the areas it covered.",
+    "references": [
+      "assets/characters/rina_neutral.webp",
+      "afae3a4a65c55320d1339299ab6b6148180de959:assets/characters/variants/rina/evening/arms_open/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/evening/arms_open/pleased.webp",
+    "look": "evening/arms_open",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black knee-length dress. Pose: arms open in welcome at waist height.\nEdit the attached neutral look master. Pleased expression: a genuine small smile, relaxed. Make the expression clearly read pleased with a small smile and gently lifted cheeks. Edit only the central face. Maintain exactly the same identity, freckles, pink curls, sleeveless black dress with the same neckline, panel seams, waistband and skirt folds, exposed arms, both hands, all finger placement, framing, light and background. Keep head upright in the same position. Preserve all visual details outside the face.",
+    "references": [
+      "assets/characters/variants/rina/evening/arms_open/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/evening/arms_open/worried.webp",
+    "look": "evening/arms_open",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black knee-length dress. Pose: arms open in welcome at waist height.\nEdit the attached neutral look master. Worried expression: tense brows, lips pressed together, glancing aside. Subtle but unmistakable concern. Edit only the central face. Maintain exactly the same identity, freckles, pink curls, sleeveless black dress with the same neckline, panel seams, waistband and skirt folds, exposed arms, both hands, all finger placement, framing, light and background. Keep head upright in the same position. Preserve all visual details outside the face.",
+    "references": [
+      "assets/characters/variants/rina/evening/arms_open/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/rina/evening/arms_open/angry.webp",
+    "look": "evening/arms_open",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: black knee-length dress. Pose: arms open in welcome at waist height.\nEdit the attached neutral look master. Angry expression: frowning, jaw set. Direct, unmistakably angry glare, inner eyebrows drawn down and inward, mouth closed with corners slightly down. Restrained anger. Edit only the central face. Maintain exactly the same identity, freckles, pink curls, sleeveless black dress with the same neckline, panel seams, waistband and skirt folds, exposed arms, both hands, all finger placement, framing, light and background. Keep head upright in the same position. Preserve all visual details outside the face.",
+    "references": [
+      "assets/characters/variants/rina/evening/arms_open/neutral.webp"
+    ]
   }
 ]
