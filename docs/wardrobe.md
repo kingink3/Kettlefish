@@ -36,7 +36,7 @@ Rules for every image of a look:
 - `weekend/on_phone` - Outfit: navy zip fleece, navy running cap; steel watch. Pose: phone to his right ear, left palm raised toward the viewer - "wait".
 
 ## rina
-- `evening/arms_open` - Outfit: black knee-length dress under an oatmeal cardigan with ink stains on the cuffs. Pose: arms open in welcome at waist height.
+- `evening/arms_open` - Outfit: black knee-length dress. Pose: arms open in welcome at waist height.
 - `weekend/sketching` - Outfit: paint-spotted denim overalls over a white tee; curls tied up. Pose: holds an open sketchbook in her left hand and draws in it with a pencil in her right.
 
 ## lev
@@ -44,5 +44,5 @@ Rules for every image of a look:
 - `weekend/chess` - Outfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.
 
 ## helen
-- `default/video_call` - Outfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view.
+- `default/video_call` - Outfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.
 - `default/pen_tap` - Outfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.

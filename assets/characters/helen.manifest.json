@@ -38,5 +38,70 @@
       "https://github.com/kingink3/Lab/blob/542f3d4ae3489539f5fe3e85695c49fa4d6f05ab/assets/judgement-novel/characters/helen_neutral.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "variants/helen/default/video_call/neutral.webp",
+    "look": "default/video_call",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.\nEdit the attached neutral portrait. Keep Helen's face, bob, neutral expression, blazer, ivory blouse, jewellery, light, composition and notebook edge. Replace the clasp with an obviously different, relaxed pose. Her right hand is at lower left and her left hand at lower right, comfortably apart, backs of both hands visible, fingers relaxed on the horizontal desk surface. Leave a clear central gap of at least one hand width between the hands. The hands do not touch at all. Each hand has one thumb and four normal fingers; correctly attached and proportioned, nails oriented naturally, fingers largely parallel. Keep both complete hands in frame and allow enough desk at the very bottom to support them. Keep the notebook partially visible near the lower right without covering the hands. Full rectangular image.",
+    "references": [
+      "assets/characters/helen_neutral.webp",
+      "92fd48dccedd433ae1e7ec7c74469b7b3cdd2d01:assets/characters/variants/helen/default/video_call/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/video_call/pleased.webp",
+    "look": "default/video_call",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.\nEdit the attached neutral master. Pleased expression: a genuine small smile, relaxed. Lift both mouth corners and soften her eyes, a warm but contained professional smile. Change only her expression. Keep the same head position, side-parted ash blonde bob, silver hoop earrings, black tailored blazer and its sleeve buttons, ivory open-collar blouse and both cuffs, silver bracelet and ring, and the notebook edge at the lower right. Keep both palms resting separately on the desk, with the exact same wrists, fingers, positions and large central gap. Preserve the same camera angle, lighting, background and full rectangular framing.",
+    "references": [
+      "assets/characters/variants/helen/default/video_call/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/video_call/worried.webp",
+    "look": "default/video_call",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.\nEdit the attached neutral master. Worried expression: tense brows, lips pressed together, glancing aside. A composed executive showing unmistakable concern through her lifted inner brows and a small sideways glance. Change only her expression. Keep the same head position, side-parted ash blonde bob, silver hoop earrings, black tailored blazer and its sleeve buttons, ivory open-collar blouse and both cuffs, silver bracelet and ring, and the notebook edge at the lower right. Keep both palms resting separately on the desk, with the exact same wrists, fingers, positions and large central gap. Preserve the same camera angle, lighting, background and full rectangular framing.",
+    "references": [
+      "assets/characters/variants/helen/default/video_call/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/video_call/angry.webp",
+    "look": "default/video_call",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.\nEdit the attached neutral master. Angry expression: frowning, jaw set, icy and polite. A direct cool stare, brows drawn slightly downward and together, tight closed lips and a faint controlled frown. Keep it composed, not openly furious. Change only her expression. Keep the same head position, side-parted ash blonde bob, silver hoop earrings, black tailored blazer and its sleeve buttons, ivory open-collar blouse and both cuffs, silver bracelet and ring, and the notebook edge at the lower right. Keep both palms resting separately on the desk, with the exact same wrists, fingers, positions and large central gap. Preserve the same camera angle, lighting, background and full rectangular framing.",
+    "references": [
+      "assets/characters/variants/helen/default/video_call/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/pen_tap/neutral.webp",
+    "look": "default/pen_tap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.\nNeutral emotion: calm, listening attentively. Use the attached images for Helen's identity. The wider seated portrait with the dark desk is the base identity reference. Now show her standing, with neither a desk nor a chair in the scene. Retain her mature face, ash-blonde bob, blue eyes, silver hoop earrings, and base office outfit: fitted black blazer over the original open-collared ivory blouse. Her left hand, on viewer right, supports the open dark-cover notebook from underneath at mid-torso height. Her right hand, on viewer left, holds and taps the right-hand page with one black fountain pen using a natural relaxed writing grip. Both complete hands inside the frame, independent non-overlapping silhouettes, no extra fingers, no extra props. Keep recognizable face and calm direct attention.",
+    "references": [
+      "assets/characters/helen_neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/pen_tap/pleased.webp",
+    "look": "default/pen_tap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.\nEdit the attached neutral master. Pleased expression: a genuine small smile, relaxed. Raise the corners of the mouth and soften the eyes for a restrained but clearly pleased expression. Change only the expression. Keep the character's ash-blonde bob, silver hoops, bracelet and ring, same fitted black blazer, same ivory open-collar blouse, cuffs and buttons, black belt, standing pose, exact positioning and angle of the open notebook and fountain pen, the same hands and fingers, same head angle, framing, lighting and background. Keep the complete portrait with both hands and head inside the frame.",
+    "references": [
+      "assets/characters/variants/helen/default/pen_tap/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/pen_tap/worried.webp",
+    "look": "default/pen_tap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.\nEdit the attached neutral master. Worried expression: tense brows, lips pressed together, glancing aside. Tip her eyes slightly to one side as if quietly concerned, with the inner brows lifted and knit together. Change only the expression. Keep the character's ash-blonde bob, silver hoops, bracelet and ring, same fitted black blazer, same ivory open-collar blouse, cuffs and buttons, black belt, standing pose, exact positioning and angle of the open notebook and fountain pen, the same hands and fingers, same head angle, framing, lighting and background. Keep the complete portrait with both hands and head inside the frame.",
+    "references": [
+      "assets/characters/variants/helen/default/pen_tap/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/helen/default/pen_tap/angry.webp",
+    "look": "default/pen_tap",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.\nEdit the attached neutral master. Angry expression: frowning, jaw set, icy and polite. A direct cold gaze, slightly lowered inner brows and firmly set closed lips. Restrained executive displeasure. Change only the expression. Keep the character's ash-blonde bob, silver hoops, bracelet and ring, same fitted black blazer, same ivory open-collar blouse, cuffs and buttons, black belt, standing pose, exact positioning and angle of the open notebook and fountain pen, the same hands and fingers, same head angle, framing, lighting and background. Keep the complete portrait with both hands and head inside the frame.",
+    "references": [
+      "assets/characters/variants/helen/default/pen_tap/neutral.webp"
+    ]
   }
 ]
