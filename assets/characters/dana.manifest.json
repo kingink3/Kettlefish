@@ -168,5 +168,16 @@
     "size": "1024x1536",
     "model": "Codex built-in (image_gen)",
     "created": "2026-12-10"
+  },
+  {
+    "file": "assets/characters/variants/dana/weekend/romance/neutral.webp",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading, muted natural palette with one accent colour per character, high facial detail. Same adult Dana Petrenko as the base reference and the outfit reference. Match the exact face, age, eyes, hairstyle, facial hair or freckles, and jewellery appropriate to the outfit. Copy precisely the clothing and accessories from the outfit reference. Outfit: burgundy running windbreaker zipped to mid-chest, hood down; black leggings; black running watch on her left wrist; hair in the usual braided ponytail. Match the visible jewelry to the weekend reference. Let her arms rest naturally below the crop. Change the pose: relaxed shoulders, closer three-quarter portrait from mid-chest up, entire head visible with a little headroom, hands and props below the frame, leaning slightly toward the viewer. Vertical 2:3. Soft warm lamp light from the side and blurred city lights outside a window instead of the plain background. Expression: a quiet, searching look, attentive eyes, relaxed unsmiling mouth. Fully clothed and tasteful. No text, logos or watermark. ",
+    "references": [
+      "assets/characters/dana_neutral.webp",
+      "assets/characters/variants/dana/weekend/stretch/neutral.webp"
+    ],
+    "size": "1024x1536",
+    "model": "Codex built-in (image_gen)",
+    "created": "2026-12-10"
   }
 ]
