@@ -44,5 +44,5 @@ Rules for every image of a look:
 - `weekend/chess` - Outfit: grey tweed flat cap, old oatmeal cable-knit sweater with elbow patches. Pose: holds a wooden chess knight between finger and thumb at eye height, studying it.
 
 ## helen
-- `default/video_call` - Outfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view.
+- `default/video_call` - Outfit: the base office outfit (black blazer, ivory blouse). Pose: head and shoulders framed like a webcam shot from slightly below, a notebook edge in view; both hands rest separately on the desk, palms down.
 - `default/pen_tap` - Outfit: the base office outfit. Pose: standing, notebook held open in her left hand, tapping it with a fountain pen in her right.
