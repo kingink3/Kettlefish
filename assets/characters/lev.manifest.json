@@ -41,5 +41,37 @@
       "assets/judgement-novel/characters/lev_worried.png"
     ],
     "created": "2026-12-06"
+  },
+  {
+    "file": "variants/lev/evening/cup/neutral.webp",
+    "look": "evening/cup",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: brown corduroy jacket over a dark-green knit, dark-green wool scarf loosely knotted. Pose: standing, both hands around a tea cup at chest height.\nNeutral emotion: calm, listening attentively. Use the attached portrait for Lev's identity: keep his recognizable aged face, wavy silver hair and full neat white beard. He is standing upright, centered, holding a single simple tea cup with both hands at chest height, with both hands fully visible. No table, no saucer, no notebook, no pen, no eyewear or neck cord. The scarf is visibly dark green and loosely knotted with the knit visible underneath. Preserve the earthy palette, warm key and cool rim. Clean rectangular full-bleed illustration.",
+    "references": [
+      "assets/characters/lev_neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/evening/cup/pleased.webp",
+    "look": "evening/cup",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: brown corduroy jacket over a dark-green knit, dark-green wool scarf loosely knotted. Pose: standing, both hands around a tea cup at chest height.\nEdit the attached neutral portrait. Pleased expression: a genuine small smile, relaxed. Let the mouth corners subtly lift under his moustache and let his eyes soften. Change only brows, eyes and mouth, preserving silver hair and beard, age, facial proportions and head position. Keep the same brown corduroy jacket, including exact collar, both breast pockets, buttons, cuffs, the same dark-green knit and the same loosely knotted green scarf with two fringed ends. Keep the same ceramic tea cup at the same position, both hands and fingers wrapped around it, and the same framing, lighting and background. Render as a rectangular full-bleed illustration.",
+    "references": [
+      "assets/characters/variants/lev/evening/cup/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/evening/cup/worried.webp",
+    "look": "evening/cup",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: brown corduroy jacket over a dark-green knit, dark-green wool scarf loosely knotted. Pose: standing, both hands around a tea cup at chest height.\nEdit the attached neutral portrait. Worried expression: tense brows, lips pressed together, glancing aside. Draw up the inner eyebrows and shift only the eyes sideways so the reading is concerned. Change only brows, eyes and mouth, preserving silver hair and beard, age, facial proportions and head position. Keep the same brown corduroy jacket, including exact collar, both breast pockets, buttons, cuffs, the same dark-green knit and the same loosely knotted green scarf with two fringed ends. Keep the same ceramic tea cup at the same position, both hands and fingers wrapped around it, and the same framing, lighting and background. Render as a rectangular full-bleed illustration.",
+    "references": [
+      "assets/characters/variants/lev/evening/cup/neutral.webp"
+    ]
+  },
+  {
+    "file": "variants/lev/evening/cup/angry.webp",
+    "look": "evening/cup",
+    "prompt": "Style: modern visual novel character art, semi-realistic proportions, clean confident linework, soft painterly shading with one warm key light from the upper left and a cool rim light, muted natural palette with one accent colour per character, calm and grounded mood, subtle dry humour in the expression, high detail on face and hands, no text, no logos, no watermark. Same character as the attached reference. Waist-up, vertical 2:3, plain light warm-grey background, whole head and both hands inside the frame.\nOutfit: brown corduroy jacket over a dark-green knit, dark-green wool scarf loosely knotted. Pose: standing, both hands around a tea cup at chest height.\nEdit the attached neutral portrait. Angry expression: frowning, jaw set. Lower the brows inward and give him a hard direct look, with tightly set lips and restrained anger. Change only brows, eyes and mouth, preserving silver hair and beard, age, facial proportions and head position. Keep the same brown corduroy jacket, including exact collar, both breast pockets, buttons, cuffs, the same dark-green knit and the same loosely knotted green scarf with two fringed ends. Keep the same ceramic tea cup at the same position, both hands and fingers wrapped around it, and the same framing, lighting and background. Render as a rectangular full-bleed illustration.",
+    "references": [
+      "assets/characters/variants/lev/evening/cup/neutral.webp"
+    ]
   }
 ]
