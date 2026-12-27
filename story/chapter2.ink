@@ -80,10 +80,10 @@ Three weeks. No handover. Where do you start?
 - last_pick == "listen":
     Two days of listening and you found two problems nobody had written down. That's the handover. It was in people's heads, not in the spreadsheet. # speaker: Lev #lev
 - last_pick == "plan":
-    A beautiful plan that nobody argued with. When nobody argues in week one, it's not agreement - it's distance. # speaker: Lev #lev
+    Everyone wrote "looks good"? In the first week? I'd be nervous. People who care about a plan argue with it. # speaker: Lev #lev
     Kostya wrote "done by day 10" because you asked him to fill in a cell. Ask him what he thinks, not where he fits. # speaker: Lev #lev
 - else:
-    One call, and you found the midnight fix that lived in one man's head. Every inherited system has one. Your job is to find it before it finds you. # speaker: Lev #lev
+    He carried that fix in his head from event to event, and nobody asked until you did. Look for the next one. There's always a next one. # speaker: Lev #lev
 }
 ~ end_episode()
 -> ep_2_2
@@ -127,7 +127,7 @@ Three weeks. No handover. Where do you start?
     - lead_role():
         The results stay with Sam, with you checking his work. That's the deal I made on Monday, and I'm not changing it because we're friends. # speaker: You
         # show: dana angry right
-        Dana's jaw sets. Then, after a long second, she nods.
+        Dana picks at the tape on the glass door until a corner comes off.
         Fine. But when he gets stuck, he comes to me, not to you. # speaker: Dana
         ~ rel("dana", -1)
         ~ rel("sam", 1)
@@ -194,7 +194,7 @@ Three weeks. No handover. Where do you start?
 # show: lev neutral center
 {
 - last_pick == "same_rules":
-    Friendship survived the rules. It usually does. What it doesn't survive is finding out later that the rules bent for someone else. # speaker: Lev #lev
+    Somebody sulked for an evening, and that's the whole price. Cheap. Bend the rules for a friend, and the rest of the team knows by Friday. # speaker: Lev #lev
 - last_pick == "favour":
     A favour to a friend is free on the day you do it. You pay for it later, and usually someone else pays first. # speaker: Lev #lev
 - else:
@@ -242,9 +242,9 @@ You know from the logs that his builds ran until 4 a.m. three nights in a row.
 # show: lev neutral center
 {
 - last_pick == "talk":
-    People hide problems when they think the problem is them. You showed him the problem was the crash. Now he'll bring you the next one early. # speaker: Lev #lev
+    Three nights alone with one crash, and he was ashamed of it. Now he knows what happens when he tells you. Coffee. He'll come sooner next time. # speaker: Lev #lev
 - last_pick == "report":
-    You protected the process and lost the person. Sometimes that's the right trade. Here you skipped the cheap step: asking him first. # speaker: Lev #lev
+    Marta did her part, and he still stopped asking you for help. What would it have cost you to wake him first? # speaker: Lev #lev
 - else:
     You were kind to his sleep and unkind to his work. The report he didn't read will come back with your name on it. # speaker: Lev #lev
 }
@@ -426,13 +426,13 @@ Teo has paid three streamers to show off the new reward screen on Monday. The po
 # show: lev neutral center
 {
 - last_pick == "split":
-    You separated what was urgent from what was broken, with the switch that exists for exactly that. A moved date can be moved back. Players' trust can't. # speaker: Lev #lev
+    The switch was there the whole time, and you used it. Teo will forgive you the streamers. Players who stop believing the numbers just leave. # speaker: Lev #lev
 - last_pick == "delay":
     Careful is good. But you held back the fix for cheaters because of a display bug in a feature you could switch off. Ask what each part of a release protects. # speaker: Lev #lev
 - last_pick == "ship":
     "It's only the display" is true for engineers. For players the screen is the game. # speaker: Lev #lev
 - else:
-    Heroic weekend, and players still saw the wrong numbers for six days. Heroics are what we do when we didn't use the simpler switch. # speaker: Lev #lev
+    You, Ollie and Sam gave up a weekend, and the screen still lied for six days. There was a switch. Nobody even looked at it. # speaker: Lev #lev
 }
 ~ end_episode()
 -> chapter2b

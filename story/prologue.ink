@@ -116,7 +116,7 @@ You tell him about Marta who gives no instructions, Dana who gives numbers witho
 - last_pick == "clarify":
     # show: lev pleased center
     You asked what it was for. Most people don't - they're afraid of looking slow. # speaker: Lev #lev
-    A request without a deadline is a question, not a gift. Asking cost you five minutes and saved you three days. # speaker: Lev #lev
+    Five minutes by the coffee machine, and you got three days back. I'd take that trade every week. # speaker: Lev #lev
     ~ rel("lev", 1)
 - last_pick == "overdeliver":
     A night of work for a "whenever". Your report was good, and nobody needed most of it. # speaker: Lev #lev

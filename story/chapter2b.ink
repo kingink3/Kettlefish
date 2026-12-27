@@ -42,7 +42,7 @@ A hundred and forty people turn to look at you. Sam stares at his shoes. {deputy
         The rewards are correct, the screen shows them wrong for four percent of players. The fix is in certification. I'll post an update to players today. # speaker: You
     }
     # show: viktor neutral center
-    Viktor looks at you for a long moment, then clicks to the next slide.
+    Viktor grunts and clicks to the next slide.
     Later three people from other teams write to you: "good answer".
     ~ gain("communication", 1)
     ~ rep("team", 3)
@@ -62,7 +62,7 @@ A hundred and forty people turn to look at you. Sam stares at his shoes. {deputy
     With respect, the slide leaves out why. If we're going to judge the event, let's judge it with the context. # speaker: You
     # show: viktor angry center
     Context is what people ask for when the numbers are bad. # speaker: Viktor
-    The room goes very quiet. Your team loves you for it. Viktor doesn't.
+    Somebody near the kitchen puts a cup down very carefully. Your team loves you for it. Viktor doesn't.
     ~ rep("team", 5)
     ~ rep("leadership_rep", -5)
     ~ rel("viktor", -2)
@@ -73,7 +73,7 @@ A hundred and forty people turn to look at you. Sam stares at his shoes. {deputy
 - last_pick == "calm":
     In public, one fact beats ten arguments. You gave the room something to remember that wasn't your face going red. # speaker: Lev #lev
 - last_pick == "offline":
-    Taking it offline is wise with Viktor and costly with your team. They needed to see you stand there. Next time: one sentence now, details later. # speaker: Lev #lev
+    With Viktor, that was wise. But your team was waiting for you to say something. Give them one sentence next time, and then go and talk in his office. # speaker: Lev #lev
 - else:
     You defended your team in front of everyone. That's worth something. You also made Viktor lose in front of everyone - that's a debt, and he'll collect. # speaker: Lev #lev
 }
@@ -154,11 +154,11 @@ The easy name is Kostya. He's a contractor, the reward tool was his, and he isn'
 # show: lev neutral center
 {
 - k_culprit == "process" && last_pick == "persuade":
-    You won that one, and part of it was luck. The decision was right before you knew it would work: offering a fix instead of a scapegoat. # speaker: Lev #lev
+    You got lucky, and you were right before you got lucky. Keep those two apart in your head. Most people I know mix them up. # speaker: Lev #lev
 - k_culprit == "self":
     You took the hit for the team. They'll follow you because of it. Do it once in a while, not every time - or they'll stop owning anything. # speaker: Lev #lev
 - last_pick == "persuade":
-    The bet was right, the roll wasn't. Judge the decision, not the dice. But next time, lead with the fix in one line - Viktor stops listening at sentence two. # speaker: Lev #lev
+    It was a good idea and it didn't work. That happens. Viktor stops listening at the second sentence, so put the fix in the first one. # speaker: Lev #lev
 - else:
     The contractor wasn't in the room, so the name was free. Names that are free for you are expensive for the team that watched you give it. # speaker: Lev #lev
 }
@@ -210,11 +210,11 @@ Sam looks at you. So does Kostya, from the video call. Everyone is waiting for y
 # show: lev neutral center
 {
 - last_pick == "mediate":
-    Conflicts in public are performances. You took it off the stage and asked for needs, not for blame. That's the whole trick. # speaker: Lev #lev
+    One question each, behind a closed door. I should have tried that with my two partners. We shouted instead, and now I bake. # speaker: Lev #lev
 - last_pick == "rule":
     A clear owner ends the argument. It doesn't end the grudge. Check on both of them next week. # speaker: Lev #lev
 - else:
-    Grown-ups sort things out, yes - when someone gives them a room and a question. A fight at stand-up is the team asking you for exactly that. # speaker: Lev #lev
+    Twenty minutes, and you just stood there? They were waiting for someone to give them a room and a question. Everyone in that circle knew it. # speaker: Lev #lev
 }
 ~ end_episode()
 -> ep_2_8
@@ -274,9 +274,9 @@ You think of Kostya: the coffee for everyone, the stickers, the brilliant first 
 # show: lev neutral center
 {
 - last_pick == "let_go":
-    You told him the truth while it could still help him. The kindest thing in a hard conversation is not to make it longer. # speaker: Lev #lev
+    I've let people go with a speech, and I've let people go with the truth. The truth was shorter, and those ones still say hello to me. # speaker: Lev #lev
 - last_pick == "goals":
-    Most people who fail never got a page with three goals on it. You gave him a fair chance and a clear end. Either answer is now his. # speaker: Lev #lev
+    A page with three goals. You'd be surprised how many people get fired without ever seeing one. Whatever happens now, he knew the rules. # speaker: Lev #lev
 - else:
     You chose being liked this month over being trusted next month. The midnight fix has your name on it now. # speaker: Lev #lev
 }
@@ -404,11 +404,11 @@ Bonuses this quarter depend on self-reviews. Rate your own part in the Regatta f
 # show: lev neutral center
 {
 - last_pick == "honest":
-    A self-review is not a negotiation, it's a calibration. Marta now knows your threes are real threes. That's worth more than the bonus. # speaker: Lev #lev
+    Marta will believe your next three, and your next five too. No bonus buys you that. # speaker: Lev #lev
 - last_pick == "inflate":
     Everyone inflates, so the one who doesn't stands out. You chose to blend in, next to a slide that says two. # speaker: Lev #lev
 - else:
-    Modesty that hides your decisions isn't modesty. A manager owns the calls, good and bad. # speaker: Lev #lev
+    You hid the good calls along with the bad ones. How is she supposed to know what to trust you with? # speaker: Lev #lev
 }
 ~ end_episode()
 -> chapter2_end
@@ -420,7 +420,7 @@ December. The first snow melts on Lev's window before it can decide to stay.
 So. Your first team. What did it teach you? # speaker: Lev
 {k_ch2_start == "listen" or k_ch2_start == "dig": You started by finding what nobody wrote down. Keep doing that. Every team runs on a few midnight fixes. # speaker: Lev #lev}
 {k_ch2_start == "plan": You started with a plan nobody argued with. In the next team, make them argue in week one. # speaker: Lev #lev}
-{k_patch == "split": You used the off switch instead of heroics. That's rarer than you think. # speaker: Lev #lev}
+{k_patch == "split": You used the off switch, and everybody slept that weekend. I liked that one. # speaker: Lev #lev}
 {k_culprit == "kostya": And Kostya. A name sent to a publisher doesn't come back. Remember the eleven seconds it took. # speaker: Lev #lev}
 {k_culprit == "self": You put your own name in Viktor's email. Your team saw it. They'll remember it longer than Viktor will. # speaker: Lev #lev}
 {k_sam_asleep == "talked": Sam came to you early with the next bug. That's what a team looks like from the inside. # speaker: Lev #lev}

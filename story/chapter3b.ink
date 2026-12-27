@@ -50,9 +50,9 @@ The chart is clean and the line goes up. You look closer. Most of the new instal
 # show: lev neutral center
 {
 - last_pick == "teach":
-    You could have fixed it in an hour. You spent the hour making him able to fix the next one. That's the job now - not the chart, the person who makes charts. # speaker: Lev #lev
+    Three questions, and he found it himself. Slower than doing it for him, I know. Now count how many charts he'll bring you this year. # speaker: Lev #lev
 - last_pick == "takeover":
-    The chart was saved and the analyst was not. When you fix it for them, they learn that you fix things. # speaker: Lev #lev
+    The chart was right, and Sam stopped making charts. Did you notice the second part? # speaker: Lev #lev
 - else:
     Numbers that go up with no reason are a question, not an answer. And the person who sends the answer owns it - Sam, and you, who let him. # speaker: Lev #lev
 }
@@ -113,7 +113,7 @@ Removing the limit means three weeks of work and a different economy - right aft
 - last_pick == "correct":
     The machine guessed, the person signed, and the founder believed. You put a real question back in the middle. That's what analysts are for now. # speaker: Lev #lev
 - last_pick == "quiet":
-    You corrected the document and left the decision built on it. A quiet fix to a loud mistake is just a quieter mistake. # speaker: Lev #lev
+    And the feature? Still in the plan? Then you fixed a paragraph. She needed to hear the word "wrong" from you. # speaker: Lev #lev
 - else:
     You protected Sam today and exposed him tomorrow, with your name next to his. Covering isn't kindness when the bill comes later. # speaker: Lev #lev
 }
@@ -147,7 +147,7 @@ Today in the channel he wrote "some people should learn to search before they as
     She has to learn to find things herself. Nobody spoon-fed me. # speaker: Ollie
     Nobody wrote you a wiki that lies, either. # speaker: You
     # show: ollie worried center
-    He's quiet for a while. The next morning he posts in the channel: "Yesterday's message was rude. Ira, ask me anything. The wiki is wrong about the matchmaking servers - I'll fix that page today."
+    He rolls his chair back to his desk without answering. The next morning he posts in the channel: "Yesterday's message was rude. Ira, ask me anything. The wiki is wrong about the matchmaking servers - I'll fix that page today."
     ~ rel("ollie", 1)
     ~ rel("ira", 2)
     ~ gain("empathy", 1)
@@ -172,9 +172,9 @@ Today in the channel he wrote "some people should learn to search before they as
 # show: lev neutral center
 {
 - last_pick == "ollie_talk":
-    You told the expert the truth in private and let him fix it in public. That's how you keep both the genius and the newcomer. # speaker: Lev #lev
+    You let him fix it where he broke it. Ollie is stubborn, but he isn't cruel. Somebody just had to tell him how it sounded. # speaker: Lev #lev
 - last_pick == "buddy":
-    A rule instead of a scolding. Good. Rules outlive moods. And you gave Ollie the wiki to fix - give the angry person the thing he's angry about. # speaker: Lev #lev
+    So Ollie is fixing the wiki he was shouting about? I like that. And the next newcomer gets a person to ask, whatever mood everyone is in. # speaker: Lev #lev
 - else:
     "That's just how he is" means "I won't do anything". Ira heard it exactly like that. So did everyone she'll tell. # speaker: Lev #lev
 }
@@ -245,9 +245,9 @@ Half the team has no power at home. The office has a generator for twelve people
 - last_pick == "office":
     You delivered, and you did it in sleeping bags. Some weeks need that. Make sure the team remembers the soup, not the floor. # speaker: Lev #lev
 - last_pick == "scope":
-    You told the publisher the truth before Friday instead of on Friday. That's the whole skill of delivery: bad news early, with a date. # speaker: Lev #lev
+    You had bad news on Tuesday, and you told her on Tuesday. She could still do something with it. On Friday night she could only have been angry. # speaker: Lev #lev
 - else:
-    You planned around reality instead of against it. The rota was ugly and it worked. Most good plans are ugly. # speaker: Lev #lev
+    Show me that rota. Oh. I haven't seen anything that ugly since 1998. Don't throw it away, you'll need it again. # speaker: Lev #lev
 }
 ~ end_episode()
 -> evening_3b
@@ -296,7 +296,7 @@ Saturday. The milestone is with Halvard. The power is back for the whole weekend
         The second mug has your name on it, written in marker, badly. He made coffee before you woke up and pretends that's normal for him.
         I don't do this. Having someone's mug. I'd like to keep doing it. # speaker: Ollie
     - else:
-        You walk by the river at seven in the morning. He talks about nothing for an hour, which for Ollie is a declaration.
+        You walk by the river at seven in the morning. He talks about nothing for an hour and never once checks the server alerts.
     }
     ~ rom_ollie = MIN(rom_ollie + 1, 3)
     ~ rel("ollie", 1)
@@ -310,7 +310,7 @@ Saturday. The milestone is with Halvard. The power is back for the whole weekend
         His phone is in a drawer. He checks the drawer twice in the first hour and then forgets it exists.
         This is the longest I've gone without posting anything since 2014. I don't miss it. I'd miss this. # speaker: Teo
     - else:
-        He meets you at the river with two coffees and no plan, which for Teo is a plan.
+        He meets you at the river with two coffees and no plan. One of the coffees is already half gone.
     }
     ~ rom_teo = MIN(rom_teo + 1, 3)
     ~ rel("teo", 1)
@@ -356,7 +356,7 @@ You're off on Monday and Tuesday. Not working from home - off. I signed the form
 # bg: viktor_office
 # show: viktor neutral right outfit=evening pose=leaning_in
 # show: rina worried left
-Tuesday, 18:30. Viktor and Rina, together, in Viktor's office. Both of them are being polite, which is the worst sign.
+Tuesday, 18:30. Viktor and Rina, together, in Viktor's office. Rina has taken the chair by the window, as far from him as the room allows. Both of them are being very polite.
 Halvard cut next year's budget by a third. We have to cancel one project. # speaker: Viktor
 {
 - eng_role():
@@ -381,7 +381,7 @@ Rina wants to keep the netcode. Viktor wants to keep the events, because events 
         You put two lines on Viktor's whiteboard: what events earn, and what players lose if the netcode keeps lagging. Then a third: half of each, phased.
         {read_contract: And the March milestone money is protected by the contract - I checked. We're cutting next year, not this one. # speaker: You}
         # show: rina neutral left
-        Rina looks at the board for a long time.
+        Rina takes the marker from you and draws a line through the middle of the board.
         Half the calendar and half the rewrite. We'll hate it equally. That's usually the right answer. # speaker: Rina
         ~ rep("leadership_rep", 5)
         ~ rep("team", 3)
@@ -401,7 +401,7 @@ Rina wants to keep the netcode. Viktor wants to keep the events, because events 
     ~ k_cancel = "cx_own"
     {eng_role(): The netcode can wait a year. The events pay the salaries.|The events can be smaller. Without the netcode the game lags, and no event fixes lag.} # speaker: You
     # show: viktor neutral right outfit=evening pose=leaning_in
-    Viktor looks at you as if seeing you for the first time.
+    Viktor puts his pen down.
     Most people come in here and defend their turf. Noted. # speaker: Viktor
     You still have to tell your team tomorrow.
     ~ rep("leadership_rep", 6)
@@ -432,13 +432,13 @@ Rina wants to keep the netcode. Viktor wants to keep the events, because events 
 # show: lev neutral center
 {
 - k_cancel == "cx_both":
-    You found the third option, and you found it with numbers, not with feelings. Luck helped. But the idea was yours before the dice. # speaker: Lev #lev
+    Half and half, and they both hate it? Good. They were ready for feelings, and you came with numbers. And some luck. Don't forget the luck. # speaker: Lev #lev
 - k_cancel == "cx_lost":
     The right argument, made from the wrong chair. When it's your own team's money, bring someone else's numbers too. # speaker: Lev #lev
 - k_cancel == "cx_own":
     You argued against your own team because it was right for the company. That's the moment you stopped being a team lead in Viktor's eyes. Now go and tell your team well. # speaker: Lev #lev
 - else:
-    You fought for your people. They'll remember. The people on the other project will remember too - every win in that room is someone else's loss. # speaker: Lev #lev
+    You fought for your people, and they'll remember it. The other team is telling the same story, only you're the villain in it. # speaker: Lev #lev
 }
 ~ end_episode()
 -> chapter3_end
@@ -456,7 +456,7 @@ So. Milestones, publishers, a founder with a favourite number. What did this one
 {k_sam_memo == "memo_correct": Sam asked me last week how to check an AI's numbers. That's your doing. # speaker: Lev #lev}
 {sam_memo_covered: Watch what happens to people you cover for. They learn that someone always will. # speaker: Lev #lev}
 {k_wiki == "wiki_tough": And the new engineer, Ira. Nobody hears from her. That's not the same as her being fine. # speaker: Lev #lev}
-{burned_out_ch3: You found your limit again. Twice is a pattern. # speaker: Lev #lev}
+{burned_out_ch3: You hit the wall this winter. {burned_out_ch2: That's the second time. Twice is a pattern.|Take it as a warning, there won't be many.} # speaker: Lev #lev}
 {
 - burnout >= 50:
     # show: lev worried center

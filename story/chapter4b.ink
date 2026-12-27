@@ -23,7 +23,7 @@ The Lighthouse is the soul of Driftline. This autumn we give it a whole team. Gu
         # bg: marta_office
         # show: rina worried center
         You don't open with three percent. You open with what players love in the Lighthouse - the radio, the guild board - and where they'd find it if it lived in the harbour instead.
-        Rina is silent for a long time.
+        Rina goes back to slide three and stays there.
         I built it for players who never came. You want to give it to the ones who did. # speaker: Rina
         She announces the sunset herself, in her own words, at the next all-hands. The radio station moves to the harbour and becomes the most-used feature of the autumn.
         ~ rel("rina", 2)
@@ -59,11 +59,11 @@ The Lighthouse is the soul of Driftline. This autumn we give it a whole team. Gu
 # show: lev neutral center
 {
 - k_lighthouse == "lh_sunset":
-    You let the founder bury her own idea, and gave her flowers for it. People can let go of anything if they keep their dignity. # speaker: Lev #lev
+    She announced it herself? Then you did it right. My studio's first game was closed by letter. I never got to say goodbye to it. # speaker: Lev #lev
 - k_lighthouse == "lh_failed":
     The right ending, told in the wrong order. With founders, start with what they loved, then show what it cost. # speaker: Lev #lev
 - k_lighthouse == "lh_keep":
-    Respect for the founder is not the same as obedience. Sometimes the most loyal thing is a difficult conversation. # speaker: Lev #lev
+    It's her company, yes. And in three years she'll ask why nobody told her. What will you say? # speaker: Lev #lev
 - else:
     You won without fighting, and she lost without a chance to fight. She'll remember that longer than the Lighthouse. # speaker: Lev #lev
 }
@@ -126,7 +126,7 @@ And give me the Halloween event. It's our biggest month every year. Streamers ar
 - last_pick == "split":
     Nobody got everything and the game got better. That's what planning looks like when it works - slightly disappointing for everyone. # speaker: Lev #lev
 - last_pick == "debt":
-    You paid the debt and forgot the players were waiting. Fixing the engine doesn't matter if nobody comes to drive. # speaker: Lev #lev
+    Smooth boats and an empty harbour. Players won't wait a whole winter because the engine needed it. # speaker: Lev #lev
 - else:
     Debt always collects. Usually on the worst night, on the biggest stage. # speaker: Lev #lev
 }
@@ -140,7 +140,7 @@ October. One Sunday the chestnuts on the hill above Podil turn yellow all at onc
 {
 - romance_enabled && rom_dana >= 2:
     # show: dana pleased center outfit=weekend pose=romance
-    Dana walks fast, then slows down when she notices you're not keeping up. At the bench above the river she leans on your shoulder and says nothing for ten minutes, which for Dana is a speech.
+    Dana walks fast, then slows down when she notices you're not keeping up. At the bench above the river she leans on your shoulder and falls asleep for ten minutes.
 - romance_enabled && rom_ollie >= 2:
     # show: ollie pleased center outfit=weekend pose=romance
     Ollie fills his pockets with chestnuts "for science" and explains how he'd simulate falling leaves. At the bench above the river he stops explaining and just holds your hand.
@@ -224,7 +224,7 @@ Most of the alerts are false: a monitor that cries when the player count dips at
 # show: lev neutral center
 {
 - last_pick == "rota":
-    You did the night yourself, then fixed the reason for the night. Burnout is rarely about one person. It's about a system that found the one person who won't say no. # speaker: Lev #lev
+    Four false alarms in one night, and nobody fixed them until you sat through them. Eight names on the rota now. Good. Is yours one of them? # speaker: Lev #lev
 - last_pick == "rest":
     You saved one person and passed the problem to the next. Kind, and not enough. # speaker: Lev #lev
 - else:
@@ -263,7 +263,7 @@ How do you want to answer it? # speaker: Marta
     ~ spend_energy(15)
     # bg: allhands_hall
     # hide: all
-    The room is very quiet while you read. Then you say three concrete things you'll do differently, and that you'll ask again in three months.
+    You read them standing up, without a slide. Then you say three concrete things you'll do differently, and that you'll ask again in three months.
     Afterwards two people from Warsaw message you separately. Both say the same thing: "Nobody has ever done that here."
     ~ rep("team", 6)
     ~ gain("leadership", 1)
@@ -288,7 +288,7 @@ How do you want to answer it? # speaker: Marta
 # show: lev neutral center
 {
 - last_pick == "public":
-    You looked in the mirror in front of your people. That costs more than any decision this year, and it buys more. # speaker: Lev #lev
+    Out loud? The worst ones? I'd have needed a drink first. Next time something is wrong they'll come and tell you, you'll see. # speaker: Lev #lev
 - last_pick == "coach":
     Changing quietly is honest work. But people forgive what they see you fix. Let them see some of it. # speaker: Lev #lev
 - else:
@@ -331,7 +331,7 @@ You take the train back the same night with a notebook full of things nobody wou
 # bg: cafe_lev_night
 # hide: all
 # evening
-December again. A year and a half since your first day. Your calendar for Saturday is, for once, empty.
+December again. Your second winter at Kettlefish. Your calendar for Saturday is, for once, empty.
 {
 - romance_enabled && moved_in:
     A message from home: "Don't plan anything. I already did."
@@ -382,7 +382,7 @@ December again. A year and a half since your first day. Your calendar for Saturd
 On Saturday you sit in the car outside the office for forty minutes before you realise it's Saturday.
 # show: lev worried center
 Lev comes when you call, which is the first time you've ever called him.
-Three chapters of your life I've watched you do this. Take January off. All of it. Then decide what you want. # speaker: Lev
+I've watched you do this for more than a year. Take January off. All of it. Then decide what you want. # speaker: Lev
 # hide: all
 ~ burned_out_ch4 = true
 ~ energy = 40
@@ -434,7 +434,7 @@ The agents are real - you've seen the pilot. They're also wrong about one bug in
 That evening Lev pours two glasses of something he doesn't sell.
 {
 - k_ai_team == "ai_pilot":
-    You found time for the truth to arrive before the decision. The agents will come anyway. You made sure people came with them. # speaker: Lev #lev
+    Three months isn't much, but it was enough to count what the machines miss. Five people still have a job because somebody counted. # speaker: Lev #lev
 - k_ai_team == "ai_refuse":
     Keeping your hands clean doesn't keep anyone's job. Sometimes the humane thing is to be the one holding the knife carefully. # speaker: Lev #lev
 - else:
@@ -453,7 +453,7 @@ So. Four teams, one founder's lighthouse, one survey you didn't want to read. Wh
 {k_lighthouse == "lh_sunset": Rina came in last week. She said you're the only one who ever made her glad to lose something. # speaker: Lev #lev}
 {k_mirror == "mr_public": People are still talking about the survey you read out loud. Good talk, mostly. # speaker: Lev #lev}
 {k_oncall == "oc_job" && not sam_stays: The engineer who left - Ira. I hope someone asks how she is now. # speaker: Lev #lev}
-{burned_out_ch4: Three winters, three walls. Next year, choose a life that doesn't need the wall. # speaker: Lev #lev}
+{burned_out_ch4: You sat in a car outside a locked office on a Saturday. Next year, choose a life where that doesn't happen. # speaker: Lev #lev}
 {
 - burnout >= 50:
     # show: lev worried center
@@ -464,7 +464,7 @@ So. Four teams, one founder's lighthouse, one survey you didn't want to read. Wh
 # show: lev pleased center
 {
 - thinking_small || lev_offer_seed:
-    One more thing. You've been thinking about a small studio of your own. Don't deny it - you wrote the number on my napkin in July. # speaker: Lev
+    One more thing. You've been thinking about a small studio of your own. Don't deny it, I've seen you counting salaries on my napkins. # speaker: Lev
     If you ever do it, I'll be your first investor. Not much money. Some. And all of my mistakes, for free. # speaker: Lev
     ~ lev_offer = true
 - else:
