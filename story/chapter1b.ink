@@ -450,7 +450,7 @@ Two paths. Both real. Neither is a mistake.
     Bring a mug. The servers don't sleep, so neither do we. Kidding. Mostly. # speaker: Ollie
     {rom_ollie >= 2: He squeezes your shoulder on the way out, a second longer than a colleague would.}
     ~ rel("ollie", 1)
-* [Ask Lev first. #icon: social]
+* [Ask Lev first. #last #icon: social]
     # hide: all
     # bg: cafe_lev
     # show: lev neutral center

@@ -150,6 +150,34 @@ describe('Ink integration', () => {
     expect([run(25), run(15), run(5)]).toEqual([0, 5, 10]);
   });
 
+  it('shuffles choices per playthrough, keeps the order across saves and menus, and pins # last', () => {
+    const compiled = compileInline([
+      '-> menu', '=== menu ===', 'Pick.',
+      '* [One.] -> menu', '* [Two.] -> menu', '* [Three.] -> menu', '* [Hub. # last] -> menu',
+    ].join('\n'));
+    const texts = (game: Game) => game.shuffledChoices().map((choice) => choice.text);
+    const open = (seed: number) => {
+      const game = new Game(compiled, 1);
+      game.story.state.storySeed = seed;
+      game.start('Alex', true);
+      while (game.story.canContinue) game.advance();
+      return game;
+    };
+    const first = { 'One.': 0, 'Two.': 0, 'Three.': 0, 'Hub.': 0 };
+    for (let seed = 0; seed < 100; seed++) {
+      const game = open(seed);
+      const order = texts(game);
+      first[order[0] as keyof typeof first]++;
+      expect(order[3]).toBe('Hub.');
+      expect(texts(Game.restore(compiled, game.save('test')))).toEqual(order);
+      // Coming back to the menu keeps the relative order of what is left.
+      game.choose(game.shuffledChoices()[1].index);
+      while (game.story.canContinue) game.advance();
+      expect(texts(game)).toEqual(order.filter((_, i) => i !== 1));
+    }
+    for (const option of ['One.', 'Two.', 'Three.'] as const) expect(first[option]).toBeGreaterThan(20);
+  });
+
   it('disables a choice whose cost is above the current meter', () => {
     const game = new Game(compileInline([
       '~ energy = 15', 'Evening.',

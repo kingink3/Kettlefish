@@ -85,6 +85,10 @@ Ink booleans for key decisions (e.g. `dana_promotion_fair`). `chapter`, `episode
 | `# cost: energy 10` | Shows the cost on the option; the option is disabled ("Not enough Energy") while the meter is below the cost |
 | `# icon: study|rest|social|romance|work` | Icon for evening cards |
 | `# romance` | Marks a romance option (always shown now; kept for content tagging) |
+| `# last` | Keeps the option at the bottom of the list. Use it only for hub menus (“Ask Lev first”), never to hint at an answer |
+
+### 5.2a Choice order
+The scene shows choices in a shuffled order (`Game.shuffledChoices`), so the position never hints at the better answer. The order is stable within a playthrough: it depends on the Ink story seed (saved) and the option's path, so saves, language switches and hub menus keep it. Write options in any order; only `# last` is pinned.
 
 ### 5.3 Checks (push your luck)
 Chance = 50% − 10% × missing points + 10% if Ink variable `ally_in_scene` is true; clamped to 10-90%. One check per episode (Ink guards it). Before continuing, the engine writes `check_result` (true/false) and `check_chance` into Ink, then chooses the option; the Ink branch reads `check_result`. Show the roll result for ~1 s. Seeded RNG per save so reloading does not re-roll.
