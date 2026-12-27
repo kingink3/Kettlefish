@@ -129,7 +129,7 @@ You can afford two people from the start. You know exactly whom you'd want.
     ~ joined_ira = true
     ~ rep("team", 5)
     -> invite_next
-* [Hire strangers through a job board. Cheaper, no history.]
+* [Hire strangers through a job board. Cheaper, no history. #last]
     ~ invites = 2
     ~ hired_strangers = true
     Two good engineers from the job board. They're fine. They don't know you, and you don't know them yet.

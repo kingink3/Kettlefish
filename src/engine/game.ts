@@ -1,7 +1,7 @@
 import { Story } from 'inkjs';
 import { genderedText, type Locale, type PlayerGender } from '../i18n/index.ts';
 import { snapshotChapter, type ChapterSnapshot } from './chapter.ts';
-import { checkChance, nextRandom } from './rules.ts';
+import { checkChance, nextRandom, orderKey } from './rules.ts';
 import {
   meetsRequirement, parseChoiceTags, parseLineTags, taggedAssets, updateScene,
   type ChoiceTags, type Scene,
@@ -101,6 +101,20 @@ export class Game {
       const enabled = met && affordable;
       return [{ ...tags, index: choice.index, text: genderedText(choice.text, this.gender), path: choice.pathStringOnChoice, enabled, affordable, chance }];
     });
+  }
+
+  /**
+   * Choices in display order. The order differs between playthroughs, so the position says nothing
+   * about the answer (SPEC 5.2a). Each option has its own key, made of the Ink story seed (kept in
+   * the save) and its path (the same in every language), so loading a save, switching the language
+   * or returning to a menu with fewer options never reorders what the player already saw.
+   */
+  shuffledChoices(): Option[] {
+    const seed = this.story.state.storySeed;
+    return this.choices()
+      .map((option) => ({ option, key: orderKey(seed, option.path) }))
+      .sort((a, b) => Number(a.option.last) - Number(b.option.last) || a.key - b.key || a.option.index - b.option.index)
+      .map(({ option }) => option);
   }
 
   choose(index: number, inspectLine?: (assets: string[]) => void): Roll | undefined {

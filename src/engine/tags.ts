@@ -121,7 +121,7 @@ type Scalar = string | boolean | number;
 type Operator = '>=' | '<=' | '>' | '<' | '==' | '!=' | '=';
 export type Requirement = { id: string; operator: Operator; value: Scalar };
 type Amount = { id: string; amount: number };
-export type ChoiceTags = { requirements: Requirement[]; check?: Amount; cost?: Amount; icon?: string; romance: boolean };
+export type ChoiceTags = { requirements: Requirement[]; check?: Amount; cost?: Amount; icon?: string; romance: boolean; last: boolean };
 export type ReadVariable = (id: string) => unknown;
 
 export function parseRequirement(raw: string): Requirement {
@@ -157,11 +157,13 @@ export function requirementLabel({ id, operator, value }: Requirement, tr: Trans
 }
 
 export function parseChoiceTags(tags: readonly string[] = []): ChoiceTags {
-  const result: ChoiceTags = { requirements: [], romance: false };
+  const result: ChoiceTags = { requirements: [], romance: false, last: false };
   for (const tag of tags) {
     const { name, value } = splitTag(tag);
     if (name === 'romance' && value === undefined) {
       result.romance = true;
+    } else if (name === 'last' && value === undefined) {
+      result.last = true;
     } else if (name === 'req' && value) {
       result.requirements.push(parseRequirement(value));
     } else if ((name === 'check' || name === 'cost') && value) {

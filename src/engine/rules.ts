@@ -32,3 +32,13 @@ export function meterToasts(before: Record<string, number>, after: Record<string
     return delta ? [tr('meterToast', { delta: delta > 0 ? '+' + delta : delta, label: meterLabel(id, tr) })] : [];
   });
 }
+
+/** A stable pseudo-random sort key for one option in one playthrough (FNV-1a with a final mix). */
+export function orderKey(seed: number, path: string) {
+  let hash = 0x811c9dc5 ^ seed;
+  hash = Math.imul(hash, 0x01000193);
+  for (let i = 0; i < path.length; i++) hash = Math.imul(hash ^ path.charCodeAt(i), 0x01000193);
+  hash = Math.imul(hash ^ (hash >>> 16), 0x85ebca6b);
+  hash = Math.imul(hash ^ (hash >>> 13), 0xc2b2ae35);
+  return (hash ^ (hash >>> 16)) >>> 0;
+}

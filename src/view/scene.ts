@@ -174,7 +174,7 @@ export function drawChoices(game: Game, choose: (index: number) => void) {
   const container = element('choices');
   container.classList.toggle('evening', game.frame.evening);
   container.setAttribute('aria-label', t(game.frame.evening ? 'evening' : 'choices'));
-  const buttons = game.choices().map((option) => {
+  const buttons = game.shuffledChoices().map((option) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.disabled = !option.enabled;
