@@ -91,9 +91,9 @@ Commits are not dates. Delivery needs dates. # speaker: Viktor
 # show: lev neutral center
 {
 - last_pick == "own_way":
-    You asked for the result and let him choose the road. Rebels follow their own rules much better than yours. # speaker: Lev #lev
+    He called it "Ollie's rules"? Let him. He'd have broken yours in a week. His own he'll defend. # speaker: Lev #lev
 - last_pick == "replace":
-    Some people are leaders. Some people are the reason the team exists. Moving him wasn't a punishment, if you can make him believe that. # speaker: Lev #lev
+    A week to answer, and no thank you. He'll get there. Go and ask him about those hard problems, so he sees you meant it. # speaker: Lev #lev
 - else:
     Loyalty to a person can be disloyalty to his neighbours. Dana's team paid for Ollie's freedom. # speaker: Lev #lev
 }
@@ -133,7 +133,7 @@ All three are true. None of them explains three sprints. Her team says she takes
     So I'm failing. # speaker: Dana
     You're doing everyone's job and nobody's getting yours. That's different. # speaker: You
     # show: dana worried center
-    She's quiet for a long time. Then she opens her laptop and starts listing what she'll hand over. The list has nine items.
+    She moves her cup from one side of the desk to the other. Then she opens her laptop and starts listing what she'll hand over. The list has nine items.
     In June Live Events hits its sprint goal for the first time since February.
     ~ rel("dana", 1)
     ~ rep("team", 3)
@@ -164,9 +164,9 @@ All three are true. None of them explains three sprints. Her team says she takes
 # show: lev neutral center
 {
 - last_pick == "honest":
-    The hardest conversation is with someone who's working too hard. You didn't call it failure. You called it the wrong job. That's the kind truth. # speaker: Lev #lev
+    She thought you'd come to tell her she was bad at it. Nine items on that list. How long do you think she'd been carrying them? # speaker: Lev #lev
 - last_pick == "cover":
-    You fixed the sprint and kept the problem. Dana didn't learn anything, because nobody told her anything. # speaker: Lev #lev
+    Your two people went back, and the problem hadn't moved. You should have told her. She'd have been angry for a day, and she'd have known. # speaker: Lev #lev
 - else:
     Sometimes it's the right call. Was it right because of the evidence, or because it was the faster conversation? Only you know. # speaker: Lev #lev
 }
@@ -215,7 +215,7 @@ The QA leads all know. Nobody broke a rule. The rule was "close bugs".
 - last_pick == "metric":
     People don't cheat incentives. They follow them exactly. You fixed the incentive instead of the people. # speaker: Lev #lev
 - last_pick == "punish":
-    You punished people for reading the rule correctly. They will read the next rule just as carefully - and trust it less. # speaker: Lev #lev
+    They read the rule and did what it said, and you took the money back. What do you think they'll do with the next rule? # speaker: Lev #lev
 - else:
     A bad measure grows like mould. The longer you wait, the more of the house it owns. # speaker: Lev #lev
 }
@@ -280,11 +280,11 @@ Kettlefish has a budget for raises once a year, in January.
 # show: lev neutral center
 {
 - last_pick == "fight":
-    You spent your credit with Viktor on someone else. That's what credit is for. # speaker: Lev #lev
+    You went to Viktor to ask for something, and it wasn't for you. He noticed that. So did Sam. # speaker: Lev #lev
 - last_pick == "blessing":
     Letting people go well is part of growing them. The best managers have alumni, not prisoners. # speaker: Lev #lev
 - else:
-    A title without money is a promise. He will remember the date you promised for. # speaker: Lev #lev
+    January, you said? Write it down. He already has. # speaker: Lev #lev
 }
 ~ end_episode()
 -> evening_4a

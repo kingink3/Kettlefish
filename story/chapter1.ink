@@ -80,7 +80,7 @@ Or check the crash logs first. When retention drops right after a patch, it's us
 - last_pick == "clarify":
     Marta gave you no brief and you made one. That's the job. # speaker: Lev #lev
 - last_pick == "rough":
-    Honest and on time beats perfect and late. Next time also ask what it's for - you'd have saved an hour. # speaker: Lev #lev
+    Noon, three lines, and you told her what you hadn't checked. Good. Did you ask what it was for? No? That's where your hour went. # speaker: Lev #lev
 - else:
     The best slide you made today was number nineteen. The other twenty-one were for you, not for her. # speaker: Lev #lev
 }
@@ -138,9 +138,9 @@ He'll ask me for a date in an hour. So I'm asking you now. When? # speaker: Mart
 # hide: all
 {
 - last_pick == "range":
-    A range with assumptions is not weakness. It's a map of what you don't know yet. # speaker: Lev #lev
+    Four to eight. At your age I would have said "Friday" and prayed. Keep telling them what the number hangs on. # speaker: Lev #lev
 - last_pick == "optimistic":
-    You didn't give a date. You gave a wish, and Marta paid for it. Give ranges, update early. # speaker: Lev #lev
+    And where did Friday come from? You liked how it sounded, and Marta had to stand in front of Viktor with it. Next time give her a range, and tell her the day it moves. # speaker: Lev #lev
 - else:
     "I don't know" is honest, but it leaves your boss alone with the question. Give a range and say what would change it. # speaker: Lev #lev
 }
@@ -209,9 +209,9 @@ Viktor shoots messengers. Either don't be the messenger, or be right. # speaker:
 # hide: all
 {
 - last_pick == "own":
-    When everyone owns a problem, nobody does. You took it, and you gave the credit away. Notice how little it cost you. # speaker: Lev #lev
+    Twelve people in one thread, and you were the one who went to Viktor. With Dana's name still on it. Most people forget that part. # speaker: Lev #lev
 - last_pick == "dana":
-    You helped someone be brave instead of being brave for them. That's leadership, just slower. # speaker: Lev #lev
+    She sent it herself? With you next to her, checking the numbers? Good. It takes longer that way. Do it anyway. # speaker: Lev #lev
 - else:
     It wasn't your job. It also wasn't anyone's. That's exactly the kind of job that's yours. # speaker: Lev #lev
 }
@@ -382,7 +382,7 @@ Teo looks at you. The leaderboard is a design doc and a hope.
 - last_pick == "truth":
     A publisher forgives a late feature. It doesn't forgive a feature that turns out to be a story. # speaker: Lev #lev
 - last_pick == "teo":
-    You let him fix his own mistake in public. He'll remember that you didn't do it for him. # speaker: Lev #lev
+    That was a long ten seconds for him. He'll grumble, and he'll remember you let him say it himself. # speaker: Lev #lev
 - else:
     You didn't lie. You just stood next to one. Helen can't tell the difference, and she shouldn't have to. # speaker: Lev #lev
 }

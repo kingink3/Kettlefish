@@ -10,7 +10,7 @@ January. You've drafted the letter four times. The fifth version is two sentence
 Marta reads it, then reads it again, as if a third sentence might appear.
 {
 - burned_out_ch4:
-    I'm glad. Honestly. I watched you hit the wall three winters in a row. Go build something where the walls are yours. # speaker: Marta
+    I'm glad. Honestly. I saw you hit the wall in December. Go build something where the walls are yours. # speaker: Marta
 - rel_marta >= 3:
     I knew this was coming the day you cut your own project for the company. People like that eventually want a company of their own. # speaker: Marta
 - else:
@@ -214,11 +214,11 @@ Cheap games get wishlisted, discounted games get bought. I've done this twelve t
 # show: lev neutral center
 {
 - k_mira_deal == "md_negotiated":
-    You treated the deal as the start of a partnership, not a fight. That's why she gave in - she was buying your nerve, not your storm. # speaker: Lev #lev
+    You haggled with her, and she still likes you. A publisher. In all my years I managed that once. # speaker: Lev #lev
 - k_mira_deal == "md_lost":
     There's a moment when negotiation turns into proving a point. You found it. Next time, stop one number earlier. # speaker: Lev #lev
 - k_mira_deal == "md_accept":
-    You bought her experience with your price. Not a bad trade. Just know that you made it. # speaker: Lev #lev
+    She's done this twelve times, and you've done it never. I'd have signed too. Just don't tell yourself later that you had no choice. # speaker: Lev #lev
 - else:
     Independence is expensive. Make sure you're buying freedom, not just pride. # speaker: Lev #lev
 }
@@ -261,7 +261,7 @@ You read it out loud to yourself, in an empty loft, to hear how it sounds. It so
 # show: lev neutral center
 {
 - last_pick == "discount":
-    You turned a bribe into a discount and made the team watch you do it. Culture is what the founder does when the email is private. # speaker: Lev #lev
+    They offered you a bribe, and you came back with a discount. And you forwarded the whole thread? Your people will tell that story to every new hire. # speaker: Lev #lev
 - last_pick == "company":
     The money ended up clean, the road it took didn't. In a small company, the road is what people remember. # speaker: Lev #lev
 - else:
@@ -279,9 +279,9 @@ You read it out loud to yourself, in an empty loft, to hear how it sounds. It so
 # show: anton neutral center
 June. Anton Shevchuk invests in games the way other people buy watches: carefully, and to be seen with them. He gestures with an open palm as if the deal were already on the table.
 I've played your storm. I want in. Eight months of money, a board seat, and a quarterly call. # speaker: Anton
-{k_kickback == "kb_company": He has a printout of your accounts. One line is circled: "art vendor rebate". He doesn't mention it. He doesn't need to.}
+{k_kickback == "kb_company": He has a printout of your accounts. One line is circled: "art vendor rebate". He folds the page so that the circle stays on top.}
 {k_mira_deal == "md_lost" || self_published: Without a publisher, his money is the difference between a game and a very good prototype.}
-* [Take Anton's money. Ten more months is ten more months. #icon: work]
+* [Take Anton's money. Eight more months is eight more months. #icon: work]
     ~ took_anton = true
     ~ runway = runway + 8
     # show: anton pleased center
@@ -359,7 +359,7 @@ I've played your storm. I want in. Eight months of money, a board seat, and a qu
 # show: lev neutral center
 {
 - last_pick == "direct":
-    Players can smell a casino from the main menu. You kept your game a game. Now make it pay another way, because it must. # speaker: Lev #lev
+    Good. I'd have been ashamed of that napkin above my bar. Now find another way to pay the salaries, and find it soon. # speaker: Lev #lev
 - last_pick == "careful":
     A compromise with rules is still a compromise. But you wrote the rules down, which means you can be held to them. Good. # speaker: Lev #lev
 - else:

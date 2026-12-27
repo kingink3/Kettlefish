@@ -21,7 +21,7 @@ September. The game has a storm, a girl and a lighthouse. It also has a harpoon 
     The harpoon has no weight. One month and it'll feel right. I promise. # speaker: Kostya
 - else:
     # show: sam worried center
-    Your contract designer wants one more month on the harpoon fight. Sam translates the playtests into numbers: half the testers quit in the first fight.
+    Your contract designer wants one more month on the harpoon fight. The playtest numbers are clear: half the testers quit in the first fight.
 }
 One more month costs a month of runway. You have {runway} left. Production can't start until combat is locked.
 {lev_hint: You remember Lev's knight: the only piece that doesn't go straight.}
@@ -50,9 +50,9 @@ One more month costs a month of runway. You have {runway} left. Production can't
 # show: lev neutral center
 {
 - last_pick == "month":
-    You didn't give "one more month". You bought one month with a test at the end. That's the difference between hope and a plan. # speaker: Lev #lev
+    One month, with a date and a test. I used to give "one more month" without either. One of those months lasted eleven. # speaker: Lev #lev
 - last_pick == "cut":
-    Cutting the thing you can't make good is a skill most studios learn too late. The game is what remains. # speaker: Lev #lev
+    I played it without the harpoon. Didn't miss it. The storm got louder. # speaker: Lev #lev
 - else:
     "Good enough" is a decision about your players, made on their behalf. They usually disagree. # speaker: Lev #lev
 }
@@ -102,9 +102,9 @@ They're due to ship tomorrow. You open the first box at the warehouse. The girl'
 # show: lev neutral center
 {
 - last_pick == "delay":
-    You told the truth with a photo, not an adjective. Backers forgive late. They never forgive "we hoped you wouldn't notice". # speaker: Lev #lev
+    The worst photo first. I'd never have dared. And only eleven people wanted their money back. # speaker: Lev #lev
 - last_pick == "sort":
-    You did the boring, careful thing with your own hands. That's what a founder is for, mostly. # speaker: Lev #lev
+    Two days in a warehouse with a magnifier. Nobody tells you about that part when you start a company. # speaker: Lev #lev
 - else:
     The face was half a centimetre to the left. The decision was further off than that. # speaker: Lev #lev
 }
@@ -125,7 +125,7 @@ That's what Pavlo says. You notice you've repeated it in your own voice, which i
 - joined_ollie:
     Ollie has already said he'll "install the tracker on a laptop that runs only the tracker".
 - joined_dana:
-    Dana says nothing, which is how you know she's furious.
+    Dana asks Pavlo, very politely, who tracks his hours.
 - else:
     The team says nothing. In a team of {team_size()}, nothing is very loud.
 }
@@ -154,7 +154,7 @@ That's what Pavlo says. You notice you've repeated it in your own voice, which i
 # show: lev neutral center
 {
 - last_pick == "demo":
-    You kept the grown-up and threw out his habit. Measure what you make, not how long you sit. # speaker: Lev #lev
+    A demo every Friday. So he sees the work, and nobody has a number next to their name. Keep him, he's useful. # speaker: Lev #lev
 - last_pick == "trial":
     Data collected "only for planning" always finds its way into a ranking. That's what data is like. Decide what you collect, not only how you use it. # speaker: Lev #lev
 - else:
@@ -216,7 +216,7 @@ There's money for {runway} months.
 # show: lev neutral center
 {
 - last_pick == "honour":
-    A promise kept when it's expensive is the only kind that counts. You just bought your team. # speaker: Lev #lev
+    Did it hurt? The money, I mean. It should. But they all came in early on Monday, you said. There's your answer. # speaker: Lev #lev
 - last_pick == "date":
     A late promise with a date is better than an on-time promise without one. Keep this date, whatever happens. # speaker: Lev #lev
 - else:
@@ -261,7 +261,7 @@ Both of them know there's one. Both of them know the other one deserves it too.
 # show: lev neutral center
 {
 - last_pick == "split":
-    Fair and open beats generous and secret. People can live with half if they can see the whole. # speaker: Lev #lev
+    They compared notes and found nothing to fight about. A talk about salaries doesn't end better than that. # speaker: Lev #lev
 - last_pick == "one":
     You chose, and you gave the other a date. Choosing is the job. The date is the kindness. # speaker: Lev #lev
 - else:
@@ -293,7 +293,7 @@ February. Launch day. {team_size()} people in the loft, a cake shaped like a lig
 Two weeks later an email arrives from Halvard Interactive. It's from Helen.
 # show: helen neutral center pose=pen_tap
 We'd like to acquire {studio_name}. The studio stays in Kyiv, the team keeps their jobs, you become a studio head inside Halvard. The number is in the attachment. It's a good number. # speaker: Helen
-{rel_helen >= 3: I remember the appendix in January three years ago. I want people who read contracts. # speaker: Helen}
+{rel_helen >= 3: I remember the appendix in January two years ago. I want people who read contracts. # speaker: Helen}
 * [Sell. The team is safe, the money is real, and you've done the hardest part. #icon: work]
     ~ sold_studio = true
     You sign in March. The loft gets a Halvard logo on the door and a much better radiator.
@@ -331,7 +331,7 @@ We'd like to acquire {studio_name}. The studio stays in Kyiv, the team keeps the
 ~ ending_id = "burnout"
 # title: The Burnout
 # bg: home_blackout
-In April you stop. Not the studio - you. The doctor uses a word you've avoided for four years.
+In April you stop. Not the studio - you. The doctor uses a word you've avoided for a long time.
 {team_size() >= 3: The team keeps the studio running for six months while you're away. They do it well. That helps, and it doesn't.|The studio goes quiet while you're away. When you come back, there isn't much left to come back to.}
 {romance_enabled && moved_in: Someone at home makes you soup every day for a month and never once says "I told you so".}
 -> epilogue

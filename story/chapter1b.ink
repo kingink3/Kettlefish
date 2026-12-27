@@ -70,7 +70,7 @@ Nobody is hiding anything. I'm asking for context. # speaker: Teo
 # hide: all
 {
 - last_pick == "full" || last_pick == "rebuilt":
-    Bad news that travels up with context is information. Bad news that the publisher finds by itself is a scandal. # speaker: Lev #lev
+    So Helen heard the bad number from you. I once let a publisher find one without me. We talked about nothing else for a year. # speaker: Lev #lev
 - last_pick == "footnote":
     A footnote is a hiding place with a receipt. Someone always reads it, and then they wonder what else is down there. # speaker: Lev #lev
 - else:
@@ -156,17 +156,17 @@ Could you give me the weekend? Just this one. I'll owe you forever. Or at least 
 # hide: all
 {
 - last_pick == "boundary":
-    You helped and kept your Sunday. People who can do both last longer than people who can only do one. # speaker: Lev #lev
+    Saturday for him, Sunday for you. And the pipeline still came back. Remember that when somebody tells you it needs the whole weekend. # speaker: Lev #lev
 - last_pick == "all_in":
     A good weekend for Ollie, a bad one for your battery. Once is generosity. Twice is a habit. Three times is your job description. # speaker: Lev #lev
 - last_pick == "check":
     {check_result:
-        You bet on understanding instead of effort, and you were lucky to be right. Judge the bet, not the result. # speaker: Lev #lev
+        He was chasing symptoms, and you read it from the first line. It could have gone the other way, you know that? I'd still have told you to try. # speaker: Lev #lev
     - else:
         Good instinct, bad odds. Next time ask yourself what it costs if the hunch is wrong - before midnight, not after. # speaker: Lev #lev
     }
 - else:
-    Saying no is fine. Saying no and leaving him alone with Viktor is a choice too. Next time offer what you can give. # speaker: Lev #lev
+    You didn't owe him a weekend. But he went to Viktor alone. An hour of your Friday would have changed his Monday. # speaker: Lev #lev
 }
 ~ end_episode()
 -> ep_1_7
@@ -388,14 +388,14 @@ So. How do you want to do this? # speaker: Dana
 # hide: all
 {
 - last_pick == "criteria":
-    You turned a fight into a decision. People remember who kept the room clean - especially the one who didn't win. # speaker: Lev #lev
+    Ten minutes of writing, and nobody had to shout. Whichever way it went, Dana will remember it was clean. # speaker: Lev #lev
 - last_pick == "step_back":
-    Generous, maybe. Make sure it was a choice and not a fear. The next door won't open by itself. # speaker: Lev #lev
+    Generous. Or scared. You're the only one who knows, so I won't guess. But answer it for yourself. # speaker: Lev #lev
 - else:
     {k_rated_dana == "undercut":
         You won the role in that room. You lost Dana a week ago in Viktor's office. You just didn't know it yet. # speaker: Lev #lev
     - else:
-        Asking for what you want is not a crime. Doing it with facts, to her face, is how it should be done. # speaker: Lev #lev
+        You wanted it and you said so, in front of her. Good. Half my old team never told me what they wanted until the day they quit. # speaker: Lev #lev
     }
 }
 ~ end_episode()

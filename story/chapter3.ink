@@ -39,7 +39,7 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
         You share the page and read the milestone line out loud, no adjectives.
         This is what milestone four says. Crew retention is a good idea, and we'd like to build it properly - here is a date for it in milestone five. # speaker: You
         # show: helen pleased center pose=video_call
-        Helen looks at the page for a long moment. Then she writes something with her fountain pen, on paper.
+        Helen reads it to the end, including the date at the bottom. The cap goes back on the fountain pen.
         Fair. I'll accept four today. Five gets crew retention, and I'll hold you to that date. # speaker: Helen
         ~ rep("publisher", 5)
         ~ rep("leadership_rep", 3)
@@ -60,7 +60,7 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
     ~ k_milestone = "ms_concede"
     # show: helen pleased center pose=video_call
     Thank you. That's the partnership I was hoping for. # speaker: Helen
-    The team hears about it at stand-up. Two weeks of work appear in a schedule that had none to spare. Nobody says anything, which is how you know they will later.
+    The team hears about it at stand-up. Two weeks of work appear in a schedule that had none to spare. Somebody asks which nights are for sleeping.
     ~ rep("publisher", 5)
     ~ rep("team", -5)
     ~ spend_energy(10)
@@ -83,13 +83,13 @@ If the milestone isn't accepted this week, the payment slips to March. # speaker
 # show: lev neutral center
 {
 - k_milestone == "ms_contract":
-    You used the paper without hitting her with it. A contract is the floor of a relationship, not the whole house. # speaker: Lev #lev
+    You showed her the page and left her a way to say yes. She'll pick up the next time you call. # speaker: Lev #lev
 - k_milestone == "ms_contract_failed":
-    You were right, and you made her lose. Publishers forgive being wrong. They don't forgive being cornered on a call with their boss listening. # speaker: Lev #lev
+    You were right, and she heard you enjoying it. Now there are two pages of concerns and a VP who reads them. # speaker: Lev #lev
 - k_milestone == "ms_concede":
     Two weeks of your team's time for one week of Helen's mood. The next "would be great" will arrive in exactly the same way. # speaker: Lev #lev
 - else:
-    Escalation is a tool, not a hiding place. You sent Viktor to fight a fight you were better armed for. # speaker: Lev #lev
+    You'd read that page, and you sent Viktor to argue about it. Why? Think about it. He certainly did. # speaker: Lev #lev
 }
 ~ end_episode()
 -> ep_3_2
@@ -156,7 +156,7 @@ The diving mechanic exists as a prototype. It crashes about once every ten minut
 # show: lev neutral center
 {
 - last_pick == "real":
-    You turned a promise into a teaser. The best showcases show less than the trailer and work better than the rumour. # speaker: Lev #lev
+    Ten seconds that work. And Teo wrote the line himself, so now it's his idea. Nicely done. # speaker: Lev #lev
 - last_pick == "scripted":
     A fake demo is a loan from players' trust at a very bad interest rate. Somebody always opens the build. # speaker: Lev #lev
 - else:
@@ -231,11 +231,11 @@ It's on a streamer's channel already. The rare pearl price on the player market 
 # show: lev neutral center
 {
 - last_pick == "rollback":
-    A rollback punishes everyone equally, which players strangely find fair. Clean, simple, expensive. Sometimes the blunt tool is the right one. # speaker: Lev #lev
+    Everyone lost an evening, so nobody feels robbed. It's a blunt tool. I used it twice and slept fine both times. # speaker: Lev #lev
 - last_pick == "bans":
-    You used data to tell the guilty from the unlucky. That's harder than a rollback and better for trust. Watch your hours, though - incidents end, tiredness doesn't. # speaker: Lev #lev
+    Three hundred names, and you found the twelve that mattered. That's real work. What time did you get home? That's what I thought. # speaker: Lev #lev
 - else:
-    Silence in an incident is never neutral. Players fill it with the worst story available. # speaker: Lev #lev
+    You fixed it and told nobody? They noticed. Players count their pearls. Now they're telling the story for you. # speaker: Lev #lev
 }
 ~ end_episode()
 -> evening_3a
@@ -397,7 +397,7 @@ The graph is beautiful. It is also the graph of a change that skipped review, ce
 # show: lev neutral center
 {
 - last_pick == "bonus_rule":
-    You rewarded the result and fenced the method, in one conversation. People remember what got paid. Make sure they also remember why. # speaker: Lev #lev
+    The bonus and the rule on the same page. Clever. He can't show anyone the first without the second. # speaker: Lev #lev
 - last_pick == "rules":
     You protected the process and the console that would have crashed. Ollie will sulk. Geniuses always do when the process catches them right. # speaker: Lev #lev
 - else:
